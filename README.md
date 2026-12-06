@@ -61,6 +61,8 @@ python -m pytest -q tests
 python -m hubharness.run configs/phase1.yaml          # main grid (embeds and caches on first run)
 python scripts/analyse.py results/phase1
 python scripts/x5_select.py && python scripts/x5_test.py   # neighbourhood baselines
+python scripts/x5_skew.py api && python scripts/x5_skew.py skew && python scripts/x5_skew.py score   # T3A: APIs, skew
+(cd ../later_models && python scripts/t3a_decision.py)   # T3A on the decision models (cached outputs)
 python paper/scripts/make_paper_numbers.py           # every number in the paper
 ```
 
