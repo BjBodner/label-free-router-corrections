@@ -1,0 +1,453 @@
+{
+  "_alt_text": "Bar chart, one bar per model (37 models in five groups: open embedders 2025, test; open embedders 2026, dev; API embedders, test; open decision models up to 4B, dev; API decision models, dev). Each solid bar is the model's raw accuracy averaged over CLINC150, BANKING77, HWU64, MASSIVE; a translucent cap of the same colour adds the gain from its group's recommended correction. Bars are coloured by model category. Embedders gain the most from their best correction (about 4 to 7 points on average); API decision models start highest and gain about 0.2 points.",
+  "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
+  "variant": "rec",
+  "datasets": [
+    "clinc150",
+    "banking77",
+    "hwu64",
+    "massive_en"
+  ],
+  "per_model": [
+    {
+      "group": "emb_open_test",
+      "category": "Embedding (open)",
+      "model": "bge-large",
+      "name": "BGE-large v1.5",
+      "base_acc": 77.509,
+      "best_gain": 4.227,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_open_test",
+      "category": "Embedding (open)",
+      "model": "gte-large",
+      "name": "GTE-large",
+      "base_acc": 73.566,
+      "best_gain": 5.412,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_open_test",
+      "category": "Embedding (open)",
+      "model": "bge-small",
+      "name": "BGE-small v1.5",
+      "base_acc": 71.442,
+      "best_gain": 5.815,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_open_test",
+      "category": "Embedding (open)",
+      "model": "modernbert",
+      "name": "ModernBERT-embed",
+      "base_acc": 69.52,
+      "best_gain": 6.009,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_open_test",
+      "category": "Embedding (open)",
+      "model": "e5-large",
+      "name": "E5-large v2",
+      "base_acc": 67.499,
+      "best_gain": 7.973,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "embeddinggemma-2",
+      "name": "EmbeddingGemma 2",
+      "base_acc": 83.684,
+      "best_gain": 2.318,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 3,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "qwen3-embed-8b",
+      "name": "Qwen3-Embedding 8B",
+      "base_acc": 82.095,
+      "best_gain": 4.316,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "qwen3-embed-4b",
+      "name": "Qwen3-Embedding 4B",
+      "base_acc": 79.148,
+      "best_gain": 5.962,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-14b",
+      "name": "F2LLM-v2 14B",
+      "base_acc": 78.448,
+      "best_gain": 7.726,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-8b",
+      "name": "F2LLM-v2 8B",
+      "base_acc": 77.745,
+      "best_gain": 7.715,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "octen-8b",
+      "name": "Octen-Embedding 8B",
+      "base_acc": 76.835,
+      "best_gain": 4.619,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-4b",
+      "name": "F2LLM-v2 4B",
+      "base_acc": 76.225,
+      "best_gain": 8.16,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-1.7b",
+      "name": "F2LLM-v2 1.7B",
+      "base_acc": 74.259,
+      "best_gain": 7.962,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "harrier-0.6b",
+      "name": "Harrier-OSS v1 0.6B",
+      "base_acc": 74.123,
+      "best_gain": 8.165,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "qwen3-embed-0.6b",
+      "name": "Qwen3-Embedding 0.6B",
+      "base_acc": 70.795,
+      "best_gain": 6.618,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-0.6b",
+      "name": "F2LLM-v2 0.6B",
+      "base_acc": 67.41,
+      "best_gain": 10.033,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-330m",
+      "name": "F2LLM-v2 330M",
+      "base_acc": 63.475,
+      "best_gain": 8.452,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-160m",
+      "name": "F2LLM-v2 160M",
+      "base_acc": 62.131,
+      "best_gain": 5.319,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "f2llm-v2-80m",
+      "name": "F2LLM-v2 80M",
+      "base_acc": 60.885,
+      "best_gain": 4.817,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_open_dev",
+      "category": "Embedding (open)",
+      "model": "granite-r2-311m",
+      "name": "Granite-embed r2 311M",
+      "base_acc": 60.633,
+      "best_gain": 5.392,
+      "best_technique": "sinkhorn+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "emb_api",
+      "category": "Embedding (API)",
+      "model": "gemini",
+      "name": "Gemini embedding",
+      "base_acc": 88.993,
+      "best_gain": 1.417,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_api",
+      "category": "Embedding (API)",
+      "model": "openai-large",
+      "name": "OpenAI 3-large",
+      "base_acc": 77.335,
+      "best_gain": 4.299,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "emb_api",
+      "category": "Embedding (API)",
+      "model": "openai-small",
+      "name": "OpenAI 3-small",
+      "base_acc": 74.858,
+      "best_gain": 4.897,
+      "best_technique": "knn_smooth",
+      "n_datasets": 4,
+      "split": "test"
+    },
+    {
+      "group": "dec_open",
+      "category": "Decision model (open weights)",
+      "model": "jeva-4b",
+      "name": "Jeva-4B",
+      "base_acc": 90.369,
+      "best_gain": 0.888,
+      "best_technique": "inverted_softmax+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_open",
+      "category": "Decision model (open weights)",
+      "model": "kev-4b",
+      "name": "Kev-4B v1.0",
+      "base_acc": 78.184,
+      "best_gain": 3.684,
+      "best_technique": "inverted_softmax+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_open",
+      "category": "Decision model (open weights)",
+      "model": "openjev-1.7b",
+      "name": "OpenJev-1.7B",
+      "base_acc": 70.376,
+      "best_gain": 2.488,
+      "best_technique": "inverted_softmax+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_open",
+      "category": "Decision model (open weights)",
+      "model": "kev-0.8b",
+      "name": "Kev-0.8B v1.0",
+      "base_acc": 69.138,
+      "best_gain": 4.99,
+      "best_technique": "inverted_softmax+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "pplx-decider",
+      "name": "Perplexity Decider v1.2",
+      "base_acc": 94.958,
+      "best_gain": -0.708,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "or-clef-flash",
+      "name": "Cloudflare Clef-flash",
+      "base_acc": 93.833,
+      "best_gain": 0.167,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "pplx-decider-flash",
+      "name": "Perplexity Decider-flash v1.2",
+      "base_acc": 92.833,
+      "best_gain": -0.375,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "or-ms-decision-1",
+      "name": "Microsoft Decision-1",
+      "base_acc": 91.958,
+      "best_gain": -0.167,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "or-d1-ultra",
+      "name": "Liquid d1-ultra",
+      "base_acc": 88.25,
+      "best_gain": -0.042,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "gemini-decision-1",
+      "name": "Gemini Decision 1",
+      "base_acc": 87.25,
+      "best_gain": 0.375,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "or-drex-v2",
+      "name": "nace.ai DREX v2.0",
+      "base_acc": 84.5,
+      "best_gain": -0.042,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "jev-1.14",
+      "name": "Jev 1.14",
+      "base_acc": 83.792,
+      "best_gain": 0.208,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "openai-decisions",
+      "name": "OpenAI Decisions",
+      "base_acc": 81.634,
+      "best_gain": 0.543,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    },
+    {
+      "group": "dec_api",
+      "category": "Decision model (API)",
+      "model": "or-kev-4b",
+      "name": "Kev-4B (OpenRouter)",
+      "base_acc": 78.542,
+      "best_gain": 2.292,
+      "best_technique": "knn_smooth+prior",
+      "n_datasets": 4,
+      "split": "dev"
+    }
+  ],
+  "per_group": {
+    "emb_open_test": {
+      "n_models": 5,
+      "mean_base": 71.907,
+      "mean_gain": 5.887
+    },
+    "emb_open_dev": {
+      "n_models": 15,
+      "mean_base": 72.526,
+      "mean_gain": 6.505
+    },
+    "emb_api": {
+      "n_models": 3,
+      "mean_base": 80.395,
+      "mean_gain": 3.538
+    },
+    "dec_open": {
+      "n_models": 4,
+      "mean_base": 77.017,
+      "mean_gain": 3.012
+    },
+    "dec_api": {
+      "n_models": 10,
+      "mean_base": 87.755,
+      "mean_gain": 0.225
+    }
+  },
+  "best_technique_counts": {
+    "sinkhorn+prior": 15,
+    "knn_smooth+prior": 10,
+    "knn_smooth": 8,
+    "inverted_softmax+prior": 4
+  }
+}

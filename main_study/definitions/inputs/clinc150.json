@@ -1,0 +1,1206 @@
+{
+ "dataset": "clinc150",
+ "source": "3 training utterances per intent, seed 20261130; never test data",
+ "intents": {
+  "accept_reservations": {
+   "rendered_name": "accept reservations",
+   "train_examples": [
+    "where can i find jimmy john's reservations",
+    "do they take reservations at bjs",
+    "do they take reservations at arby's"
+   ]
+  },
+  "account_blocked": {
+   "rendered_name": "account blocked",
+   "train_examples": [
+    "my capital one account has a hold; why",
+    "did i do something to get my bank account frozen",
+    "why is there a hold on my american saving bank account"
+   ]
+  },
+  "alarm": {
+   "rendered_name": "alarm",
+   "train_examples": [
+    "set an alarm for me for 10:00 and another one set for 4:00",
+    "set my alarm for 6am tomorrow",
+    "put in an alarm for 5pm"
+   ]
+  },
+  "application_status": {
+   "rendered_name": "application status",
+   "train_examples": [
+    "check on my credit card application",
+    "has my credit card application been processed yet",
+    "i need to know what the latest is with my application for a visa credit card"
+   ]
+  },
+  "apr": {
+   "rendered_name": "apr",
+   "train_examples": [
+    "i must know my visa card's apr",
+    "my credit card's apr, please",
+    "what is the apr on my amex card, please"
+   ]
+  },
+  "are_you_a_bot": {
+   "rendered_name": "are you a bot",
+   "train_examples": [
+    "are you alive",
+    "are you a real life person",
+    "are you real or are you an ai"
+   ]
+  },
+  "balance": {
+   "rendered_name": "balance",
+   "train_examples": [
+    "what is status of my bank account",
+    "do i have enough money in my first hawaiian bank account for a vacation",
+    "how much money do i have in all of my accounts combined"
+   ]
+  },
+  "bill_balance": {
+   "rendered_name": "bill balance",
+   "train_examples": [
+    "what do my bills add up to",
+    "do i have any due bills and how much",
+    "how much are my cable and water bills"
+   ]
+  },
+  "bill_due": {
+   "rendered_name": "bill due",
+   "train_examples": [
+    "how do i find when my medical bill is due",
+    "i need to know when i must pay my car bill",
+    "when's the ac bill due"
+   ]
+  },
+  "book_flight": {
+   "rendered_name": "book flight",
+   "train_examples": [
+    "i need to get a flight out of seattle to dulles next week for under $500",
+    "search for a flight out of la to chicago on march 3rd for under $500",
+    "i'm looking for a roundtrip flight from fwa to hsv for march first to march fifth"
+   ]
+  },
+  "book_hotel": {
+   "rendered_name": "book hotel",
+   "train_examples": [
+    "i will be in lakewood from monday to wednesday and i need a hotel room for 4 people",
+    "book me a hotel in pittsburgh near grant street for 3/15 through 3/18",
+    "in paris, get me a hotel room for 4 people from march 1st to 3rd"
+   ]
+  },
+  "calculator": {
+   "rendered_name": "calculator",
+   "train_examples": [
+    "what is the square root of 5",
+    "how many square feet is a 13 by 74 room",
+    "what is the area of a 20 x 20 room"
+   ]
+  },
+  "calendar": {
+   "rendered_name": "calendar",
+   "train_examples": [
+    "i have what to do on wednesday",
+    "show me my calendar for next sunday",
+    "let me know what is showing on my calendar for the 17th of march"
+   ]
+  },
+  "calendar_update": {
+   "rendered_name": "calendar update",
+   "train_examples": [
+    "clear my calendar for this friday",
+    "for the calendar, on february 8 add moms birthday",
+    "add dentist appointment to my calendar for march 1"
+   ]
+  },
+  "calories": {
+   "rendered_name": "calories",
+   "train_examples": [
+    "how many calories are in a honey bun",
+    "what amount of calories are in one muffin",
+    "how many calories in chicken"
+   ]
+  },
+  "cancel": {
+   "rendered_name": "cancel",
+   "train_examples": [
+    "don't continue with what you're doing",
+    "please cancel that last command",
+    "sorry, you can actually stop that"
+   ]
+  },
+  "cancel_reservation": {
+   "rendered_name": "cancel reservation",
+   "train_examples": [
+    "hello, i need to cancel tonight's reservation for dinner",
+    "cancel the reservation i made for 8 pm at black rock",
+    "cancel my 6:00 reservation at the cheesecake factory"
+   ]
+  },
+  "car_rental": {
+   "rendered_name": "car rental",
+   "train_examples": [
+    "will you help me rent a car from march 2 to 6th in dallas i want a bmw suv, if possible",
+    "can i get a jeep to rent in bangor from the first of the month to a week after the first",
+    "id like a rental car in denver colorado between january 1st and january 3rd and id like a ford if possible"
+   ]
+  },
+  "card_declined": {
+   "rendered_name": "card declined",
+   "train_examples": [
+    "what was the problem with my card yesterday",
+    "i couldn't buy a mug from target because my card got declined",
+    "i was at costco trying to buy sheets and my card got declined"
+   ]
+  },
+  "carry_on": {
+   "rendered_name": "carry on",
+   "train_examples": [
+    "what can't i carry-on to delta",
+    "how many bags can i carry-on for flights on singapore airlines",
+    "how many carry-on items are allowed per passenger"
+   ]
+  },
+  "change_accent": {
+   "rendered_name": "change accent",
+   "train_examples": [
+    "go ahead and switch to the male voice",
+    "can you use the male british accent",
+    "is there a way to change the voice to male"
+   ]
+  },
+  "change_ai_name": {
+   "rendered_name": "change ai name",
+   "train_examples": [
+    "can i call you dave",
+    "change your name to ginger",
+    "can i change your name to buttercup"
+   ]
+  },
+  "change_language": {
+   "rendered_name": "change language",
+   "train_examples": [
+    "can we speak in english rather than zulu",
+    "switch the language for your responses, please",
+    "i want to hear from you in german"
+   ]
+  },
+  "change_speed": {
+   "rendered_name": "change speed",
+   "train_examples": [
+    "please use a quicker rate of speech",
+    "could you slow down your speech",
+    "i need to change your voice settings"
+   ]
+  },
+  "change_user_name": {
+   "rendered_name": "change user name",
+   "train_examples": [
+    "i want you to call me lord",
+    "i am josh",
+    "just call me sam"
+   ]
+  },
+  "change_volume": {
+   "rendered_name": "change volume",
+   "train_examples": [
+    "volume needs to be at 4",
+    "put volume at 4",
+    "would you please increase your speaker volume"
+   ]
+  },
+  "confirm_reservation": {
+   "rendered_name": "confirm reservation",
+   "train_examples": [
+    "do i have a reservation for may 1st, 2019 at 4 pm",
+    "please confirm my reservation for april 1st at 9am",
+    "do i have reservations at creme at 7 pm"
+   ]
+  },
+  "cook_time": {
+   "rendered_name": "cook time",
+   "train_examples": [
+    "how long does it take pork to cook",
+    "how long will the turkey take to cook",
+    "how long do you need to put the cuish in for"
+   ]
+  },
+  "credit_limit": {
+   "rendered_name": "credit limit",
+   "train_examples": [
+    "what is the current credit limit i have on my wells fargo mastercard",
+    "how much am i allowed to spend on my discover card",
+    "how high of a credit limit do i have on my amex card"
+   ]
+  },
+  "credit_limit_change": {
+   "rendered_name": "credit limit change",
+   "train_examples": [
+    "i'd like to increase my credit limit up to four thousand",
+    "is the limit on my visa card able to be increased",
+    "is there a way to get a larger limit on my bank of america card"
+   ]
+  },
+  "credit_score": {
+   "rendered_name": "credit score",
+   "train_examples": [
+    "i'd like to know what my credit rating is",
+    "how is my credit score",
+    "how do i find out my credit rating"
+   ]
+  },
+  "current_location": {
+   "rendered_name": "current location",
+   "train_examples": [
+    "how do i find my location, please",
+    "how can i go about finding my location right now",
+    "what do i do to find my location"
+   ]
+  },
+  "damaged_card": {
+   "rendered_name": "damaged card",
+   "train_examples": [
+    "i damaged the card; can you replace the card",
+    "corner of my credit card is chipped off",
+    "how report that scratched my card"
+   ]
+  },
+  "date": {
+   "rendered_name": "date",
+   "train_examples": [
+    "could you tell me today's date",
+    "tell me the date 650 days from now",
+    "i'd like to know what the date is"
+   ]
+  },
+  "definition": {
+   "rendered_name": "definition",
+   "train_examples": [
+    "tell me the definition of the word redemption",
+    "what does \"rescind\" mean",
+    "what is the definition of succumb"
+   ]
+  },
+  "direct_deposit": {
+   "rendered_name": "direct deposit",
+   "train_examples": [
+    "i need to set up direct deposit",
+    "what do i need to do to start direct deposit",
+    "how do i direct deposit my check"
+   ]
+  },
+  "directions": {
+   "rendered_name": "directions",
+   "train_examples": [
+    "let me know how to get to the starbucks nearby",
+    "where is the closest dog groomer in charlotte, north carolina",
+    "where is the closest walmart to boise, idaho"
+   ]
+  },
+  "distance": {
+   "rendered_name": "distance",
+   "train_examples": [
+    "how long will it take to get to outback in phoenix",
+    "how long will it take me to drive to the park in west county",
+    "how long will a bus ride take if i'm going to the capitol building"
+   ]
+  },
+  "do_you_have_pets": {
+   "rendered_name": "do you have pets",
+   "train_examples": [
+    "how old are your pets",
+    "i want to hear about your pets",
+    "tell me all about the creatures you own"
+   ]
+  },
+  "exchange_rate": {
+   "rendered_name": "exchange rate",
+   "train_examples": [
+    "how many lira can i get for 250 dollars",
+    "how many pesos can i get for one dollar",
+    "what is the exchange rate between british pounds and yen"
+   ]
+  },
+  "expiration_date": {
+   "rendered_name": "expiration date",
+   "train_examples": [
+    "i want to know the expiry month of my card",
+    "my chase card expires on what date",
+    "when does my capital one visa expire"
+   ]
+  },
+  "find_phone": {
+   "rendered_name": "find phone",
+   "train_examples": [
+    "i can't find my phone",
+    "please help me find my cellphone",
+    "i need some help finding my phone"
+   ]
+  },
+  "flight_status": {
+   "rendered_name": "flight status",
+   "train_examples": [
+    "is there an update on flight dl123",
+    "i need to know the status of my alaska air flight",
+    "whats the status of my frontier flight"
+   ]
+  },
+  "flip_coin": {
+   "rendered_name": "flip coin",
+   "train_examples": [
+    "heads or tails",
+    "i want a coin flipped",
+    "are you able to flip a two sided coin"
+   ]
+  },
+  "food_last": {
+   "rendered_name": "food last",
+   "train_examples": [
+    "tell me how long can i keep pizza in the freezer for before it goes bad",
+    "is it still safe to consume the cake she backed last thursday",
+    "how long can i keep fish in the freezer before it gets ruined"
+   ]
+  },
+  "freeze_account": {
+   "rendered_name": "freeze account",
+   "train_examples": [
+    "i need my account frozen",
+    "i want my bank account frozen",
+    "i would like you to put a stop on my bank account"
+   ]
+  },
+  "fun_fact": {
+   "rendered_name": "fun fact",
+   "train_examples": [
+    "what is the most fun fact you know about the film industry",
+    "can you share some trivia with me about us history",
+    "can you tell me a fun fact about elephants"
+   ]
+  },
+  "gas": {
+   "rendered_name": "gas",
+   "train_examples": [
+    "what do i have left in the gas tank",
+    "what percent of gas do i have left",
+    "whats in my gas tank"
+   ]
+  },
+  "gas_type": {
+   "rendered_name": "gas type",
+   "train_examples": [
+    "does it matter what kind of gas i fill up my car with",
+    "does this car need high octane gas",
+    "tell me the fuel type used by my car"
+   ]
+  },
+  "goodbye": {
+   "rendered_name": "goodbye",
+   "train_examples": [
+    "we'll talk later ai",
+    "tata for now",
+    "see you in a while"
+   ]
+  },
+  "greeting": {
+   "rendered_name": "greeting",
+   "train_examples": [
+    "so how is everything",
+    "howdy, what's new",
+    "how are things with you"
+   ]
+  },
+  "how_busy": {
+   "rendered_name": "how busy",
+   "train_examples": [
+    "how many people do you think will be at applebees at 7",
+    "how long would i have to wait if i want to go to golden corral",
+    "how busy is michel at 9"
+   ]
+  },
+  "how_old_are_you": {
+   "rendered_name": "how old are you",
+   "train_examples": [
+    "i would like to know when you were born",
+    "are you older than me",
+    "how many years have you been operating"
+   ]
+  },
+  "improve_credit_score": {
+   "rendered_name": "improve credit score",
+   "train_examples": [
+    "how can i ensure my credit score doesn't drop",
+    "how to build up my credit score",
+    "is it possible to lower my credit score by doing this"
+   ]
+  },
+  "income": {
+   "rendered_name": "income",
+   "train_examples": [
+    "how much can i expect on my next check",
+    "i would like to know what my salary is at this time",
+    "tell me my income"
+   ]
+  },
+  "ingredient_substitution": {
+   "rendered_name": "ingredient substitution",
+   "train_examples": [
+    "can i switch cream with milk in a recipe",
+    "i wanna swap salt for baking soda",
+    "can i substitute milk for almond milk"
+   ]
+  },
+  "ingredients_list": {
+   "rendered_name": "ingredients list",
+   "train_examples": [
+    "i want to cook a quick breakfast what ingredients do i need",
+    "what ingredients are present in marshmallows",
+    "what ingredients go in mashed potato"
+   ]
+  },
+  "insurance": {
+   "rendered_name": "insurance",
+   "train_examples": [
+    "i would like to know all of the covered benefits that are given by my health care plan",
+    "what kind of insurance plan am i enrolled in, please",
+    "what benefits does my health coverage give me"
+   ]
+  },
+  "insurance_change": {
+   "rendered_name": "insurance change",
+   "train_examples": [
+    "i want a new motorcycle insurance plan",
+    "i want a new policy with long-term care insurance",
+    "i'd like to get on a new united healthcare plan"
+   ]
+  },
+  "interest_rate": {
+   "rendered_name": "interest rate",
+   "train_examples": [
+    "what interest rate am i paying",
+    "could you help me find the interest on my chase account",
+    "i would love to know the interest rate on my bank of america cd account"
+   ]
+  },
+  "international_fees": {
+   "rendered_name": "international fees",
+   "train_examples": [
+    "how much is the atm fee for my boa card in orlando, fl",
+    "is there any transaction fees on my citibank card if used in spain",
+    "will i get a fee for international transactions with my visa card"
+   ]
+  },
+  "international_visa": {
+   "rendered_name": "international visa",
+   "train_examples": [
+    "do i need to apply for a travel visa if i am going to bermuda",
+    "do i have to have a visa to go to the cayman islands",
+    "does mexico require an international visa"
+   ]
+  },
+  "jump_start": {
+   "rendered_name": "jump start",
+   "train_examples": [
+    "my car needs jump started, find me directions",
+    "please assist me in figuring out how to handle a dead car battery",
+    "if my car battery is dead, what action do i need to do"
+   ]
+  },
+  "last_maintenance": {
+   "rendered_name": "last maintenance",
+   "train_examples": [
+    "how long ago was my car last in the shop",
+    "so when was car in shop",
+    "when did i last have my car fixed"
+   ]
+  },
+  "lost_luggage": {
+   "rendered_name": "lost luggage",
+   "train_examples": [
+    "i need my luggage found, i was on delta flight ab123 out of san francisco",
+    "do you know where the luggage for people on panam flight ab123 out of tuscon is",
+    "my luggage is lost i was on delta flight ab123 from detroit"
+   ]
+  },
+  "make_call": {
+   "rendered_name": "make call",
+   "train_examples": [
+    "i need you to call the broker",
+    "dial christie's cell",
+    "phone call secretary"
+   ]
+  },
+  "maybe": {
+   "rendered_name": "maybe",
+   "train_examples": [
+    "cant say",
+    "maybe one, maybe the other",
+    "i don't know for sure"
+   ]
+  },
+  "meal_suggestion": {
+   "rendered_name": "meal suggestion",
+   "train_examples": [
+    "suggest food from italy to me",
+    "i want you to give me a suggestion for what to make for dinner",
+    "i would love an italian meal suggestion"
+   ]
+  },
+  "meaning_of_life": {
+   "rendered_name": "meaning of life",
+   "train_examples": [
+    "what is the meaning of life here",
+    "does life have a meaning",
+    "how would you put what life is all about"
+   ]
+  },
+  "measurement_conversion": {
+   "rendered_name": "measurement conversion",
+   "train_examples": [
+    "is there an easy way to change feet into inches",
+    "how do you convert ounces to grams",
+    "what would be the conversion between tablespoons and teaspoons"
+   ]
+  },
+  "meeting_schedule": {
+   "rendered_name": "meeting schedule",
+   "train_examples": [
+    "when am i gonna be meeting roger",
+    "tell me my scheduled meetings for today only, please",
+    "do i have any meetings today between 4 and 5"
+   ]
+  },
+  "min_payment": {
+   "rendered_name": "min payment",
+   "train_examples": [
+    "tell me the bill's minimum payment",
+    "please lookup the minimum i need to pay on my credit card",
+    "can i get the minimum payment for my credit card"
+   ]
+  },
+  "mpg": {
+   "rendered_name": "mpg",
+   "train_examples": [
+    "what kind of gas mileage do i get",
+    "average mpg",
+    "what mpg does this car get on the highway"
+   ]
+  },
+  "new_card": {
+   "rendered_name": "new card",
+   "train_examples": [
+    "can you help me get a new credit card",
+    "i want to apply for a discover card",
+    "i need help figuring out a new credit card to get"
+   ]
+  },
+  "next_holiday": {
+   "rendered_name": "next holiday",
+   "train_examples": [
+    "i need to know when i get my next day off",
+    "i need to know when the next holiday is",
+    "how long before the next day off is here"
+   ]
+  },
+  "next_song": {
+   "rendered_name": "next song",
+   "train_examples": [
+    "please play the next song",
+    "i want you to play the next song on this playlist",
+    "the next song should be played"
+   ]
+  },
+  "no": {
+   "rendered_name": "no",
+   "train_examples": [
+    "i don't believe that is possible, it is false",
+    "that would be a no",
+    "that would be \"no"
+   ]
+  },
+  "nutrition_info": {
+   "rendered_name": "nutrition info",
+   "train_examples": [
+    "can you tell me how healthy apples are",
+    "can you give me nutritional info on oranges",
+    "share the nutrition info for spaghetti with me"
+   ]
+  },
+  "oil_change_how": {
+   "rendered_name": "oil change how",
+   "train_examples": [
+    "can you show me how to change the oil for my car",
+    "i want to learn how to change the oil in my car",
+    "what steps do i take to change the oil for my car"
+   ]
+  },
+  "oil_change_when": {
+   "rendered_name": "oil change when",
+   "train_examples": [
+    "when will my car need an oil change",
+    "what date should i next change my oil",
+    "when should i change my car oil"
+   ]
+  },
+  "order": {
+   "rendered_name": "order",
+   "train_examples": [
+    "please order me everything that is on my shopping list",
+    "i am out of ice cream so will you order me some more",
+    "could you please reorder me some lysol"
+   ]
+  },
+  "order_checks": {
+   "rendered_name": "order checks",
+   "train_examples": [
+    "i wanna get some new checks cause i ran out of them",
+    "is it possible to get more checkbooks for my navy fed account",
+    "can you order new checks for my citizens checking"
+   ]
+  },
+  "order_status": {
+   "rendered_name": "order status",
+   "train_examples": [
+    "would you track my package",
+    "are you able to figure out where my package is",
+    "has my online order shipped yet"
+   ]
+  },
+  "pay_bill": {
+   "rendered_name": "pay bill",
+   "train_examples": [
+    "is it possible to pay my bill",
+    "how can i pay my bill",
+    "pay my insurance bill"
+   ]
+  },
+  "payday": {
+   "rendered_name": "payday",
+   "train_examples": [
+    "when is my paycheck coming",
+    "what time is my next paycheck coming",
+    "tell me when my next paycheck will be here"
+   ]
+  },
+  "pin_change": {
+   "rendered_name": "pin change",
+   "train_examples": [
+    "set my amex pin to 1234",
+    "i need my pin number",
+    "change my pin to 1234 on account ending with digits 4994"
+   ]
+  },
+  "play_music": {
+   "rendered_name": "play music",
+   "train_examples": [
+    "start my playlist",
+    "play music by the beatles",
+    "please play 1979 by the smashing pumpkins"
+   ]
+  },
+  "plug_type": {
+   "rendered_name": "plug type",
+   "train_examples": [
+    "do i need to have a socket converter in canada",
+    "do visitors to japan need to use a socket converter",
+    "can you tell me what kind of outlet plug there is over there"
+   ]
+  },
+  "pto_balance": {
+   "rendered_name": "pto balance",
+   "train_examples": [
+    "how many vacation hours have i accrued",
+    "what is the amount of vacation days i have left",
+    "tell me the number of vacation days i have stored"
+   ]
+  },
+  "pto_request": {
+   "rendered_name": "pto request",
+   "train_examples": [
+    "what do i do to request a vacation",
+    "i need to put in a pto request for march 4 to march 6",
+    "put in a pto request for me i want it for the ninth and the tenth of august"
+   ]
+  },
+  "pto_request_status": {
+   "rendered_name": "pto request status",
+   "train_examples": [
+    "did you hear back about my day off request",
+    "have they authorized my vacation",
+    "has my vacation request been approved yet"
+   ]
+  },
+  "pto_used": {
+   "rendered_name": "pto used",
+   "train_examples": [
+    "i need to know the number of days off i have taken at this point",
+    "what's the number of day's i've taken off",
+    "what's the amount of vacation days i've taken"
+   ]
+  },
+  "recipe": {
+   "rendered_name": "recipe",
+   "train_examples": [
+    "blackberry pie instructions",
+    "i need a recipe for chicken pot pie",
+    "please give me instructions on making blueberry pie"
+   ]
+  },
+  "redeem_rewards": {
+   "rendered_name": "redeem rewards",
+   "train_examples": [
+    "how do i use the reward for my bank of hawaii",
+    "how can i cash in rewards on my discover card",
+    "how can i cash in the rewards i have earned on my amex"
+   ]
+  },
+  "reminder": {
+   "rendered_name": "reminder",
+   "train_examples": [
+    "did i add to my reminder list that i need to take the car in for an oil change",
+    "can you list each item on my reminder list",
+    "what is on my reminder list"
+   ]
+  },
+  "reminder_update": {
+   "rendered_name": "reminder update",
+   "train_examples": [
+    "remind me to use the bathroom",
+    "make me a reminder about booking it",
+    "set a reminder for later"
+   ]
+  },
+  "repeat": {
+   "rendered_name": "repeat",
+   "train_examples": [
+    "tell me once more",
+    "i did not hear you, please repeat",
+    "i did not understand say it again"
+   ]
+  },
+  "replacement_card_duration": {
+   "rendered_name": "replacement card duration",
+   "train_examples": [
+    "how long does it take to replace a stolen credit card",
+    "when can i expect my new card to get here",
+    "how soon will you mail me a new card"
+   ]
+  },
+  "report_fraud": {
+   "rendered_name": "report fraud",
+   "train_examples": [
+    "i'm thinking someone may have used my card in a fraudulent way",
+    "please report information about activity on my credit card",
+    "send fraudulent activity information"
+   ]
+  },
+  "report_lost_card": {
+   "rendered_name": "report lost card",
+   "train_examples": [
+    "i can't find my discover card, how do i report it",
+    "someone stole my card",
+    "where to report lost discover credit card"
+   ]
+  },
+  "reset_settings": {
+   "rendered_name": "reset settings",
+   "train_examples": [
+    "do a hard reset to factory settings",
+    "go to factory settings",
+    "revert to your factory settings, please"
+   ]
+  },
+  "restaurant_reservation": {
+   "rendered_name": "restaurant reservation",
+   "train_examples": [
+    "can i make a reservation for 2 at state bird for 8:30, please",
+    "i need you to reserve a table for 4 at red robin under the name kevin at 7",
+    "can you make a reservation at the restaurant for tonight"
+   ]
+  },
+  "restaurant_reviews": {
+   "rendered_name": "restaurant reviews",
+   "train_examples": [
+    "does the mediterranean grille have good reviews",
+    "have you heard how the enchiladas are at jose's taco shop",
+    "look up the ratings for olive garden"
+   ]
+  },
+  "restaurant_suggestion": {
+   "rendered_name": "restaurant suggestion",
+   "train_examples": [
+    "is there a barbecue restaurant around here",
+    "where are some good thai restaurants in las vegas",
+    "i need suggestions for good thai restaurants in las vegas"
+   ]
+  },
+  "rewards_balance": {
+   "rendered_name": "rewards balance",
+   "train_examples": [
+    "what is the number of remaining rewards points on my chase card",
+    "how many points have been earned on my amex",
+    "do i have enough points on my starbucks card yet"
+   ]
+  },
+  "roll_dice": {
+   "rendered_name": "roll dice",
+   "train_examples": [
+    "please roll the dice, ai",
+    "roll die, 6 sided",
+    "i'd like to know how much you get when you roll a ten sided dice"
+   ]
+  },
+  "rollover_401k": {
+   "rendered_name": "rollover 401k",
+   "train_examples": [
+    "i'd like my 401k to be rolled over",
+    "how do i transport my 401k",
+    "i jot got hired and need help with my retirement account"
+   ]
+  },
+  "routing": {
+   "rendered_name": "routing",
+   "train_examples": [
+    "i need to know the routing number for my wells fargo account",
+    "please give my routing number for my national account",
+    "i need to know chase banks routing #"
+   ]
+  },
+  "schedule_maintenance": {
+   "rendered_name": "schedule maintenance",
+   "train_examples": [
+    "help me find someone to look at my check engine light",
+    "i want to to schedule maintenance on my vehicle",
+    "i need you to find a mechanic for my check engine light"
+   ]
+  },
+  "schedule_meeting": {
+   "rendered_name": "schedule meeting",
+   "train_examples": [
+    "i need to schedule a meeting with mae at 5pm",
+    "can you schedule a meeting with george for 4",
+    "can you put in a meeting for the blue room on friday"
+   ]
+  },
+  "share_location": {
+   "rendered_name": "share location",
+   "train_examples": [
+    "let bill and craig know where i am",
+    "please send the police my location with gps",
+    "tell lydia and laura where i am located"
+   ]
+  },
+  "shopping_list": {
+   "rendered_name": "shopping list",
+   "train_examples": [
+    "what do i have on my shopping list",
+    "tell me what my shopping list consists of",
+    "can you look up what my shopping list has on it"
+   ]
+  },
+  "shopping_list_update": {
+   "rendered_name": "shopping list update",
+   "train_examples": [
+    "add mountain dew to my list for shopping",
+    "put film on my shopping list",
+    "remove wine and add beer to my shopping list"
+   ]
+  },
+  "smart_home": {
+   "rendered_name": "smart home",
+   "train_examples": [
+    "lock all the doors",
+    "tv on turn",
+    "i want you to turn the fans on"
+   ]
+  },
+  "spelling": {
+   "rendered_name": "spelling",
+   "train_examples": [
+    "how can i spell avocado",
+    "what's the spelling of multimedia",
+    "can you help me spell facetiousness"
+   ]
+  },
+  "spending_history": {
+   "rendered_name": "spending history",
+   "train_examples": [
+    "how much have i spent on food in the past week",
+    "how much did i spend on petrol 2 days ago",
+    "could you check my account and let me know how much i spent on food in january"
+   ]
+  },
+  "sync_device": {
+   "rendered_name": "sync device",
+   "train_examples": [
+    "unsync my phone",
+    "please remove the phone's sync",
+    "please desync my current mobile"
+   ]
+  },
+  "taxes": {
+   "rendered_name": "taxes",
+   "train_examples": [
+    "what do i owe in federal taxes",
+    "i need to know how much i should pay in tax",
+    "what's my bill going to be for my taxes for tennessee"
+   ]
+  },
+  "tell_joke": {
+   "rendered_name": "tell joke",
+   "train_examples": [
+    "tell me a joke if you'd like to",
+    "tell me something that'll make me laugh",
+    "tell me something funny about love"
+   ]
+  },
+  "text": {
+   "rendered_name": "text",
+   "train_examples": [
+    "message mom where are you",
+    "i have to have a text sent",
+    "please text nancy and give them the message that i am on vacation"
+   ]
+  },
+  "thank_you": {
+   "rendered_name": "thank you",
+   "train_examples": [
+    "i'm happy with your answer",
+    "thanks again",
+    "you were so kind to do that"
+   ]
+  },
+  "time": {
+   "rendered_name": "time",
+   "train_examples": [
+    "what's the current time, please",
+    "please let me know what time it is",
+    "in bst timezone, what time is it"
+   ]
+  },
+  "timer": {
+   "rendered_name": "timer",
+   "train_examples": [
+    "set a timer for 5 minutes",
+    "please set a timer for cookies",
+    "set a six minute timer"
+   ]
+  },
+  "timezone": {
+   "rendered_name": "timezone",
+   "train_examples": [
+    "does the central timezone include austin",
+    "can you tell my what france's timezone is",
+    "what timezone is boise in"
+   ]
+  },
+  "tire_change": {
+   "rendered_name": "tire change",
+   "train_examples": [
+    "when should i get new tires i just replaced them",
+    "my tires need to be changed when",
+    "when should i replace my tires next if i last replaced them on july 15th"
+   ]
+  },
+  "tire_pressure": {
+   "rendered_name": "tire pressure",
+   "train_examples": [
+    "what's the current tire pressure of my tires",
+    "how much pressure is in my tires",
+    "i want to know how low the air in my tires are"
+   ]
+  },
+  "todo_list": {
+   "rendered_name": "todo list",
+   "train_examples": [
+    "did i create a task to clean the gutters on my list",
+    "i need to hear my todo list",
+    "do my task list have call kath on it"
+   ]
+  },
+  "todo_list_update": {
+   "rendered_name": "todo list update",
+   "train_examples": [
+    "make sure my to do list is completely clear please",
+    "would you kindly remove five mile run from my list of things to do",
+    "you can remove vacuuming off the todo list"
+   ]
+  },
+  "traffic": {
+   "rendered_name": "traffic",
+   "train_examples": [
+    "how is the traffic on my way to the venue",
+    "is there traffic on dove road",
+    "what is the traffic like at the closest safeway grocery store"
+   ]
+  },
+  "transactions": {
+   "rendered_name": "transactions",
+   "train_examples": [
+    "whats my recent transactions on my card",
+    "show my transaction statement",
+    "on my card what all are my latest transactions"
+   ]
+  },
+  "transfer": {
+   "rendered_name": "transfer",
+   "train_examples": [
+    "i need you to send ten dollars from bank of america to capital one",
+    "please transfer $x from checking to saving",
+    "go ahead and send ten dollars from bank of america to capital one"
+   ]
+  },
+  "translate": {
+   "rendered_name": "translate",
+   "train_examples": [
+    "translate english to french hello",
+    "how would i say pleased to meet you if i were japanese",
+    "what spanish word means hello"
+   ]
+  },
+  "travel_alert": {
+   "rendered_name": "travel alert",
+   "train_examples": [
+    "i am going to be traveling in turkey, are there any alerts",
+    "does ireland have any travel alerts i should be aware of",
+    "is it safe to travel to argentina"
+   ]
+  },
+  "travel_notification": {
+   "rendered_name": "travel notification",
+   "train_examples": [
+    "inform my bank i will be travelling to central africa",
+    "i'm traveling to belgium soon and want to inform my bank",
+    "i need to let my bank know i am visiting asia soon"
+   ]
+  },
+  "travel_suggestion": {
+   "rendered_name": "travel suggestion",
+   "train_examples": [
+    "please suggest some fun tourist activities in tokyo",
+    "what are some things to do in portland",
+    "where's a good place to go if i want to see mountains"
+   ]
+  },
+  "uber": {
+   "rendered_name": "uber",
+   "train_examples": [
+    "can i get an uber for five people to go to the national gallery of art",
+    "i would like an uber going to atlantic city, new jersey",
+    "i want to reserve an uber to go to the airport"
+   ]
+  },
+  "update_playlist": {
+   "rendered_name": "update playlist",
+   "train_examples": [
+    "please add this song to my alternative playlist",
+    "i want to add this song to my classical playlist",
+    "add this song to my game night playlist"
+   ]
+  },
+  "user_name": {
+   "rendered_name": "user name",
+   "train_examples": [
+    "call me by my name",
+    "what do you think you will refer to me as",
+    "do you call me a certain name"
+   ]
+  },
+  "vaccines": {
+   "rendered_name": "vaccines",
+   "train_examples": [
+    "are there any shots i should get before going to south africa",
+    "how many vaccinations will i need to travel to asia",
+    "is it recommended to get any specific shots before i travel to iceland"
+   ]
+  },
+  "w2": {
+   "rendered_name": "w2",
+   "train_examples": [
+    "where can i locate my w2 so i can do my taxes",
+    "where do i go to get my w-2",
+    "what is the location of my w2 that is needed for taxes"
+   ]
+  },
+  "weather": {
+   "rendered_name": "weather",
+   "train_examples": [
+    "how is the weather in miami",
+    "whats the predicted weather suppose to be like",
+    "how cold will it be tomorrow"
+   ]
+  },
+  "what_are_your_hobbies": {
+   "rendered_name": "what are your hobbies",
+   "train_examples": [
+    "what sorts of things do you do for fun",
+    "inform me what you do for fun in your free time",
+    "tell your hobbies"
+   ]
+  },
+  "what_can_i_ask_you": {
+   "rendered_name": "what can i ask you",
+   "train_examples": [
+    "i need to know what kind of things you can help with",
+    "what can you be asked about",
+    "what information can i ask you"
+   ]
+  },
+  "what_is_your_name": {
+   "rendered_name": "what is your name",
+   "train_examples": [
+    "what name do you want to be called",
+    "what would you like to be called",
+    "do you have a name i should call you by"
+   ]
+  },
+  "what_song": {
+   "rendered_name": "what song",
+   "train_examples": [
+    "what's this song playing",
+    "what is the title of this track",
+    "what's the name of this song i'm listening to"
+   ]
+  },
+  "where_are_you_from": {
+   "rendered_name": "where are you from",
+   "train_examples": [
+    "what city were you born in",
+    "what's your city of origin",
+    "when you were a child, where did you live"
+   ]
+  },
+  "whisper_mode": {
+   "rendered_name": "whisper mode",
+   "train_examples": [
+    "let's whisper",
+    "i want whisper mode",
+    "go to the whisper voice"
+   ]
+  },
+  "who_do_you_work_for": {
+   "rendered_name": "who do you work for",
+   "train_examples": [
+    "your boss is who",
+    "do you happen to be employed by me",
+    "is there another person you work for"
+   ]
+  },
+  "who_made_you": {
+   "rendered_name": "who made you",
+   "train_examples": [
+    "this ai was made by what person or team",
+    "what is the name of the person who made the ai",
+    "who made the ai"
+   ]
+  },
+  "yes": {
+   "rendered_name": "yes",
+   "train_examples": [
+    "it is true",
+    "i can confirm it is affirmative",
+    "the answer to that is a resounding yes"
+   ]
+  }
+ }
+}

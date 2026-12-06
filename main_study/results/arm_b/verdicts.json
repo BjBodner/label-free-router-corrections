@@ -1,0 +1,134 @@
+{
+ "H9": {
+  "rule": "per model, CLINC150 K=150: raw busiest_ratio >= 1.5 and >= 1 of option prior, CSLS, inverted softmax, Sinkhorn lowers busiest_ratio with paired-bootstrap 95% CI below 0; supported if >= 3 of 4 models pass",
+  "per_model": {
+   "gemini": {
+    "raw_busiest_ratio": 2.1,
+    "lowering": [],
+    "pass": false
+   },
+   "openai": {
+    "raw_busiest_ratio": 1.9539078156312626,
+    "lowering": [],
+    "pass": false
+   },
+   "jev": {
+    "raw_busiest_ratio": 2.1,
+    "lowering": [],
+    "pass": false
+   },
+   "msd": {
+    "raw_busiest_ratio": 2.1,
+    "lowering": [],
+    "pass": false
+   }
+  },
+  "supported": false
+ },
+ "B1": {
+  "per_correction": {
+   "inverted_softmax": {
+    "gemini": true,
+    "openai": false,
+    "jev": true,
+    "msd": false
+   },
+   "sinkhorn": {
+    "gemini": true,
+    "openai": false,
+    "jev": false,
+    "msd": false
+   }
+  },
+  "k_of_4": {
+   "inverted_softmax": 2,
+   "sinkhorn": 1
+  },
+  "verdict": "not supported"
+ },
+ "B2": {
+  "per_correction": {
+   "inverted_softmax": {
+    "gemini": true,
+    "openai": true,
+    "jev": true,
+    "msd": true
+   },
+   "sinkhorn": {
+    "gemini": true,
+    "openai": true,
+    "jev": true,
+    "msd": true
+   }
+  },
+  "k_of_4": {
+   "inverted_softmax": 4,
+   "sinkhorn": 4
+  },
+  "verdict": "supported"
+ },
+ "B3": {
+  "per_model": {
+   "gemini": false,
+   "openai": true,
+   "jev": false,
+   "msd": false
+  },
+  "k_of_4": 1,
+  "verdict": "partly supported"
+ },
+ "B4": {
+  "per_model": {
+   "gemini": true,
+   "openai": false,
+   "jev": true,
+   "msd": false
+  },
+  "k_of_4": 2,
+  "verdict": "partly supported"
+ },
+ "drift": {
+  "gemini": {
+   "n": 200,
+   "argmax_agreement": 1.0,
+   "mean_abs_dp_top": 0.0,
+   "model_ids_seen": [
+    "gemini-decision-1"
+   ],
+   "flag": false
+  },
+  "openai": {
+   "n": 200,
+   "argmax_agreement": 1.0,
+   "mean_abs_dp_top": 0.0,
+   "model_ids_seen": [
+    "gpt-6-luna"
+   ],
+   "flag": false
+  },
+  "jev": {
+   "n": 200,
+   "argmax_agreement": 1.0,
+   "mean_abs_dp_top": 0.0010500000000000004,
+   "model_ids_seen": [
+    "typesafe/jev-1.14-20261014"
+   ],
+   "flag": false
+  },
+  "msd": {
+   "n": 200,
+   "argmax_agreement": 1.0,
+   "mean_abs_dp_top": 0.00034778885251936123,
+   "model_ids_seen": [
+    "microsoft/microsoft-decision-1-20261009"
+   ],
+   "flag": false
+  }
+ },
+ "spend_usd": {
+  "gemini": 2.1963591999999976,
+  "openai": 1.7980448999999994,
+  "jev": 1.2228678420000014,
+  "msd": 0.7832215439999991
+ }
+}

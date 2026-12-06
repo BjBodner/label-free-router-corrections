@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-small name_def] done
+[banking77 bge-small name_def] done
+[hwu64 bge-small name_def] done
+[massive_en bge-small name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-large name_def] done
+[banking77 bge-large name_def] done
+[hwu64 bge-large name_def] done
+[massive_en bge-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 e5-large name_def] done
+[banking77 e5-large name_def] done
+[hwu64 e5-large name_def] done
+[massive_en e5-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 gte-large name_def] done
+[banking77 gte-large name_def] done
+[hwu64 gte-large name_def] done
+[massive_en gte-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 modernbert name_def] done
+[banking77 modernbert name_def] done
+[hwu64 modernbert name_def] done
+[massive_en modernbert name_def] done
+                          mean_gain_vs_raw mean_gain_vs_cIS cells_ge_cIS cells_below_raw clinc_oos_auroc n_cells promising promising_vs_sinkhorn
+x_knn_smooth                       0.05387         0.032097           20               0          0.8811      20     False                  True
+x_proto_refine                    0.038158         0.016384           15               5        0.967759      20      True                   NaN
+x_softmax_prior                   0.024693         0.002919           12               5         0.92628      20     False                 False
+x_ot_unbalanced                   0.021836         0.000063           11               5        0.932992      20     False                 False
+centring                           0.02179         0.000016            6               2        0.948768      20     False                   NaN
+centring_inverted_softmax         0.021774              0.0           20               7        0.952628      20     False                   NaN
+sinkhorn                          0.019722        -0.002052           13               5        0.932436      20     False                   NaN
+x_dual_softmax                    0.015168        -0.006606            5               6         0.94928      20     False                 False
+inverted_softmax                  0.011917        -0.009857            1               7        0.948861      20     False                   NaN
+x_csls_k                          0.010385        -0.011388            3               5        0.952817      20     False                 False
+x_dis                             0.010033        -0.011741            2               6        0.923399      20     False                 False
+whitening                         0.007201        -0.014573            5               7        0.924876      20     False                   NaN
+x_mutual_proximity                0.007174          -0.0146            6               6        0.937085      20     False                 False
+option_prior                       0.00716        -0.014613            6               9        0.946536      20     False                   NaN
+x_nicdm                           0.005488        -0.016286            2               5        0.952617      20     False                 False
+x_abtt                            0.001683         -0.02009            0              10        0.942356      20     False                 False
+raw                                    0.0        -0.021774            7               0        0.943567      20     False                   NaN
+csls                             -0.006126        -0.027899            1              10        0.946292      20     False                   NaN
+SCREEN_DONE

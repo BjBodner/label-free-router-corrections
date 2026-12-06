@@ -1,0 +1,11 @@
+# Phase 0 checklist (proposal p.9). status: done | waiting-benjy | todo
+- {item: "Refactor the pilot into a config-driven harness (rebuilt from the proposal; original lost)", status: done}
+- {item: "Cache embeddings per encoder x dataset with provenance (model revision, prefix, dtype, date)", status: done}
+- {item: "Reproduction gate: pilot within +/-0.5 points (iteration 3; full grid iteration 4)", status: done}
+- {item: "Pick dataset sources: BANKING77 PolyAI, HWU64 FastFit, MASSIVE SetFit en-US; splits hashed", status: done}
+- {item: "Fix encoders: pinned revisions, documented query formats, ModernBERT-embed added, GTE pinned to float32", status: done}
+- {item: "Draft definitions for all 351 intents (Sonnet, names only, $0.37)", status: done}
+- {item: "Manual check of the seeded 10% sample (35 intents, definitions/check_sample.md)", status: waiting-benjy}
+- {item: "Choose the hyper-parameter policy: fixed values or a dev-split rule", status: waiting-benjy}
+- {item: "Commit the pre-registration with hashes (scripts/prereg_hashes.py)", status: waiting-benjy}
+- {item: "Embed the datasets with the Arm A embedding APIs and cache the vectors (needs API keys and spend)", status: todo}

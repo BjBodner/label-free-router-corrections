@@ -1,0 +1,9 @@
+{
+ "grouping": "optkm",
+ "m": 2.0,
+ "lam": 0.5,
+ "fit_acc": 0.873,
+ "domain_lam": 1.0,
+ "domain_fit_acc": 0.8693333333333333,
+ "cis_fit_acc": 0.8643333333333334
+}

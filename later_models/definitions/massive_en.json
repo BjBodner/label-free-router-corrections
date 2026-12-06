@@ -1,0 +1,242 @@
+{
+ "alarm query": {
+  "short": "Asks about existing alarms, such as which are set or when the next one rings.",
+  "long": "Covers requests to check, list or confirm alarms already set. It does not create alarms (alarm set) or delete them (alarm remove), and differs from asking the current time or date (datetime query)."
+ },
+ "alarm remove": {
+  "short": "Asks to cancel, delete or turn off an existing alarm.",
+  "long": "Covers requests to remove or disable one or all previously set alarms. It should not be confused with setting a new alarm (alarm set) or merely checking alarms (alarm query)."
+ },
+ "alarm set": {
+  "short": "Asks to create or schedule a new alarm for a given time.",
+  "long": "Covers requests to set, add or change an alarm to ring at a specified time or recurrence. It differs from alarm query (checking alarms), alarm remove (deleting), and calendar set (scheduling events or reminders)."
+ },
+ "audio volume down": {
+  "short": "Asks to lower the speaker or playback volume.",
+  "long": "Covers requests to make sound quieter or reduce volume, by an amount or generally. It is not muting entirely (audio volume mute), raising volume (audio volume up), or setting a specific level (audio volume other)."
+ },
+ "audio volume mute": {
+  "short": "Asks to mute or unmute the sound completely.",
+  "long": "Covers requests to silence audio output or restore sound after muting. It should not be confused with merely lowering volume (audio volume down) or adjusting to a particular level (audio volume other)."
+ },
+ "audio volume other": {
+  "short": "Asks to set volume to a specific level or other non-directional volume change.",
+  "long": "Covers volume requests that are neither plain up, down nor mute, such as setting an exact level or maximum, or asking about the current volume. Differs from audio volume up, down and mute."
+ },
+ "audio volume up": {
+  "short": "Asks to raise the speaker or playback volume.",
+  "long": "Covers requests to make sound louder or increase volume, by an amount or generally. It is not lowering volume (audio volume down), muting (audio volume mute), or setting a specific level (audio volume other)."
+ },
+ "calendar query": {
+  "short": "Asks about events, appointments or schedule entries on the calendar.",
+  "long": "Covers requests to look up what is scheduled, when an event occurs, or who attends. It does not add events (calendar set) or delete them (calendar remove), and differs from asking general date or time facts (datetime query)."
+ },
+ "calendar remove": {
+  "short": "Asks to delete or cancel an event or appointment from the calendar.",
+  "long": "Covers requests to clear, cancel or remove scheduled calendar events. It should not be confused with creating events (calendar set), checking the schedule (calendar query), or removing alarms (alarm remove)."
+ },
+ "calendar set": {
+  "short": "Asks to add or schedule an event, meeting or reminder on the calendar.",
+  "long": "Covers requests to create calendar entries, appointments or reminders with a date or time. It differs from alarm set (ringing alarms), calendar query (looking up events), and lists createoradd (adding list items)."
+ },
+ "cooking query": {
+  "short": "Asks cooking-related factual questions, such as timing, temperature, or ingredient information.",
+  "long": "Covers questions about cooking during or before preparing food, like how long to cook something or ingredient substitutions. It differs from requests for a full recipe or instructions (cooking recipe) and from general knowledge questions."
+ },
+ "cooking recipe": {
+  "short": "Asks for a recipe or step-by-step instructions to prepare a dish.",
+  "long": "Covers requests for how to make a particular food, including ingredients and steps. It should not be confused with narrow cooking questions about time or temperature (cooking query) or ordering prepared food (takeaway)."
+ },
+ "datetime convert": {
+  "short": "Asks to convert a time or date between time zones or locations.",
+  "long": "Covers requests to translate a given time from one place or zone to another. It differs from simply asking the current time or date (datetime query) and from scheduling anything."
+ },
+ "datetime query": {
+  "short": "Asks for the current time, date, or facts about dates and times.",
+  "long": "Covers questions about the time now, today's date, day of the week, or time in a place, and date-related facts such as holidays timing. It is not converting between zones (datetime convert) or checking calendar events (calendar query)."
+ },
+ "email addcontact": {
+  "short": "Asks to save or add a person to the email contacts.",
+  "long": "Covers requests to create a new contact or store an email address for someone. It differs from looking up existing contacts (email querycontact) and from sending or checking emails."
+ },
+ "email query": {
+  "short": "Asks to check, read or search emails in the inbox.",
+  "long": "Covers requests about new, unread or particular received messages, such as whether a message arrived from someone. It does not cover composing and sending (email sendemail) or looking up contact details (email querycontact)."
+ },
+ "email querycontact": {
+  "short": "Asks for contact details of a person, such as their email address.",
+  "long": "Covers requests to look up stored contact information for someone. It differs from adding a contact (email addcontact) and from reading or searching messages (email query)."
+ },
+ "email sendemail": {
+  "short": "Asks to compose, reply to or send an email to someone.",
+  "long": "Covers requests to write and send a new email or reply, including recipient or content. It should not be confused with checking incoming mail (email query) or managing contacts (email addcontact, email querycontact)."
+ },
+ "general greet": {
+  "short": "Greets the assistant or makes social pleasantries like hello or goodbye.",
+  "long": "Covers greetings, farewells and small social courtesies directed at the assistant. It does not include jokes (general joke), odd or personal chit-chat (general quirky), or task requests."
+ },
+ "general joke": {
+  "short": "Asks the assistant to tell a joke or something funny.",
+  "long": "Covers requests for jokes, puns or humorous content. It should not be confused with greetings (general greet) or miscellaneous chit-chat and odd questions (general quirky)."
+ },
+ "general quirky": {
+  "short": "Casual, miscellaneous or unusual conversation that fits no specific task intent.",
+  "long": "Covers chit-chat, opinions, odd or personal questions to the assistant, and unclear requests not matching other intents. It differs from greetings (general greet), jokes (general joke), and factual questions answered by search."
+ },
+ "iot cleaning": {
+  "short": "Asks a smart cleaning device, like a robot vacuum, to start, stop or manage cleaning.",
+  "long": "Covers commands to robot vacuums or similar cleaning appliances, such as starting a clean or returning to base. It does not cover lights, plugs, or coffee machines."
+ },
+ "iot coffee": {
+  "short": "Asks a connected coffee machine to make or prepare coffee.",
+  "long": "Covers commands to brew or prepare coffee or similar drinks on a smart coffee maker. It differs from cooking requests, takeaway orders, and other smart appliance commands."
+ },
+ "iot hue lightchange": {
+  "short": "Asks to change the color or scene of smart lights.",
+  "long": "Covers requests to set smart bulbs to a specific color or tone. It differs from switching lights on or off (iot hue lighton, lightoff) or changing brightness (lightdim, lightup)."
+ },
+ "iot hue lightdim": {
+  "short": "Asks to dim or lower the brightness of smart lights.",
+  "long": "Covers requests to make smart lights darker or less bright. It is not turning them off (iot hue lightoff), increasing brightness (iot hue lightup), or changing color (iot hue lightchange)."
+ },
+ "iot hue lightoff": {
+  "short": "Asks to turn off smart lights.",
+  "long": "Covers requests to switch off lights in a room or all lights. It differs from dimming (iot hue lightdim) and from turning on smart plugs or devices (iot wemo off)."
+ },
+ "iot hue lighton": {
+  "short": "Asks to turn on smart lights.",
+  "long": "Covers requests to switch lights on in a room or throughout. It differs from raising brightness (iot hue lightup), changing color (iot hue lightchange), and smart plug control (iot wemo on)."
+ },
+ "iot hue lightup": {
+  "short": "Asks to brighten or increase the brightness of smart lights.",
+  "long": "Covers requests to make smart lights brighter. It is not turning them on (iot hue lighton), dimming (iot hue lightdim), or changing color (iot hue lightchange)."
+ },
+ "iot wemo off": {
+  "short": "Asks to turn off a smart plug or switch device.",
+  "long": "Covers requests to power off a connected plug or socket-controlled appliance. It differs from turning off lights (iot hue lightoff) and from turning plugs on (iot wemo on)."
+ },
+ "iot wemo on": {
+  "short": "Asks to turn on a smart plug or switch device.",
+  "long": "Covers requests to power on a connected plug or socket-controlled appliance. It differs from turning on lights (iot hue lighton) and from turning plugs off (iot wemo off)."
+ },
+ "lists createoradd": {
+  "short": "Asks to create a list or add items to an existing list.",
+  "long": "Covers requests to make a new to-do, shopping or other list and to add entries to it. It does not cover reading lists (lists query) or deleting (lists remove), and differs from calendar entries."
+ },
+ "lists query": {
+  "short": "Asks to read out or check the contents of a list.",
+  "long": "Covers requests to see what is on a to-do, shopping or other list, or whether an item is on it. It differs from creating or adding (lists createoradd) and deleting (lists remove)."
+ },
+ "lists remove": {
+  "short": "Asks to delete a list or remove items from a list.",
+  "long": "Covers requests to clear a list or take specific entries off it. It should not be confused with adding items (lists createoradd) or reading a list (lists query)."
+ },
+ "music dislikeness": {
+  "short": "Expresses dislike of a song, artist or music currently playing.",
+  "long": "Covers statements that the user does not like the current or a specific music item. It differs from expressing liking (music likeness), asking about music (music query), and adjusting playback settings (music settings)."
+ },
+ "music likeness": {
+  "short": "Expresses liking of a song, artist or music currently playing.",
+  "long": "Covers statements that the user enjoys or loves the current or a specific music item. It differs from expressing dislike (music dislikeness), asking about music (music query), and changing playback settings (music settings)."
+ },
+ "music query": {
+  "short": "Asks for information about music, such as the current song, artist or album.",
+  "long": "Covers questions about what is playing, who performs it, or other music facts. It does not cover playback settings (music settings), expressing preferences (music likeness, dislikeness), or general knowledge questions."
+ },
+ "music settings": {
+  "short": "Asks to change music playback behavior such as play, pause, skip, repeat or shuffle.",
+  "long": "Covers requests to control playback or start specified music, including repeat, shuffle and track navigation. It differs from volume commands (audio volume intents), music facts (music query), and expressing preferences."
+ },
+ "news query": {
+  "short": "Asks for news, headlines or updates on current events or topics.",
+  "long": "Covers requests for latest news, headlines, or news about a person, place or subject. It differs from general factual questions, weather reports, and social media updates."
+ },
+ "play audiobook": {
+  "short": "Asks to play, resume or continue an audiobook.",
+  "long": "Covers requests to listen to an audiobook or a particular book by title. It differs from playing music (music settings) and from playing games (play game)."
+ },
+ "play game": {
+  "short": "Asks to play or start a game with the assistant.",
+  "long": "Covers requests to start or play a voice game, quiz or similar interactive game. It should not be confused with playing music (music settings) or audiobooks (play audiobook)."
+ },
+ "play music": {
+  "short": "Requests to play songs, artists, albums, genres or playlists of music.",
+  "long": "Covers asking the assistant to start, play or queue specific music by title, artist, album, genre or mood. Not for podcasts, radio stations or general audio such as audiobooks, and not for questions about music facts."
+ },
+ "play podcasts": {
+  "short": "Requests to play or resume a podcast show or episode.",
+  "long": "Covers starting a named podcast, a specific episode, or the latest episode of a show. Not for music tracks, live radio stations, or news briefings, and not for recommendations of which podcasts to listen to."
+ },
+ "play radio": {
+  "short": "Requests to tune in to a radio station or live radio broadcast.",
+  "long": "Covers playing a named radio station, frequency or live radio channel, sometimes by genre of station. Not for playing specific songs or albums on demand, podcasts, or general news queries."
+ },
+ "qa currency": {
+  "short": "Questions about currency exchange rates or converting amounts between currencies.",
+  "long": "Covers asking what one currency is worth in another and converting monetary amounts between currencies. Not for stock prices, general arithmetic, or factual questions about a country's money history or definitions."
+ },
+ "qa definition": {
+  "short": "Requests for the meaning or definition of a word or phrase.",
+  "long": "Covers asking what a word, term or expression means, including synonyms or explanations of vocabulary. Not for general factual questions about people, places or events, and not for calculations."
+ },
+ "qa factoid": {
+  "short": "General knowledge questions seeking a specific fact about people, places, things or events.",
+  "long": "Covers factual questions such as who, what, when, where or how many about the world, history, science, geography or public figures. Not for word definitions, maths calculations, currency conversion, stock prices, or weather."
+ },
+ "qa maths": {
+  "short": "Requests to calculate, solve or convert a mathematical expression or quantity.",
+  "long": "Covers arithmetic, percentages, equations and unit conversions asked as calculations. Not for currency conversion, stock prices, or general factual questions that merely contain numbers."
+ },
+ "qa stock": {
+  "short": "Questions about the price or performance of a company's stock or share.",
+  "long": "Covers asking for current or recent stock prices, share values or market performance of a named company or ticker. Not for currency exchange rates, general business facts, or news headlines."
+ },
+ "recommendation events": {
+  "short": "Requests for suggestions of events or things happening to attend.",
+  "long": "Covers asking what concerts, shows, festivals, or other local events are on or worth attending. Not for calendar management of existing events, movie recommendations, or place recommendations such as restaurants."
+ },
+ "recommendation locations": {
+  "short": "Requests for suggestions of nearby places, venues or destinations to visit.",
+  "long": "Covers asking for good restaurants, shops, attractions or other places near a location. Not for events happening at a time, movie suggestions, or navigation, taxi and takeaway ordering requests."
+ },
+ "recommendation movies": {
+  "short": "Requests for suggestions of films to watch or movies showing.",
+  "long": "Covers asking what movies are good, what is playing in cinemas, or what to watch by genre or actor. Not for general factoid questions about a film, event suggestions, or playing media."
+ },
+ "social post": {
+  "short": "Requests to publish or write a post on a social media account.",
+  "long": "Covers composing and posting a status, message or update to social platforms. Not for checking or reading existing social content, notifications or followers, and not for sending emails."
+ },
+ "social query": {
+  "short": "Questions about or requests to view social media activity or account information.",
+  "long": "Covers checking social media feeds, notifications, followers, messages or posts from others. Not for creating new posts, and not for general knowledge or email queries."
+ },
+ "takeaway order": {
+  "short": "Requests to place an order for food delivery or takeaway.",
+  "long": "Covers ordering a meal from a restaurant or takeaway service for delivery or collection. Not for asking about the status or details of an existing order, restaurant recommendations, or cooking recipes."
+ },
+ "takeaway query": {
+  "short": "Questions about takeaway restaurants, menus, or the status of a food order.",
+  "long": "Covers checking opening times, menu availability, delivery time or the status of an existing takeaway order. Not for placing a new order, general restaurant recommendations, or cooking instructions."
+ },
+ "transport query": {
+  "short": "Questions about public transport routes, schedules or how to travel somewhere.",
+  "long": "Covers asking about train, bus or other transit times, connections, and directions or journey options. Not for booking tickets, ordering taxis, or road traffic conditions."
+ },
+ "transport taxi": {
+  "short": "Requests to book, call or check on a taxi or ride-hailing car.",
+  "long": "Covers ordering a cab or ride service to a destination and checking its arrival. Not for public transport timetables, ticket purchases, or road traffic conditions."
+ },
+ "transport ticket": {
+  "short": "Requests to book or buy tickets for trains, buses, flights or other transport.",
+  "long": "Covers purchasing or reserving travel tickets for public or long-distance transport. Not for checking schedules or routes, ordering taxis, or event and movie tickets."
+ },
+ "transport traffic": {
+  "short": "Questions about road traffic conditions, congestion or delays on a route.",
+  "long": "Covers asking how busy the roads are, travel time by car given traffic, or incidents causing delays. Not for public transport timetables, taxi bookings, or ticket purchases."
+ },
+ "weather query": {
+  "short": "Questions about current or forecast weather conditions.",
+  "long": "Covers asking about temperature, rain, snow, wind or general forecasts for a place and time. Not for general factual questions about climate or science, or for controlling smart home devices."
+ }
+}

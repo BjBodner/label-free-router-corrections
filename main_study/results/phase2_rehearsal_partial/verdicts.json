@@ -1,0 +1,220 @@
+{
+ "H4": {
+  "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+  "cells": [
+   {
+    "dataset": "clinc150",
+    "encoder": "bge-small",
+    "n_hub_err": 95,
+    "conf_ratio": 0.6446,
+    "auroc_correct_vs_hub_err": 0.7885,
+    "h4_auroc_lo": 0.7432,
+    "h4_auroc_hi": 0.8323,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "bge-small",
+    "n_hub_err": 41,
+    "conf_ratio": 0.5598,
+    "auroc_correct_vs_hub_err": 0.8466,
+    "h4_auroc_lo": 0.7918,
+    "h4_auroc_hi": 0.8979,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "bge-small",
+    "n_hub_err": 46,
+    "conf_ratio": 0.4612,
+    "auroc_correct_vs_hub_err": 0.8886,
+    "h4_auroc_lo": 0.8384,
+    "h4_auroc_hi": 0.9298,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "bge-small",
+    "n_hub_err": 139,
+    "conf_ratio": 0.4508,
+    "auroc_correct_vs_hub_err": 0.869,
+    "h4_auroc_lo": 0.8403,
+    "h4_auroc_hi": 0.8973,
+    "pass": false
+   }
+  ],
+  "n_required": 20,
+  "n_pass": 0,
+  "supported": null
+ },
+ "H5": {
+  "rule": "CLINC150: raw OOS absorbed by top-10 hubs has 95% CI lower bound > 10/150, and >= 1 correction raises OOS AUROC (bootstrap p, Holm-adjusted across the 7 corrections, < 0.05); supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-small": {
+    "oos_absorbed": 0.09,
+    "ci": [
+     0.04,
+     0.15
+    ],
+    "corrections_raising_auroc_holm": [
+     "option_prior",
+     "inverted_softmax"
+    ],
+    "pass": false
+   }
+  },
+  "n_required": 5,
+  "supported": null
+ },
+ "H6": {
+  "rule": "CLINC150, name_def, K_max: no correction is best (ties included) on accuracy, busiest_ratio and OOS AUROC together, and centring+IS is within 0.5 pt of the best accuracy and on the Pareto front; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-small": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "sinkhorn"
+     ],
+     "oos_auroc": [
+      "csls"
+     ]
+    },
+    "pareto_front": [
+     "option_prior",
+     "csls",
+     "inverted_softmax",
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": true,
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": null
+ },
+ "ECE": {
+  "centring": 0.0436,
+  "centring_inverted_softmax": 0.0432,
+  "csls": 0.0553,
+  "inverted_softmax": 0.051,
+  "option_prior": 0.0579,
+  "raw": 0.0439,
+  "sinkhorn": 0.046,
+  "whitening": 0.0474
+ },
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": {
+  "H4": {
+   "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+   "cells": [
+    {
+     "dataset": "clinc150",
+     "encoder": "bge-small",
+     "n_hub_err": 95,
+     "conf_ratio": 0.6446,
+     "auroc_correct_vs_hub_err": 0.7885,
+     "h4_auroc_lo": 0.7432,
+     "h4_auroc_hi": 0.8323,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "bge-small",
+     "n_hub_err": 41,
+     "conf_ratio": 0.5598,
+     "auroc_correct_vs_hub_err": 0.8466,
+     "h4_auroc_lo": 0.7918,
+     "h4_auroc_hi": 0.8979,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "bge-small",
+     "n_hub_err": 46,
+     "conf_ratio": 0.4612,
+     "auroc_correct_vs_hub_err": 0.8886,
+     "h4_auroc_lo": 0.8384,
+     "h4_auroc_hi": 0.9298,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "bge-small",
+     "n_hub_err": 139,
+     "conf_ratio": 0.4508,
+     "auroc_correct_vs_hub_err": 0.869,
+     "h4_auroc_lo": 0.8403,
+     "h4_auroc_hi": 0.8973,
+     "pass": false
+    }
+   ],
+   "n_required": 19,
+   "n_pass": 0,
+   "supported": null
+  },
+  "H5": {
+   "rule": "CLINC150: raw OOS absorbed by top-10 hubs has 95% CI lower bound > 10/150, and >= 1 correction raises OOS AUROC (bootstrap p, Holm-adjusted across the 7 corrections, < 0.05); supported if a majority of open encoders pass",
+   "per_encoder": {
+    "bge-small": {
+     "oos_absorbed": 0.09,
+     "ci": [
+      0.04,
+      0.15
+     ],
+     "corrections_raising_auroc_holm": [
+      "option_prior",
+      "inverted_softmax"
+     ],
+     "pass": false
+    }
+   },
+   "n_required": 4,
+   "supported": null
+  },
+  "H6": {
+   "rule": "CLINC150, name_def, K_max: no correction is best (ties included) on accuracy, busiest_ratio and OOS AUROC together, and centring+IS is within 0.5 pt of the best accuracy and on the Pareto front; supported if a majority of open encoders pass",
+   "per_encoder": {
+    "bge-small": {
+     "best": {
+      "accuracy": [
+       "sinkhorn"
+      ],
+      "busiest_ratio": [
+       "sinkhorn"
+      ],
+      "oos_auroc": [
+       "csls"
+      ]
+     },
+     "pareto_front": [
+      "option_prior",
+      "csls",
+      "inverted_softmax",
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "no_single_winner": true,
+     "cis_within_0.5pt_and_on_front": true,
+     "pass": true
+    }
+   },
+   "n_required": 4,
+   "supported": null
+  },
+  "ECE": {
+   "centring": 0.0436,
+   "centring_inverted_softmax": 0.0432,
+   "csls": 0.0553,
+   "inverted_softmax": 0.051,
+   "option_prior": 0.0579,
+   "raw": 0.0439,
+   "sinkhorn": 0.046,
+   "whitening": 0.0474
+  },
+  "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ }
+}

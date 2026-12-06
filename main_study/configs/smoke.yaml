@@ -1,0 +1,9 @@
+# Tiny end-to-end check of the runner (not a result).
+run_name: smoke
+datasets: [clinc150]
+encoders: [bge-small]
+option_text: [name]
+ks: [8, 32]
+bank_size: 5000
+bank_seed: 0
+corrections: [raw, inverted_softmax]

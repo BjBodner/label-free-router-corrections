@@ -1,0 +1,892 @@
+{
+ "dataset": "mtop_en",
+ "source": "mteb/mtop_intent en/train.jsonl @9a200bf9; 3 train utterances per intent (fewer if the intent has fewer), seed 20261130",
+ "intents": {
+  "ADD_TIME_TIMER": {
+   "rendered_name": "add time timer",
+   "train_examples": [
+    "Add 15 seconds to the timer.",
+    "Add 30 minutes to timer",
+    "Increase chill out timer by three hours."
+   ]
+  },
+  "ADD_TO_PLAYLIST_MUSIC": {
+   "rendered_name": "add to playlist music",
+   "train_examples": [
+    "save this song to my good playlist",
+    "Can you add this song to me Rock playlist on Spotify?",
+    "Please add this song to my Car playlist."
+   ]
+  },
+  "ANSWER_CALL": {
+   "rendered_name": "answer call",
+   "train_examples": [
+    "can you pick up Espinosa's call",
+    "can you pick up Austin Pate's call",
+    "answer any calls from scott immediantly"
+   ]
+  },
+  "CANCEL_CALL": {
+   "rendered_name": "cancel call",
+   "train_examples": [
+    "Cancel this call"
+   ]
+  },
+  "CANCEL_MESSAGE": {
+   "rendered_name": "cancel message",
+   "train_examples": [
+    "please cancel this video message",
+    "Stop texting",
+    "Don't send it to Braylen"
+   ]
+  },
+  "CREATE_ALARM": {
+   "rendered_name": "create alarm",
+   "train_examples": [
+    "set a repeating alarm for 7 am",
+    "alarm for four minutes from now",
+    "Could you please go off every Thursday at 9 for the next two months?"
+   ]
+  },
+  "CREATE_CALL": {
+   "rendered_name": "create call",
+   "train_examples": [
+    "call Maddison 's granddaughter",
+    "call Lorenzo Lenard Laurelli 's aunt",
+    "start call to family"
+   ]
+  },
+  "CREATE_PLAYLIST_MUSIC": {
+   "rendered_name": "create playlist music",
+   "train_examples": [
+    "Create new radio station",
+    "create a playlist called Songs to Sing in the Car",
+    "Create Beyonce playlist"
+   ]
+  },
+  "CREATE_REMINDER": {
+   "rendered_name": "create reminder",
+   "train_examples": [
+    "start reminder for 45 seconds",
+    "set a reminder for june 13 to watch tv show",
+    "Remind me of my job interview tomorrow at 3 pm"
+   ]
+  },
+  "CREATE_TIMER": {
+   "rendered_name": "create timer",
+   "train_examples": [
+    "set the next timer for 8 minutes",
+    "set timer for 16 seconds",
+    "start time now"
+   ]
+  },
+  "DELETE_ALARM": {
+   "rendered_name": "delete alarm",
+   "train_examples": [
+    "Delete tomorrow's alarm",
+    "please delete any set alarm times",
+    "delete preset alarm"
+   ]
+  },
+  "DELETE_PLAYLIST_MUSIC": {
+   "rendered_name": "delete playlist music",
+   "train_examples": [
+    "delete playlist",
+    "delete my old list",
+    "Delete Enya play list"
+   ]
+  },
+  "DELETE_REMINDER": {
+   "rendered_name": "delete reminder",
+   "train_examples": [
+    "Delete the reminder to pick up groceries tonight",
+    "turn off my reminder to buy orange juice",
+    "take all reminders off for next week"
+   ]
+  },
+  "DELETE_TIMER": {
+   "rendered_name": "delete timer",
+   "train_examples": [
+    "Delete all timers.",
+    "Cancel all my timers.",
+    "cancel the egg timer"
+   ]
+  },
+  "DISLIKE_MUSIC": {
+   "rendered_name": "dislike music",
+   "train_examples": [
+    "unlike this track right now",
+    "Thumbs down on current song.",
+    "unlike music"
+   ]
+  },
+  "DISPREFER": {
+   "rendered_name": "disprefer",
+   "train_examples": [
+    "I don't want sports events",
+    "I don't really like fitness"
+   ]
+  },
+  "END_CALL": {
+   "rendered_name": "end call",
+   "train_examples": [
+    "Bring the call to a stop",
+    "Hurry up and end the call before I receive an overage charge",
+    "hang up the phone"
+   ]
+  },
+  "FAST_FORWARD_MUSIC": {
+   "rendered_name": "fast forward music",
+   "train_examples": [
+    "Jump to the middle of the current song",
+    "Fast forward this song.",
+    "Fast forward that song"
+   ]
+  },
+  "FOLLOW_MUSIC": {
+   "rendered_name": "follow music",
+   "train_examples": [
+    "follow bon iver"
+   ]
+  },
+  "GET_AGE": {
+   "rendered_name": "get age",
+   "train_examples": [
+    "How old is John?",
+    "is Maggie 47 years old this year",
+    "How young is Corrie"
+   ]
+  },
+  "GET_AIRQUALITY": {
+   "rendered_name": "get airquality",
+   "train_examples": [
+    "what is the dew point today",
+    "Is it pollen weather today",
+    "What is the pollen count like today?"
+   ]
+  },
+  "GET_ALARM": {
+   "rendered_name": "get alarm",
+   "train_examples": [
+    "Show me my alarms",
+    "show my alarm",
+    "Please tell me all my alarm times."
+   ]
+  },
+  "GET_ATTENDEE_EVENT": {
+   "rendered_name": "get attendee event",
+   "train_examples": [
+    "Are any of my friends going to Feast of San Gennaro?",
+    "Who's going to Halloween Pumpkin Flotilla?",
+    "Have any of my friends RSVPd yes to Who Gets to Make History? The Story of Monuments and Statues?"
+   ]
+  },
+  "GET_AVAILABILITY": {
+   "rendered_name": "get availability",
+   "train_examples": [
+    "Are there any of my friends online?",
+    "Is anyone I know online",
+    "show who is on"
+   ]
+  },
+  "GET_CALL": {
+   "rendered_name": "get call",
+   "train_examples": [
+    "Show me all missed calls please",
+    "anyone call?",
+    "Which calls did I miss yesterday?"
+   ]
+  },
+  "GET_CALL_CONTACT": {
+   "rendered_name": "get call contact",
+   "train_examples": [
+    "Who called last night at 10:00?",
+    "Who is that calling now?",
+    "Who have I called this week?"
+   ]
+  },
+  "GET_CALL_TIME": {
+   "rendered_name": "get call time",
+   "train_examples": [
+    "When did Sana last call me?",
+    "What time did Alison video call me",
+    "When did Granma call me"
+   ]
+  },
+  "GET_CATEGORY_EVENT": {
+   "rendered_name": "get category event",
+   "train_examples": [
+    "What kind of event is Sleeping Beauty Dreams?",
+    "What kind of event is Soul Summit?",
+    "What type of event is Autumn Moon Festival?"
+   ]
+  },
+  "GET_CONTACT": {
+   "rendered_name": "get contact",
+   "train_examples": [
+    "Who lives in SF?",
+    "does Julia Carvey have a stepbrother?",
+    "can we find my friend from greece"
+   ]
+  },
+  "GET_CONTACT_METHOD": {
+   "rendered_name": "get contact method",
+   "train_examples": [
+    "Please get me Ken's email address",
+    "What is Tom's number",
+    "Email needed for Alexandra Zane"
+   ]
+  },
+  "GET_DATE_TIME_EVENT": {
+   "rendered_name": "get date time event",
+   "train_examples": [
+    "Tell me when Moon Viewing starts",
+    "What time does the concert start tonight in Walnut Creek",
+    "Tell me when Unicorn starts"
+   ]
+  },
+  "GET_DETAILS_NEWS": {
+   "rendered_name": "get details news",
+   "train_examples": [
+    "Details on the hurricane that hit Florida",
+    "Please read details on last night's Rachel Maddow show",
+    "can you give me more details about dead stuck whale to bow of princess cruise ship"
+   ]
+  },
+  "GET_EDUCATION_DEGREE": {
+   "rendered_name": "get education degree",
+   "train_examples": [
+    "Did you finish at UNCW?",
+    "What degree did Megan get at college?",
+    "Does vilda already finished her college study?"
+   ]
+  },
+  "GET_EDUCATION_TIME": {
+   "rendered_name": "get education time",
+   "train_examples": [
+    "When did Sam start univesity?",
+    "When did David begin attending Boston University?",
+    "How long did Gail attend school?"
+   ]
+  },
+  "GET_EMPLOYER": {
+   "rendered_name": "get employer",
+   "train_examples": [
+    "does Paul work for Facebook?",
+    "who does matt work for?",
+    "What company does Mary work for?"
+   ]
+  },
+  "GET_EMPLOYMENT_TIME": {
+   "rendered_name": "get employment time",
+   "train_examples": [
+    "What years was Winston Churchill prime minister of England?",
+    "How many years has Bill worked for Loaf n' Jug?",
+    "How long has Tonya worked for Google?"
+   ]
+  },
+  "GET_EVENT": {
+   "rendered_name": "get event",
+   "train_examples": [
+    "Top things to do in Orlando in the next week",
+    "What is happening tonight in Chicago",
+    "I want to see some events that are popular among my friends"
+   ]
+  },
+  "GET_GENDER": {
+   "rendered_name": "get gender",
+   "train_examples": [
+    "is Alexander a boy ?"
+   ]
+  },
+  "GET_GROUP": {
+   "rendered_name": "get group",
+   "train_examples": [
+    "Which small group is Jamie a part of in Everett?"
+   ]
+  },
+  "GET_INFO_CONTACT": {
+   "rendered_name": "get info contact",
+   "train_examples": [
+    "Tell me about Kristy's boyfriend Steve",
+    "Who is Taylor Swift?",
+    "i want to know more about ryan"
+   ]
+  },
+  "GET_INFO_RECIPES": {
+   "rendered_name": "get info recipes",
+   "train_examples": [
+    "do I fry the chicken first or put it in the oven",
+    "how long does it take for jello to be ready after the prep is complete",
+    "How much sodium is in a slice of bacon"
+   ]
+  },
+  "GET_JOB": {
+   "rendered_name": "get job",
+   "train_examples": [
+    "What is Emily's occupation?",
+    "What Alex does for work?",
+    "Is Dominic a Microsoft Certified Engineer?"
+   ]
+  },
+  "GET_LANGUAGE": {
+   "rendered_name": "get language",
+   "train_examples": [
+    "What languages does Putin speak"
+   ]
+  },
+  "GET_LIFE_EVENT": {
+   "rendered_name": "get life event",
+   "train_examples": [
+    "Is Nick Foles married?",
+    "Has Martin Sheen won an Oscar?",
+    "Did John finish high school?"
+   ]
+  },
+  "GET_LIFE_EVENT_TIME": {
+   "rendered_name": "get life event time",
+   "train_examples": [
+    "What year did Tiger Woods turn pro?",
+    "What year did Carol get promoted to manager?",
+    "Did Joe graduate high school this year?"
+   ]
+  },
+  "GET_LOCATION": {
+   "rendered_name": "get location",
+   "train_examples": [
+    "Where does Jessica live?",
+    "Where does Istiana live?",
+    "Where is James living now?"
+   ]
+  },
+  "GET_LYRICS_MUSIC": {
+   "rendered_name": "get lyrics music",
+   "train_examples": [
+    "i want the lyrics for the song playing",
+    "could you find the words to this song",
+    "show me lyrics for that song"
+   ]
+  },
+  "GET_MAJOR": {
+   "rendered_name": "get major",
+   "train_examples": [
+    "what did al go to school for",
+    "What did Erin get a degree in?",
+    "Did Jen take AP classes in high school?"
+   ]
+  },
+  "GET_MESSAGE": {
+   "rendered_name": "get message",
+   "train_examples": [
+    "Did MJ text me today?",
+    "Show me text messages from Paul via WhatsApp",
+    "Has Lauren sent me anything on Messenger"
+   ]
+  },
+  "GET_MESSAGE_CONTACT": {
+   "rendered_name": "get message contact",
+   "train_examples": [
+    "who messaged me who is that",
+    "who texted me via Messenger",
+    "who sent me happy birthday"
+   ]
+  },
+  "GET_MUTUAL_FRIENDS": {
+   "rendered_name": "get mutual friends",
+   "train_examples": [
+    "mutual friends of Dawn and me",
+    "Find friends of Lee I know too",
+    "Mutual friends of Michelles"
+   ]
+  },
+  "GET_RECIPES": {
+   "rendered_name": "get recipes",
+   "train_examples": [
+    "How to make baked mac n cheese",
+    "tell me the recipe for pull pork",
+    "How to make a cake without egg"
+   ]
+  },
+  "GET_REMINDER": {
+   "rendered_name": "get reminder",
+   "train_examples": [
+    "can you show me my reminders for the taxes",
+    "Show all my medical reminders",
+    "tell me my reminders for today please"
+   ]
+  },
+  "GET_REMINDER_AMOUNT": {
+   "rendered_name": "get reminder amount",
+   "train_examples": [
+    "how many reminders do I have next week?",
+    "How many reminders do I have with AJ?",
+    "Tell me how many reminders I have next week."
+   ]
+  },
+  "GET_REMINDER_DATE_TIME": {
+   "rendered_name": "get reminder date time",
+   "train_examples": [
+    "when is my next dentist reminder",
+    "when is my reminder for coffee with Alex",
+    "What time is my next reminder at?"
+   ]
+  },
+  "GET_REMINDER_LOCATION": {
+   "rendered_name": "get reminder location",
+   "train_examples": [
+    "What is the address of the meeting in tomorrows reminder?",
+    "Where do most of my reminders take place?",
+    "Where is the reminder for Tanya's party on Sunday?"
+   ]
+  },
+  "GET_STORIES_NEWS": {
+   "rendered_name": "get stories news",
+   "train_examples": [
+    "election news today",
+    "What are this morning's headlines?",
+    "Yesterday's local news"
+   ]
+  },
+  "GET_SUNRISE": {
+   "rendered_name": "get sunrise",
+   "train_examples": [
+    "What time is Sun rise tomorrow morning",
+    "What time is sunrise?",
+    "Will there be a sunrise the day after tomorrow at 16th Street Mall"
+   ]
+  },
+  "GET_SUNSET": {
+   "rendered_name": "get sunset",
+   "train_examples": [
+    "Tell me what time sundown is.",
+    "What time is sunset tomorrow?",
+    "When is ninth sunset"
+   ]
+  },
+  "GET_TIMER": {
+   "rendered_name": "get timer",
+   "train_examples": [
+    "How much time is left overall on my timer?",
+    "how much time is left on the oven timer",
+    "How much longer before the timer goes off?"
+   ]
+  },
+  "GET_TRACK_INFO_MUSIC": {
+   "rendered_name": "get track info music",
+   "train_examples": [
+    "who is featured in this song",
+    "How much does this song cost to buy?",
+    "WHO is singing this song?"
+   ]
+  },
+  "GET_UNDERGRAD": {
+   "rendered_name": "get undergrad",
+   "train_examples": [
+    "tell me where does Andrea go to college",
+    "What college does Sarah studied",
+    "What was Susan's First College?"
+   ]
+  },
+  "GET_WEATHER": {
+   "rendered_name": "get weather",
+   "train_examples": [
+    "Should I expect rain tonight?",
+    "what is the average rainfall in the Sahara desert",
+    "how low does the humidity get this time of year"
+   ]
+  },
+  "HELP_REMINDER": {
+   "rendered_name": "help reminder",
+   "train_examples": [
+    "How do I delete my reminders",
+    "Show me how to cancel reminders manually.",
+    "How do I change my reminders for ballet practice?"
+   ]
+  },
+  "HOLD_CALL": {
+   "rendered_name": "hold call",
+   "train_examples": [
+    "Hold on the video call",
+    "hold this call with Kaitlyn for 10 seconds",
+    "put the call from tom on hold"
+   ]
+  },
+  "IGNORE_CALL": {
+   "rendered_name": "ignore call",
+   "train_examples": [
+    "ignore all calls from Lee",
+    "I don't need this call",
+    "ignore calls from Carly"
+   ]
+  },
+  "IS_TRUE_RECIPES": {
+   "rendered_name": "is true recipes",
+   "train_examples": [
+    "Should I boil the water before adding the pasta",
+    "Should I add sugar to tomato sauce",
+    "is there dairy in salad dressing"
+   ]
+  },
+  "LIKE_MUSIC": {
+   "rendered_name": "like music",
+   "train_examples": [
+    "I LIKE THIS SONG.",
+    "Mark song as Favorite",
+    "Favorite this song for me"
+   ]
+  },
+  "LOOP_MUSIC": {
+   "rendered_name": "loop music",
+   "train_examples": [
+    "Keep playing the last song until I tell you to stop.",
+    "add song to repeat",
+    "Can I listen to that song over and over?"
+   ]
+  },
+  "MERGE_CALL": {
+   "rendered_name": "merge call",
+   "train_examples": [
+    "merge another call with this one"
+   ]
+  },
+  "PAUSE_MUSIC": {
+   "rendered_name": "pause music",
+   "train_examples": [
+    "can you pause my spotify",
+    "Pause my music.",
+    "pause current song"
+   ]
+  },
+  "PAUSE_TIMER": {
+   "rendered_name": "pause timer",
+   "train_examples": [
+    "suspend my current timer",
+    "pause stopwatch timer",
+    "Pause activity"
+   ]
+  },
+  "PLAY_MEDIA": {
+   "rendered_name": "play media",
+   "train_examples": [
+    "find me 21 Savage",
+    "find me Ed Sheeran",
+    "Find Tiger Woods covers."
+   ]
+  },
+  "PLAY_MUSIC": {
+   "rendered_name": "play music",
+   "train_examples": [
+    "Play the best solo artist for last year",
+    "Play the most popular country song.",
+    "put on Classical Era"
+   ]
+  },
+  "PREFER": {
+   "rendered_name": "prefer",
+   "train_examples": [
+    "I prefer film events",
+    "I want musical events",
+    "I like theater"
+   ]
+  },
+  "PREVIOUS_TRACK_MUSIC": {
+   "rendered_name": "previous track music",
+   "train_examples": [
+    "replay the last song please",
+    "Repeat the last song",
+    "Can you repeat that last song?"
+   ]
+  },
+  "QUESTION_MUSIC": {
+   "rendered_name": "question music",
+   "train_examples": [
+    "What is the current track list in pop music on Spotify",
+    "What year was this released",
+    "Is there new music for Nelly?"
+   ]
+  },
+  "QUESTION_NEWS": {
+   "rendered_name": "question news",
+   "train_examples": [
+    "What are the lotto numbers from last night?",
+    "Has there been any announcement from Congress today on Tax Reform?",
+    "Has Beyonce had her twins?"
+   ]
+  },
+  "REMOVE_FROM_PLAYLIST_MUSIC": {
+   "rendered_name": "remove from playlist music",
+   "train_examples": [
+    "do not play any DEVO!",
+    "do not play any more justin bieber",
+    "Ban this track."
+   ]
+  },
+  "REPEAT_ALL_MUSIC": {
+   "rendered_name": "repeat all music",
+   "train_examples": [
+    "music repeat all on"
+   ]
+  },
+  "REPEAT_ALL_OFF_MUSIC": {
+   "rendered_name": "repeat all off music",
+   "train_examples": [
+    "repeat all music off",
+    "now keep all music from repeating",
+    "can you stop repeat all of my music?"
+   ]
+  },
+  "REPLAY_MUSIC": {
+   "rendered_name": "replay music",
+   "train_examples": [
+    "Replay the current song",
+    "please repeat song",
+    "Replay this song"
+   ]
+  },
+  "RESTART_TIMER": {
+   "rendered_name": "restart timer",
+   "train_examples": [
+    "reset my timer",
+    "Restart the foot soak timer.",
+    "Reset time on Time OUT timer."
+   ]
+  },
+  "RESUME_CALL": {
+   "rendered_name": "resume call",
+   "train_examples": [
+    "Put me back on the line with Charlie",
+    "Could you resume the call now",
+    "Go back to my call with Chidi"
+   ]
+  },
+  "RESUME_MUSIC": {
+   "rendered_name": "resume music",
+   "train_examples": [
+    "resume track",
+    "Resume playing music.",
+    "Resume the song"
+   ]
+  },
+  "RESUME_TIMER": {
+   "rendered_name": "resume timer",
+   "train_examples": [
+    "Resume the stopwatch",
+    "resume the plank timer",
+    "Resume time"
+   ]
+  },
+  "REWIND_MUSIC": {
+   "rendered_name": "rewind music",
+   "train_examples": [
+    "Rewind ten seconds.",
+    "rewind this song",
+    "Can you rewind"
+   ]
+  },
+  "SEND_MESSAGE": {
+   "rendered_name": "send message",
+   "train_examples": [
+    "Id like you to send a video",
+    "Message Wesley to ask him if he wants to run in the half marathon that I am running in.",
+    "Message Christie that the weekend movie will be her choice."
+   ]
+  },
+  "SET_AVAILABLE": {
+   "rendered_name": "set available",
+   "train_examples": [
+    "Display availability",
+    "i am not busy",
+    "Change availability settings to online."
+   ]
+  },
+  "SET_DEFAULT_PROVIDER_CALLING": {
+   "rendered_name": "set default provider calling",
+   "train_examples": [
+    "use WeChat as my calling provider",
+    "set default calling as Messenger",
+    "put Whatsapp as my default calling"
+   ]
+  },
+  "SET_DEFAULT_PROVIDER_MUSIC": {
+   "rendered_name": "set default provider music",
+   "train_examples": [
+    "Pandora should be set as my default music app.",
+    "Can Pandora be my music application",
+    "I want my music app to be spotify"
+   ]
+  },
+  "SET_RSVP_INTERESTED": {
+   "rendered_name": "set rsvp interested",
+   "train_examples": [
+    "respond interested to Open Stage NYC",
+    "respond interested to Digital Urbanisms Conference",
+    "set my status as maybe for this event"
+   ]
+  },
+  "SET_RSVP_NO": {
+   "rendered_name": "set rsvp no",
+   "train_examples": [
+    "not going to Po' Boy Pop-Up",
+    "RSVP no to Planet Home",
+    "not going to that that event"
+   ]
+  },
+  "SET_RSVP_YES": {
+   "rendered_name": "set rsvp yes",
+   "train_examples": [
+    "going to Bands on the Bayfront",
+    "mark me as going to Sea-Meow Convention",
+    "rsvp yes to Demonology 101"
+   ]
+  },
+  "SET_UNAVAILABLE": {
+   "rendered_name": "set unavailable",
+   "train_examples": [
+    "switch my status from available to not currently available",
+    "Set myself as unavailable temporarily for mom",
+    "Show others I am unavailable"
+   ]
+  },
+  "SHARE_EVENT": {
+   "rendered_name": "share event",
+   "train_examples": [
+    "Send Comic Con to Mary",
+    "Send this games event to Matthias",
+    "Share that first event with Beckett"
+   ]
+  },
+  "SILENCE_ALARM": {
+   "rendered_name": "silence alarm",
+   "train_examples": [
+    "Turn alarm off now",
+    "Shush please",
+    "no more alarm"
+   ]
+  },
+  "SKIP_TRACK_MUSIC": {
+   "rendered_name": "skip track music",
+   "train_examples": [
+    "Skip track now",
+    "please skip this song",
+    "Skip back two tracks please."
+   ]
+  },
+  "SNOOZE_ALARM": {
+   "rendered_name": "snooze alarm",
+   "train_examples": [
+    "Sleep for 5 minutes",
+    "Snooze",
+    "Pause the alarm please"
+   ]
+  },
+  "START_SHUFFLE_MUSIC": {
+   "rendered_name": "start shuffle music",
+   "train_examples": [
+    "open iHeartRadio and play The First Five on shuffle",
+    "open Pandora and play Greatest Hits on shuffle",
+    "open Pandora and play The Albums on shuffle"
+   ]
+  },
+  "STOP_MUSIC": {
+   "rendered_name": "stop music",
+   "train_examples": [
+    "turn off the music",
+    "I want Spotify to stop now",
+    "cancel the last song"
+   ]
+  },
+  "STOP_SHUFFLE_MUSIC": {
+   "rendered_name": "stop shuffle music",
+   "train_examples": [
+    "turn shuffle off"
+   ]
+  },
+  "SUBTRACT_TIME_TIMER": {
+   "rendered_name": "subtract time timer",
+   "train_examples": [
+    "remove 15 minutes from Reading timer",
+    "take 20 minutes off the timer",
+    "Subtract 30 minutes from my timer"
+   ]
+  },
+  "SWITCH_CALL": {
+   "rendered_name": "switch call",
+   "train_examples": [
+    "leave this conversation and switch to the incoming call from my daughter Joe",
+    "End current accept new call",
+    "switch to different call, hang up current"
+   ]
+  },
+  "UNLOOP_MUSIC": {
+   "rendered_name": "unloop music",
+   "train_examples": [
+    "that's enough, no more looping",
+    "turn loop off",
+    "kill the loop"
+   ]
+  },
+  "UPDATE_ALARM": {
+   "rendered_name": "update alarm",
+   "train_examples": [
+    "change alarm to 6 am please",
+    "Update my alarm to 7am",
+    "change my do shopping alarm to 9am"
+   ]
+  },
+  "UPDATE_CALL": {
+   "rendered_name": "update call",
+   "train_examples": [
+    "Have Vanessa Summers taken off the group call",
+    "add my grannies to the call",
+    "Add in Margy Burtschi"
+   ]
+  },
+  "UPDATE_METHOD_CALL": {
+   "rendered_name": "update method call",
+   "train_examples": [
+    "Make this voice call a video call",
+    "Please change this video call to a voice call.",
+    "Change to video call"
+   ]
+  },
+  "UPDATE_REMINDER": {
+   "rendered_name": "update reminder",
+   "train_examples": [
+    "make my cell phone reminder reoccurring",
+    "update reminder for fish market grand opening from 5-10 pm",
+    "Add Lindsey to all reminders related to Ava's soccer games"
+   ]
+  },
+  "UPDATE_REMINDER_DATE_TIME": {
+   "rendered_name": "update reminder date time",
+   "train_examples": [
+    "Change the reminder for the dog's meds to morning and night",
+    "Move my reminder for Mom's retirement party up from Sunday to Friday.",
+    "shuffle the reminders around so that hip hop class is wednesday"
+   ]
+  },
+  "UPDATE_REMINDER_LOCATION": {
+   "rendered_name": "update reminder location",
+   "train_examples": [
+    "Change the location of tomorrow's brunch reminder to Morristown.",
+    "I don't want to go out, can you change the location for the dinner reminder to home?"
+   ]
+  },
+  "UPDATE_REMINDER_TODO": {
+   "rendered_name": "update reminder todo",
+   "train_examples": [
+    "add 'buy eggs' to reminder",
+    "Add milk and bagels to my grocery reminder this week.",
+    "Add butter to my grocery reminder."
+   ]
+  },
+  "UPDATE_TIMER": {
+   "rendered_name": "update timer",
+   "train_examples": [
+    "change timer from now to later",
+    "change the Proofing timer to 11 minutes",
+    "can you reduce the timer in half now"
+   ]
+  }
+ }
+}

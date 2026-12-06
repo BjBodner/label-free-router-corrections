@@ -1,0 +1,144 @@
+{
+ "rule": "Choose the few correction hyperparameters ONCE, on the CLINC150 validation split\n(3,000 in-scope queries; never the test split), and print the values to freeze in\nhubharness/corrections.py and PREREGISTRATION.md section 4.\n\nSelection rule (pre-declared): for each hyperparameter, the grid value with the highest\nmean K = 150 validation accuracy over BGE-small and BGE-large (name options, bank seed 0,\n5,000 unlabelled training utterances). Ties go to the smaller value.\n\n    python scripts/select_hparams.py\n",
+ "table": {
+  "inverted_softmax|c=0.5": {
+   "per_encoder": {
+    "bge-small": 0.74,
+    "bge-large": 0.7746666666666666
+   },
+   "mean": 0.7573333333333333
+  },
+  "inverted_softmax|c=0.75": {
+   "per_encoder": {
+    "bge-small": 0.7466666666666667,
+    "bge-large": 0.7836666666666666
+   },
+   "mean": 0.7651666666666667
+  },
+  "inverted_softmax|c=1.0": {
+   "per_encoder": {
+    "bge-small": 0.7563333333333333,
+    "bge-large": 0.7903333333333333
+   },
+   "mean": 0.7733333333333333
+  },
+  "inverted_softmax|c=1.25": {
+   "per_encoder": {
+    "bge-small": 0.753,
+    "bge-large": 0.784
+   },
+   "mean": 0.7685
+  },
+  "inverted_softmax|c=1.5": {
+   "per_encoder": {
+    "bge-small": 0.7446666666666667,
+    "bge-large": 0.7736666666666666
+   },
+   "mean": 0.7591666666666667
+  },
+  "centring_inverted_softmax|c=0.5": {
+   "per_encoder": {
+    "bge-small": 0.7503333333333333,
+    "bge-large": 0.7776666666666666
+   },
+   "mean": 0.764
+  },
+  "centring_inverted_softmax|c=0.75": {
+   "per_encoder": {
+    "bge-small": 0.7603333333333333,
+    "bge-large": 0.7886666666666666
+   },
+   "mean": 0.7745
+  },
+  "centring_inverted_softmax|c=1.0": {
+   "per_encoder": {
+    "bge-small": 0.76,
+    "bge-large": 0.7866666666666666
+   },
+   "mean": 0.7733333333333333
+  },
+  "centring_inverted_softmax|c=1.25": {
+   "per_encoder": {
+    "bge-small": 0.7483333333333333,
+    "bge-large": 0.769
+   },
+   "mean": 0.7586666666666666
+  },
+  "centring_inverted_softmax|c=1.5": {
+   "per_encoder": {
+    "bge-small": 0.7276666666666667,
+    "bge-large": 0.738
+   },
+   "mean": 0.7328333333333333
+  },
+  "sinkhorn|c=0.5": {
+   "per_encoder": {
+    "bge-small": 0.7416666666666667,
+    "bge-large": 0.7743333333333333
+   },
+   "mean": 0.758
+  },
+  "sinkhorn|c=0.75": {
+   "per_encoder": {
+    "bge-small": 0.752,
+    "bge-large": 0.7826666666666666
+   },
+   "mean": 0.7673333333333333
+  },
+  "sinkhorn|c=1.0": {
+   "per_encoder": {
+    "bge-small": 0.7636666666666667,
+    "bge-large": 0.7933333333333333
+   },
+   "mean": 0.7785
+  },
+  "sinkhorn|c=1.25": {
+   "per_encoder": {
+    "bge-small": 0.7703333333333333,
+    "bge-large": 0.8026666666666666
+   },
+   "mean": 0.7865
+  },
+  "sinkhorn|c=1.5": {
+   "per_encoder": {
+    "bge-small": 0.776,
+    "bge-large": 0.807
+   },
+   "mean": 0.7915000000000001
+  },
+  "whitening|eps=0.1": {
+   "per_encoder": {
+    "bge-small": 0.6246666666666667,
+    "bge-large": 0.5736666666666667
+   },
+   "mean": 0.5991666666666666
+  },
+  "whitening|eps=1.0": {
+   "per_encoder": {
+    "bge-small": 0.6933333333333334,
+    "bge-large": 0.689
+   },
+   "mean": 0.6911666666666667
+  },
+  "whitening|eps=10.0": {
+   "per_encoder": {
+    "bge-small": 0.7363333333333333,
+    "bge-large": 0.7536666666666667
+   },
+   "mean": 0.745
+  },
+  "whitening|eps=100.0": {
+   "per_encoder": {
+    "bge-small": 0.7413333333333333,
+    "bge-large": 0.7603333333333333
+   },
+   "mean": 0.7508333333333332
+  }
+ },
+ "chosen": {
+  "inverted_softmax": "c=1.0",
+  "centring_inverted_softmax": "c=0.75",
+  "sinkhorn": "c=1.5",
+  "whitening": "eps=100.0"
+ }
+}

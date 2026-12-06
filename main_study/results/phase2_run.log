@@ -1,0 +1,170 @@
+
+=== 18:07:48 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders bge-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-small name] 8s
+[clinc150 bge-small name_def] 30s
+[clinc150 bge-small name_long] 9s
+[banking77 bge-small name] 3s
+[banking77 bge-small name_def] 4s
+[banking77 bge-small name_long] 3s
+[hwu64 bge-small name] 2s
+[hwu64 bge-small name_def] 3s
+[hwu64 bge-small name_long] 2s
+[massive_en bge-small name] 3s
+[massive_en bge-small name_def] 4s
+[massive_en bge-small name_long] 3s
+{
+ "H4": null,
+ "H5": null,
+ "H6": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:09:21 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders bge-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-large name] 12s
+[clinc150 bge-large name_def] 31s
+[clinc150 bge-large name_long] 9s
+[banking77 bge-large name] 4s
+[banking77 bge-large name_def] 4s
+[banking77 bge-large name_long] 3s
+[hwu64 bge-large name] 3s
+[hwu64 bge-large name_def] 2s
+[hwu64 bge-large name_long] 2s
+[massive_en bge-large name] 4s
+[massive_en bge-large name_def] 4s
+[massive_en bge-large name_long] 3s
+{
+ "H4": null,
+ "H5": null,
+ "H6": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:11:02 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders e5-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 e5-large name] 11s
+[clinc150 e5-large name_def] 32s
+[clinc150 e5-large name_long] 9s
+[banking77 e5-large name] 4s
+[banking77 e5-large name_def] 4s
+[banking77 e5-large name_long] 3s
+[hwu64 e5-large name] 4s
+[hwu64 e5-large name_def] 2s
+[hwu64 e5-large name_long] 2s
+[massive_en e5-large name] 4s
+[massive_en e5-large name_def] 5s
+[massive_en e5-large name_long] 3s
+{
+ "H4": null,
+ "H5": null,
+ "H6": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:12:45 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders gte-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 gte-large name] 10s
+[clinc150 gte-large name_def] 31s
+[clinc150 gte-large name_long] 10s
+[banking77 gte-large name] 5s
+[banking77 gte-large name_def] 4s
+[banking77 gte-large name_long] 4s
+[hwu64 gte-large name] 3s
+[hwu64 gte-large name_def] 3s
+[hwu64 gte-large name_long] 2s
+[massive_en gte-large name] 3s
+[massive_en gte-large name_def] 4s
+[massive_en gte-large name_long] 4s
+{
+ "H4": null,
+ "H5": null,
+ "H6": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:14:28 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders modernbert
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 modernbert name] 9s
+[clinc150 modernbert name_def] 29s
+[clinc150 modernbert name_long] 9s
+[banking77 modernbert name] 4s
+[banking77 modernbert name_def] 4s
+[banking77 modernbert name_long] 3s
+[hwu64 modernbert name] 3s
+[hwu64 modernbert name_def] 3s
+[hwu64 modernbert name_long] 3s
+[massive_en modernbert name] 4s
+[massive_en modernbert name_def] 4s
+[massive_en modernbert name_long] 3s
+{
+ "H4": null,
+ "H5": null,
+ "H6": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:16:06 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders openai-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 openai-large name] 21s
+[clinc150 openai-large name_def] 32s
+[clinc150 openai-large name_long] 10s
+[banking77 openai-large name] 15s
+[banking77 openai-large name_def] 6s
+[banking77 openai-large name_long] 5s
+[hwu64 openai-large name] 14s
+[hwu64 openai-large name_def] 4s
+[hwu64 openai-large name_long] 3s
+[massive_en openai-large name] 15s
+[massive_en openai-large name_def] 6s
+[massive_en openai-large name_long] 6s
+{
+ "H4": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:18:46 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders openai-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 openai-small name] 11s
+[clinc150 openai-small name_def] 31s
+[clinc150 openai-small name_long] 8s
+[banking77 openai-small name] 5s
+[banking77 openai-small name_def] 4s
+[banking77 openai-small name_long] 3s
+[hwu64 openai-small name] 4s
+[hwu64 openai-small name_def] 3s
+[hwu64 openai-small name_long] 2s
+[massive_en openai-small name] 5s
+[massive_en openai-small name_def] 4s
+[massive_en openai-small name_long] 3s
+{
+ "H4": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}
+
+=== 18:20:39 attempt 1: scripts/phase2_harm.py configs/phase1.yaml --encoders gemini
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 gemini name] 20s
+[clinc150 gemini name_def] 31s
+[clinc150 gemini name_long] 11s
+[banking77 gemini name] 16s
+[banking77 gemini name_def] 6s
+[banking77 gemini name_long] 5s
+[hwu64 gemini name] 13s
+[hwu64 gemini name_def] 4s
+[hwu64 gemini name_long] 4s
+[massive_en gemini name] 15s
+[massive_en gemini name_def] 6s
+[massive_en gemini name_long] 5s
+{
+ "H4": null,
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": "-"
+}

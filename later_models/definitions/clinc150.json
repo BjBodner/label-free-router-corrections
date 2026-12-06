@@ -1,0 +1,602 @@
+{
+ "restaurant reviews": {
+  "short": "Asking for ratings, reviews, or opinions about restaurants or dining places.",
+  "long": "Covers requests for reviews, star ratings, or reputation of a specific restaurant or of restaurants nearby. Not for booking a table (restaurant reservation), checking if a place takes reservations (accept reservations), or nutrition details."
+ },
+ "nutrition info": {
+  "short": "Asking for calorie or nutrient content of a food or dish.",
+  "long": "Covers requests for calories, macros, vitamins, or other nutritional values of foods, ingredients, or meals. Not for restaurant reviews, unit conversions of ingredient amounts (measurement conversion), or cooking instructions."
+ },
+ "account blocked": {
+  "short": "Reporting or asking about a bank account that is blocked, locked, or inaccessible.",
+  "long": "Covers situations where the user's account appears locked, suspended, or blocked and they ask why or how to fix it. Not for deliberately freezing an account (freeze account) or reporting a lost card (report lost card)."
+ },
+ "oil change how": {
+  "short": "Asking how to perform an oil change on a vehicle.",
+  "long": "Covers requests for steps, instructions, or guidance on changing a car's engine oil. Not for when the oil was last changed or service history (last maintenance), nor for fuel type questions (gas type)."
+ },
+ "time": {
+  "short": "Asking for the current time or the time in a location.",
+  "long": "Covers requests for the current time, locally or in another city or time zone. Not for setting a timer (timer), scheduling meetings, or asking about weather or traffic travel time."
+ },
+ "weather": {
+  "short": "Asking about current or forecasted weather conditions.",
+  "long": "Covers requests for temperature, rain, snow, forecasts, or other conditions at a place or time. Not for traffic conditions (traffic) or the current time (time)."
+ },
+ "redeem rewards": {
+  "short": "Asking to use or redeem credit card points, miles, or rewards.",
+  "long": "Covers requests to cash in, spend, or apply accumulated rewards points, miles, or cash back. Not for improving a credit score, checking an account balance, or interest rate questions."
+ },
+ "interest rate": {
+  "short": "Asking about the interest rate or APR on an account or card.",
+  "long": "Covers questions about the interest rate or APR for a credit card, loan, or bank account. Not for account balances (balance), bill amounts (bill balance), or currency exchange rates (exchange rate)."
+ },
+ "gas type": {
+  "short": "Asking what type or grade of fuel a vehicle needs.",
+  "long": "Covers questions about the correct fuel, octane grade, or gasoline versus diesel for a car. Not for how to change oil (oil change how), maintenance history (last maintenance), or jump-starting."
+ },
+ "accept reservations": {
+  "short": "Asking whether a restaurant takes reservations.",
+  "long": "Covers questions about whether a particular restaurant accepts or requires reservations. Not for actually booking a table (restaurant reservation) or for reviews of the restaurant (restaurant reviews)."
+ },
+ "smart home": {
+  "short": "Asking to control or query smart home devices.",
+  "long": "Covers commands for connected household devices such as lights, thermostats, locks, or appliances. Not for general weather questions, timers, or phone calls and texts."
+ },
+ "user name": {
+  "short": "Asking what the assistant knows as the user's name.",
+  "long": "Covers questions asking the assistant to state the user's own name, or what name it has on record for them. Not for asking the assistant's name or for changing settings like language."
+ },
+ "report lost card": {
+  "short": "Reporting a lost or stolen credit or debit card.",
+  "long": "Covers notifying the assistant that a bank or credit card is lost, missing, or stolen so it can be cancelled or replaced. Not for freezing an account (freeze account) or an already blocked account (account blocked)."
+ },
+ "repeat": {
+  "short": "Asking the assistant to say its previous response again.",
+  "long": "Covers requests to repeat, say again, or restate what the assistant just said. Not for replaying a song or restating information that is a new query."
+ },
+ "whisper mode": {
+  "short": "Asking the assistant to speak more quietly or switch to whisper mode.",
+  "long": "Covers requests to lower voice volume or respond in a whisper or quiet voice. Not for changing language (change language) or smart home volume controls."
+ },
+ "what are your hobbies": {
+  "short": "Asking the assistant about its own hobbies or interests.",
+  "long": "Covers small talk questions about what the assistant likes to do or its pastimes. Not for questions about pets (do you have pets), the meaning of life, or requests for jokes."
+ },
+ "order": {
+  "short": "Asking to place or check an order for goods or food.",
+  "long": "Covers requests to purchase, order, or track an order of items or takeout. Not for restaurant table bookings (restaurant reservation) or ride requests (uber)."
+ },
+ "jump start": {
+  "short": "Asking how to jump-start a car with a dead battery.",
+  "long": "Covers requests for instructions on jump-starting a vehicle or dealing with a dead battery. Not for oil changes (oil change how), fuel type (gas type), or maintenance history (last maintenance)."
+ },
+ "schedule meeting": {
+  "short": "Asking to create or book a new meeting on the calendar.",
+  "long": "Covers requests to set up, schedule, or add a meeting with a time, date, or attendees. Not for looking up existing meetings (meeting schedule) or setting timers."
+ },
+ "meeting schedule": {
+  "short": "Asking what meetings are already on the calendar.",
+  "long": "Covers requests to view or check existing meetings or the agenda for a day or time. Not for creating a new meeting (schedule meeting) or asking the current time."
+ },
+ "freeze account": {
+  "short": "Asking to freeze or temporarily lock a bank or card account.",
+  "long": "Covers deliberate requests to freeze or suspend an account or card to prevent use. Not for reporting a lost or stolen card (report lost card) or complaints about an account already blocked (account blocked)."
+ },
+ "what song": {
+  "short": "Asking to identify the song currently playing.",
+  "long": "Covers requests to name the song or artist playing right now. Not for requests to play music, or general music recommendations."
+ },
+ "meaning of life": {
+  "short": "Asking the assistant about the meaning of life.",
+  "long": "Covers philosophical questions about life's purpose or meaning. Not for questions about the assistant's hobbies, pets, or requests for jokes."
+ },
+ "restaurant reservation": {
+  "short": "Asking to book a table at a restaurant.",
+  "long": "Covers requests to make a reservation with a restaurant for a given date, time, and party size. Not for asking whether a place accepts reservations (accept reservations) or for reviews (restaurant reviews)."
+ },
+ "traffic": {
+  "short": "Asking about traffic conditions or travel time on a route.",
+  "long": "Covers requests about congestion, delays, or commute time due to traffic. Not for weather conditions, ride booking (uber), or the current time (time)."
+ },
+ "make call": {
+  "short": "Asking to place a phone call to a contact or number.",
+  "long": "Covers requests to call a person or number. Not for sending text messages (text) or smart home controls."
+ },
+ "text": {
+  "short": "Asking to send a text message to a contact.",
+  "long": "Covers requests to compose and send an SMS or text message to a person or number. Not for phone calls (make call)."
+ },
+ "bill balance": {
+  "short": "Asking how much is owed on a bill.",
+  "long": "Covers questions about the amount due or outstanding on a bill such as utilities or credit card statements. Not for bank account balance (balance) or interest rates (interest rate)."
+ },
+ "improve credit score": {
+  "short": "Asking how to raise or improve a credit score.",
+  "long": "Covers requests for advice or steps to increase credit score. Not for rewards redemption, interest rates, or checking account balances."
+ },
+ "change language": {
+  "short": "Asking the assistant to switch to a different language.",
+  "long": "Covers requests to change the language the assistant speaks or responds in. Not for whisper mode or translating a phrase."
+ },
+ "no": {
+  "short": "A negative reply such as no, nope, or declining.",
+  "long": "Covers short negative responses that decline or disagree with the assistant's prompt or question. Not for substantive requests, or for repeat requests."
+ },
+ "measurement conversion": {
+  "short": "Asking to convert between units of measurement.",
+  "long": "Covers requests to convert quantities such as cups to ounces, miles to kilometers, or Celsius to Fahrenheit. Not for currency conversion (exchange rate) or nutrition values."
+ },
+ "timer": {
+  "short": "Asking to set, check, or cancel a countdown timer.",
+  "long": "Covers requests to start a timer for a duration or manage an existing one. Not for asking the current time (time) or scheduling meetings."
+ },
+ "flip coin": {
+  "short": "Asking the assistant to flip a coin.",
+  "long": "Covers requests for a random heads or tails result. Not for jokes or other chance-based or small-talk requests."
+ },
+ "do you have pets": {
+  "short": "Asking the assistant whether it has pets.",
+  "long": "Covers small talk questions about whether the assistant owns or has animals. Not for what-are-your-hobbies questions or meaning of life."
+ },
+ "balance": {
+  "short": "Asking for the balance of a bank or card account.",
+  "long": "Covers requests for current funds or available balance in a checking, savings, or card account. Not for amounts due on bills (bill balance) or interest rates (interest rate)."
+ },
+ "tell joke": {
+  "short": "Asking the assistant to tell a joke.",
+  "long": "Covers requests for a joke or something funny. Not for coin flips, questions about hobbies, or the meaning of life."
+ },
+ "last maintenance": {
+  "short": "Asking when a vehicle was last serviced.",
+  "long": "Covers questions about the date or record of the most recent maintenance, such as an oil change. Not for how to do maintenance (oil change how) or fuel type (gas type)."
+ },
+ "exchange rate": {
+  "short": "Asking for the exchange rate between currencies.",
+  "long": "Covers requests for the current value of one currency in another or currency conversion. Not for unit conversion (measurement conversion) or interest rates (interest rate)."
+ },
+ "uber": {
+  "short": "Asking to book or check a ride from a ride-hailing service.",
+  "long": "Covers requests to call an Uber or similar ride, or get ride status or estimates. Not for traffic conditions (traffic) or ordering goods or food (order)."
+ },
+ "car rental": {
+  "short": "Requests to reserve, book, or inquire about renting a car for a trip.",
+  "long": "Covers renting a vehicle from an agency, including availability, pickup, and booking details. Not for owning-car maintenance, ride directions, or flight and hotel bookings."
+ },
+ "credit limit": {
+  "short": "Questions about the maximum spending limit on a credit card.",
+  "long": "Covers asking what a card's credit limit is, or requesting an increase or change to it. Not for rewards balances, credit scores, or declined transactions."
+ },
+ "shopping list": {
+  "short": "Requests to view, add to, or remove items on a shopping list.",
+  "long": "Covers managing a list of groceries or goods to buy. Not for general tasks (todo list), reminders, or meal ideas."
+ },
+ "expiration date": {
+  "short": "Questions about when a card or document expires.",
+  "long": "Covers asking for the expiration date of a credit or debit card, or similar account documents. Not for food freshness (food last), visa rules, or insurance policy changes."
+ },
+ "routing": {
+  "short": "Requests for a bank's routing number.",
+  "long": "Covers asking for the routing number used for bank transfers or direct deposit. Not for navigation routes (directions) or transaction history."
+ },
+ "meal suggestion": {
+  "short": "Requests for ideas on what to eat or cook for a meal.",
+  "long": "Covers asking for dish, recipe, or dining recommendations for breakfast, lunch, or dinner. Not for how long food keeps (food last) or shopping list management."
+ },
+ "tire change": {
+  "short": "Questions or requests about changing or replacing a vehicle's tire.",
+  "long": "Covers how to change a flat or worn tire and related instructions. Not for tire pressure checks, general car rental, or other car maintenance topics."
+ },
+ "todo list": {
+  "short": "Requests to view, create, or read out a todo list of tasks.",
+  "long": "Covers asking about or building a list of tasks to complete. Not for editing existing entries (todo list update), timed reminders, or shopping lists."
+ },
+ "card declined": {
+  "short": "Reports or questions about a credit or debit card being declined.",
+  "long": "Covers asking why a card payment was refused or not accepted. Not for fraud reports, credit limit inquiries, or general transaction history."
+ },
+ "rewards balance": {
+  "short": "Questions about the points or rewards balance on a card or account.",
+  "long": "Covers asking how many reward points, miles, or cashback are available. Not for credit limit, credit score, or spending history."
+ },
+ "change accent": {
+  "short": "Requests to change the assistant's speaking accent or voice style.",
+  "long": "Covers asking the assistant to speak with a different accent or voice. Not for changing its name, translating text, or spelling words."
+ },
+ "vaccines": {
+  "short": "Questions about required or recommended vaccinations, especially for travel.",
+  "long": "Covers which shots or immunizations are needed for a destination or health purpose. Not for visa and entry document requirements (international visa) or insurance."
+ },
+ "reminder update": {
+  "short": "Requests to modify, reschedule, or delete an existing reminder.",
+  "long": "Covers editing the time, content, or status of a reminder already set. Not for creating a new reminder (reminder) or editing todo items (todo list update)."
+ },
+ "food last": {
+  "short": "Questions about how long food stays fresh or safe to eat.",
+  "long": "Covers shelf life and storage duration of food items, leftovers, or groceries. Not for card or document expiration, or meal ideas."
+ },
+ "change ai name": {
+  "short": "Requests to rename the assistant or give it a new name.",
+  "long": "Covers the user wanting to assign a different name to the assistant. Not for asking what its current name is (what is your name) or changing its accent."
+ },
+ "bill due": {
+  "short": "Questions about when a bill payment is due or its due amount.",
+  "long": "Covers asking about due dates or upcoming payments for utility, credit card, or other bills. Not for payday, transaction history, or reminders in general."
+ },
+ "who do you work for": {
+  "short": "Questions about which company or entity the assistant works for or was made by.",
+  "long": "Covers asking about the assistant's employer, creator, or affiliation. Not for its name or where it is from."
+ },
+ "share location": {
+  "short": "Requests to send or share the user's current location with someone.",
+  "long": "Covers sharing the user's present position with a contact. Not for asking for directions, distance, or the assistant's own origin."
+ },
+ "international visa": {
+  "short": "Questions about visa requirements or applications for international travel.",
+  "long": "Covers whether a visa is needed, how to obtain one, and entry documents for foreign countries. Not for vaccines, flights, or carry-on rules."
+ },
+ "calendar": {
+  "short": "Requests to check, view, or add events on the calendar.",
+  "long": "Covers scheduling and looking up events, meetings, and appointments. Not for reminders, todo tasks, or timezone questions."
+ },
+ "translate": {
+  "short": "Requests to translate a word or phrase into another language.",
+  "long": "Covers converting text or phrases between languages. Not for spelling words, changing accent, or general language settings."
+ },
+ "carry on": {
+  "short": "Questions about carry-on baggage rules or what can be brought on a plane.",
+  "long": "Covers allowed items, size limits, and policies for cabin luggage. Not for booking flights or checking flight status."
+ },
+ "book flight": {
+  "short": "Requests to search for and book airline flights.",
+  "long": "Covers reserving plane tickets for a trip. Not for checking the status of an existing flight, carry-on rules, or car rentals."
+ },
+ "insurance change": {
+  "short": "Requests to change or update an insurance policy or its details.",
+  "long": "Covers modifying coverage, beneficiaries, or policy information. Not for general insurance questions (insurance) or fraud reports."
+ },
+ "todo list update": {
+  "short": "Requests to add, remove, or modify items on an existing todo list.",
+  "long": "Covers editing tasks already on a todo list, such as marking done or adding entries. Not for viewing the list (todo list) or editing reminders."
+ },
+ "timezone": {
+  "short": "Questions about the current time or time difference in a location.",
+  "long": "Covers asking what time zone or local time applies somewhere. Not for calendar events, reminders, or flight schedules."
+ },
+ "cancel reservation": {
+  "short": "Requests to cancel a booking such as a hotel, restaurant, or travel reservation.",
+  "long": "Covers canceling an existing reservation. Not for making new bookings, or for changing reminders or calendar events."
+ },
+ "transactions": {
+  "short": "Requests to view or look up specific recent account transactions.",
+  "long": "Covers checking individual charges, deposits, or payments on an account. Not for aggregate spending summaries (spending history) or declined cards."
+ },
+ "credit score": {
+  "short": "Questions about the user's credit score or credit rating.",
+  "long": "Covers asking for the current credit score or how it is doing. Not for credit limit, rewards balance, or fraud."
+ },
+ "report fraud": {
+  "short": "Reports of suspected fraud or unauthorized activity on an account or card.",
+  "long": "Covers notifying about stolen cards, unrecognized charges, or scams. Not for declined cards or ordinary transaction lookups."
+ },
+ "spending history": {
+  "short": "Requests for a summary of spending over a period or by category.",
+  "long": "Covers aggregated spending patterns and totals. Not for looking up individual transactions (transactions) or bill due dates."
+ },
+ "directions": {
+  "short": "Requests for navigation directions to a destination.",
+  "long": "Covers how to get from one place to another by road or transit. Not for distance-only questions, route-optimization of banking (routing), or location sharing."
+ },
+ "spelling": {
+  "short": "Requests to spell a word or confirm its spelling.",
+  "long": "Covers asking how a word is spelled or to spell it out. Not for translation or definitions."
+ },
+ "insurance": {
+  "short": "General questions about insurance coverage, plans, or policy information.",
+  "long": "Covers asking about insurance details, benefits, or eligibility. Not for requests to modify a policy (insurance change)."
+ },
+ "what is your name": {
+  "short": "Questions asking the assistant's name.",
+  "long": "Covers asking what the assistant is called. Not for renaming it (change ai name) or asking who it works for."
+ },
+ "reminder": {
+  "short": "Requests to set a new reminder for a task or time.",
+  "long": "Covers creating a reminder to be notified about something later. Not for editing existing reminders (reminder update), calendar events, or todo lists."
+ },
+ "where are you from": {
+  "short": "Questions about the assistant's origin or where it comes from.",
+  "long": "Covers asking where the assistant was born, made, or based. Not for its name, employer, or the user's location."
+ },
+ "distance": {
+  "short": "Questions about how far one place is from another.",
+  "long": "Covers asking for the distance between locations. Not for turn-by-turn directions or travel time on a route."
+ },
+ "payday": {
+  "short": "Questions about when the user's next paycheck arrives.",
+  "long": "Covers asking about pay dates or salary deposit timing. Not for bills due, transactions, or spending."
+ },
+ "flight status": {
+  "short": "Requests for the status of an existing flight, such as delays or arrival.",
+  "long": "Covers checking whether a flight is on time, delayed, or its gate and arrival information. Not for booking flights or baggage rules."
+ },
+ "find phone": {
+  "short": "Asks the assistant to locate or ring the user's lost or misplaced phone.",
+  "long": "Requests to track down, ping, or locate the user's own mobile phone. Not about playing music, setting alarms, or phone plug or charger types."
+ },
+ "greeting": {
+  "short": "Opens the conversation with a hello or similar salutation to the assistant.",
+  "long": "Casual hellos, hi, hey, or good morning directed at the assistant to begin an interaction. Not a farewell, a question about the assistant's identity, or a request for a task."
+ },
+ "alarm": {
+  "short": "Asks to set, check, change, or cancel an alarm or wake-up timer.",
+  "long": "Requests about alarms that ring at a specific time, including setting, viewing, or turning them off. Not about calendar events, reminders of appointments, or cooking durations."
+ },
+ "order status": {
+  "short": "Asks where an order is or when a purchased item will arrive.",
+  "long": "Requests to track or check the progress, shipping, or delivery of a purchase or online order. Not about application status, PTO request status, or reservation confirmation."
+ },
+ "confirm reservation": {
+  "short": "Asks to verify that a booking or reservation is confirmed and in place.",
+  "long": "Requests to check that a restaurant, hotel, or similar reservation was successfully made or still stands. Not about making a new hotel booking or checking an order's delivery."
+ },
+ "cook time": {
+  "short": "Asks how long to cook or prepare a food item.",
+  "long": "Requests about the amount of time a dish or ingredient needs to cook, bake, boil, or grill. Not about full recipes, ingredient lists, or setting an alarm."
+ },
+ "damaged card": {
+  "short": "Reports a bank or credit card that is broken, damaged, or unusable.",
+  "long": "Statements that a physical card is cracked, bent, demagnetized, or not working because of damage. Not about requesting a new card in general, the time a replacement takes, or changing a PIN."
+ },
+ "reset settings": {
+  "short": "Asks to restore the assistant's settings to their defaults.",
+  "long": "Requests to reset, clear, or factory-restore the assistant's configuration or preferences. Not about changing speech speed, PINs, or phone and device location."
+ },
+ "pin change": {
+  "short": "Asks to change or update the PIN for a bank or credit card.",
+  "long": "Requests to set a new personal identification number on a payment card. Not about reporting a damaged card, getting a new card, or changing credit limits."
+ },
+ "replacement card duration": {
+  "short": "Asks how long it takes to receive a replacement card.",
+  "long": "Questions about the delivery time or waiting period for a replacement bank or credit card. Not about reporting the damage itself or applying for a brand-new card."
+ },
+ "new card": {
+  "short": "Asks to apply for, open, or be issued a new bank or credit card.",
+  "long": "Requests to get a new card, such as a new credit or debit card account or an additional card. Not about damaged cards, replacement timing, PIN changes, or credit limit changes."
+ },
+ "roll dice": {
+  "short": "Asks the assistant to roll one or more dice.",
+  "long": "Requests to simulate dice rolls, including specifying the number of dice or sides. Not about other games, random facts, or small talk."
+ },
+ "income": {
+  "short": "Asks about the user's income, salary, or earnings.",
+  "long": "Questions about how much the user earns, such as annual salary or pay amount. Not about taxes, direct deposit setup, or 401k rollovers."
+ },
+ "taxes": {
+  "short": "Asks about tax matters such as tax rates, filing, or amounts owed.",
+  "long": "Requests about taxes, including tax information, deadlines, or how much tax applies to the user. Not about income amounts, direct deposit, or paying a bill."
+ },
+ "date": {
+  "short": "Asks for today's date or the current day.",
+  "long": "Questions about what the date or day is today. Not about setting alarms, updating the calendar, or checking the time of a reservation."
+ },
+ "who made you": {
+  "short": "Asks who created, built, or developed the assistant.",
+  "long": "Questions about the assistant's creator, developer, or the company behind it. Not about whether it is a bot, its age, or what it can do."
+ },
+ "pto request": {
+  "short": "Asks to submit or request paid time off from work.",
+  "long": "Requests to file vacation or paid time off for specific dates. Not about checking the status of an existing request or updating a personal calendar."
+ },
+ "tire pressure": {
+  "short": "Asks about the air pressure of the car's tires.",
+  "long": "Requests to check or learn the proper or current tire pressure for a vehicle. Not about gas, traffic, or other vehicle maintenance matters."
+ },
+ "how old are you": {
+  "short": "Asks the assistant's age or how long it has existed.",
+  "long": "Questions about the assistant's age or birthday. Not about who created it, whether it is a bot, or its capabilities."
+ },
+ "rollover 401k": {
+  "short": "Asks about rolling over a 401k retirement account.",
+  "long": "Requests on moving or transferring a 401k to another retirement account or provider. Not about general income, taxes, or direct deposit."
+ },
+ "pto request status": {
+  "short": "Asks whether a submitted paid time off request has been approved or is pending.",
+  "long": "Requests to check the status of an existing PTO or vacation request. Not about submitting a new request or checking a job application status."
+ },
+ "how busy": {
+  "short": "Asks how crowded or busy a place is at a given time.",
+  "long": "Questions about how busy, crowded, or full a restaurant, store, or venue is or will be. Not about reservation confirmation or booking, or road traffic."
+ },
+ "application status": {
+  "short": "Asks about the progress or outcome of a submitted application.",
+  "long": "Requests to check the status of a credit card, loan, or similar application. Not about order tracking or PTO request status."
+ },
+ "recipe": {
+  "short": "Asks for a recipe or instructions to make a dish.",
+  "long": "Requests for how to prepare a particular meal or food, including steps. Not about only the ingredient list, cook time, or dining reservations."
+ },
+ "calendar update": {
+  "short": "Asks to add, change, or remove an event on the user's calendar.",
+  "long": "Requests to schedule or modify calendar entries and appointments. Not about alarms, PTO requests, or asking the date."
+ },
+ "play music": {
+  "short": "Asks the assistant to play a song, artist, or music.",
+  "long": "Requests to start playing music or a specific track, album, artist, or genre. Not about skipping to the next song or changing speech speed."
+ },
+ "yes": {
+  "short": "Gives an affirmative answer or confirmation to the assistant.",
+  "long": "Short replies such as yes, sure, or okay that agree with or confirm something. Not a greeting or a request for a particular task."
+ },
+ "direct deposit": {
+  "short": "Asks about setting up or checking direct deposit of pay.",
+  "long": "Requests regarding direct deposit details, such as enrolling, updating accounts, or confirming deposits. Not about income amounts, taxes, or paying bills."
+ },
+ "credit limit change": {
+  "short": "Asks to raise or lower the credit limit on a credit card.",
+  "long": "Requests to increase or decrease a card's credit limit. Not about getting a new card, changing a PIN, or application status."
+ },
+ "gas": {
+  "short": "Asks about fuel level, gas prices, or finding gas for the car.",
+  "long": "Requests about gasoline, such as how much fuel remains, where to buy it, or its cost. Not about tire pressure or other vehicle maintenance."
+ },
+ "pay bill": {
+  "short": "Asks to pay a bill or check payment of a bill.",
+  "long": "Requests to make a payment on a utility, credit card, or other bill. Not about direct deposit, taxes, or income."
+ },
+ "ingredients list": {
+  "short": "Asks what ingredients a dish requires.",
+  "long": "Requests for the list of ingredients needed for a recipe or food item. Not about the full cooking steps, cook time, or substitutions."
+ },
+ "lost luggage": {
+  "short": "Reports or asks about luggage lost during travel.",
+  "long": "Statements or requests about missing, delayed, or misplaced baggage on a trip. Not about order tracking or finding a lost phone."
+ },
+ "goodbye": {
+  "short": "Ends the conversation with a farewell to the assistant.",
+  "long": "Expressions such as bye or see you later signaling the end of the interaction. Not a greeting or a yes or no reply."
+ },
+ "what can i ask you": {
+  "short": "Asks what the assistant can do or which questions it can handle.",
+  "long": "Requests for the assistant's capabilities, features, or example topics. Not about who made it, its age, or whether it is a bot."
+ },
+ "book hotel": {
+  "short": "Asks to find and reserve a hotel room.",
+  "long": "Requests to book lodging for specific dates or a destination. Not about confirming an existing reservation or lost luggage."
+ },
+ "are you a bot": {
+  "short": "Asks whether the assistant is a human or an artificial program.",
+  "long": "Questions about whether the user is talking to a real person or an AI. Not about who created it, its age, or its abilities."
+ },
+ "next song": {
+  "short": "Asks to skip to the next track during playback.",
+  "long": "Requests to advance to the following song in the current music queue. Not about starting music or picking a specific song."
+ },
+ "change speed": {
+  "short": "Asks to make the assistant speak faster or slower.",
+  "long": "Requests to adjust the assistant's speech rate. Not about resetting all settings, music playback, or driving speed."
+ },
+ "plug type": {
+  "short": "Asks what electrical plug or outlet type is used in a destination.",
+  "long": "Questions about the type of power plug or adapter needed when traveling to a country. Not about phone location or device settings."
+ },
+ "maybe": {
+  "short": "User expresses uncertainty or a non-committal answer such as maybe, perhaps, or possibly.",
+  "long": "Covers tentative, undecided replies that neither confirm nor reject something. Not for clear agreement or refusal, and not for requests to cancel or for general small talk."
+ },
+ "w2": {
+  "short": "User asks about their W-2 tax form, including how to get it or when it arrives.",
+  "long": "Covers requests to find, receive, or check the status of a W-2 wage and tax statement from an employer. Not for general pay questions, PTO information, or other tax documents unrelated to the W-2."
+ },
+ "oil change when": {
+  "short": "User asks when their vehicle's oil change is due or was last done.",
+  "long": "Covers questions about timing or schedule of the next oil change based on mileage or date. Not for booking a service appointment, which is schedule maintenance, or for fuel efficiency questions, which are mpg."
+ },
+ "thank you": {
+  "short": "User thanks the assistant or expresses gratitude.",
+  "long": "Covers expressions of appreciation after the assistant helps. Not for requests or questions, and not for greetings or other small talk."
+ },
+ "shopping list update": {
+  "short": "User wants to add items to or remove items from their shopping list.",
+  "long": "Covers changes to a shopping or grocery list, such as adding, removing, or editing entries. Not for ingredient substitutions, restaurant suggestions, or updating music playlists."
+ },
+ "pto balance": {
+  "short": "User asks how much paid time off they have remaining or available.",
+  "long": "Covers questions about accrued, remaining, or available vacation and PTO days or hours. Not for how much PTO has been taken, which is pto used, and not for requesting time off."
+ },
+ "order checks": {
+  "short": "User wants to order new checks for their bank account.",
+  "long": "Covers requests to order, reorder, or get a new checkbook from a bank. Not for transferring money, checking balances, or other banking actions."
+ },
+ "travel alert": {
+  "short": "User asks about travel advisories, warnings, or safety alerts for a destination.",
+  "long": "Covers questions about official or current alerts, warnings, or safety conditions affecting travel to a place. Not for notifying a bank of travel plans, which is travel notification, and not for destination recommendations, which are travel suggestion."
+ },
+ "fun fact": {
+  "short": "User asks the assistant to share an interesting or random fact.",
+  "long": "Covers requests for trivia, curiosities, or fun facts, often without a specific topic. Not for word definitions, factual lookups with a specific answer, or jokes and other small talk."
+ },
+ "sync device": {
+  "short": "User wants to connect, pair, or synchronize a device with the assistant or account.",
+  "long": "Covers requests to link, pair, or sync phones, speakers, or other devices so they work together. Not for changing volume, updating playlists, or changing account settings."
+ },
+ "schedule maintenance": {
+  "short": "User wants to book or schedule vehicle service or maintenance.",
+  "long": "Covers requests to set up an appointment for car maintenance or repairs. Not for asking when an oil change is due, which is oil change when, and not for fuel efficiency questions."
+ },
+ "apr": {
+  "short": "User asks about the annual percentage rate on their credit card.",
+  "long": "Covers questions about the interest rate or APR applied to a credit card or account. Not for minimum payment amounts, international fees, or balance transfers."
+ },
+ "transfer": {
+  "short": "User wants to move money between bank accounts or to another person.",
+  "long": "Covers requests to transfer funds from one account to another or send money. Not for ordering checks, paying credit card minimums, or asking about fees and interest rates."
+ },
+ "ingredient substitution": {
+  "short": "User asks what can replace an ingredient in a recipe.",
+  "long": "Covers questions about alternatives or substitutes for a cooking or baking ingredient. Not for calorie counts, restaurant suggestions, or adding items to a shopping list."
+ },
+ "calories": {
+  "short": "User asks how many calories are in a food or meal.",
+  "long": "Covers questions about the calorie content or energy value of foods, drinks, or dishes. Not for ingredient substitutions, recipes, or restaurant recommendations."
+ },
+ "current location": {
+  "short": "User asks where they currently are or for their present location.",
+  "long": "Covers requests to state or identify the user's current position or place. Not for directions, navigation, travel suggestions, or locations of other places."
+ },
+ "international fees": {
+  "short": "User asks about foreign transaction or international fees on a card or account.",
+  "long": "Covers questions about whether fees apply to purchases or withdrawals made abroad. Not for notifying the bank about travel, which is travel notification, and not for APR or general interest rates."
+ },
+ "calculator": {
+  "short": "User asks the assistant to perform a math calculation or arithmetic.",
+  "long": "Covers requests to add, subtract, multiply, divide, or otherwise compute numbers. Not for word definitions, unit-specific topics like mpg or calories, or financial account questions."
+ },
+ "definition": {
+  "short": "User asks what a word or phrase means.",
+  "long": "Covers requests for the meaning or definition of a word or term. Not for fun facts, math calculations, or general factual questions about topics."
+ },
+ "next holiday": {
+  "short": "User asks when the next holiday occurs or what it is.",
+  "long": "Covers questions about the upcoming holiday or its date. Not for PTO balances, requesting time off, or travel planning."
+ },
+ "update playlist": {
+  "short": "User wants to add, remove, or change songs in a music playlist.",
+  "long": "Covers edits to a playlist, such as adding or removing tracks. Not for changing volume, syncing devices, or editing a shopping list."
+ },
+ "mpg": {
+  "short": "User asks about their vehicle's fuel efficiency or miles per gallon.",
+  "long": "Covers questions about gas mileage or fuel economy of a car. Not for maintenance timing, which is oil change when, or scheduling service."
+ },
+ "min payment": {
+  "short": "User asks about the minimum payment due on their credit card.",
+  "long": "Covers questions about the smallest amount required to pay on a credit card bill. Not for APR, international fees, or transferring money."
+ },
+ "change user name": {
+  "short": "User wants to change the name the assistant uses for them or their account name.",
+  "long": "Covers requests to update or rename the user's username or the name by which the assistant addresses them. Not for changing assistant settings like volume or syncing devices."
+ },
+ "restaurant suggestion": {
+  "short": "User asks for recommendations of restaurants or places to eat.",
+  "long": "Covers requests for dining suggestions or where to eat nearby or in a given cuisine. Not for ingredient substitutions, calorie questions, or general travel destination ideas."
+ },
+ "travel notification": {
+  "short": "User wants to notify their bank or card issuer of upcoming travel.",
+  "long": "Covers requests to set a travel notice so cards work abroad. Not for travel advisories, which are travel alert, nor for fees abroad, which are international fees."
+ },
+ "cancel": {
+  "short": "User asks to cancel or stop the current request or action.",
+  "long": "Covers requests to abort, stop, or cancel what the assistant is doing or about to do. Not for tentative replies like maybe, or for thanking the assistant."
+ },
+ "pto used": {
+  "short": "User asks how much paid time off they have already taken.",
+  "long": "Covers questions about the number of PTO or vacation days or hours used so far. Not for remaining balance, which is pto balance, and not for requesting time off."
+ },
+ "travel suggestion": {
+  "short": "User asks for recommendations on travel destinations or things to do while traveling.",
+  "long": "Covers requests for ideas on where to go or what to see on a trip. Not for travel advisories, travel notices to a bank, or restaurant recommendations."
+ },
+ "change volume": {
+  "short": "User wants to raise, lower, mute, or set the assistant's audio volume.",
+  "long": "Covers requests to adjust the sound level of the assistant or playback. Not for syncing devices or updating playlists."
+ }
+}

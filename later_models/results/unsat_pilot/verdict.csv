@@ -1,0 +1,7 @@
+dataset,apis_in_band,apis_scored,median_skew_in_band,keep
+ledgar,3,3,5.0,True
+massive_sw,3,3,22.0,True
+massive_am,3,3,6.0,True
+mtop_en,3,3,3.7142857142857144,True
+wos,3,3,9.0,True
+empathetic,3,3,1.7142857142857142,False

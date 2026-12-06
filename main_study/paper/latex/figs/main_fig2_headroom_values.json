@@ -1,0 +1,206 @@
+{
+  "_alt_text": "Two panels. (a) Line chart, test split: the best pre-registered correction's gain rises with the number of options, from about 1.5 to 3.5 points for open embedders and from about 0.7 to 2 points for API embedders; dashed lines, where the correction is chosen on validation, rise similarly; a dash-dot line for 2026 open embedders on the dev split rises from about 1.4 to 4.3 points; API decision models sit near zero at both K values swept. (b) Dot strips of the share of raw errors that each group's Figure 1 pick fixes at the full option set on the four intent datasets, one dot per model and dataset with raw error of at least 3%, in five groups: open embedders 2025 (test), open embedders 2026 (dev), API embedders (test), open decision models up to 4B (dev) and API decision models (dev). Medians are printed above each group; API decision models fix the smallest share.",
+  "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
+  "a": {
+    "Embedding (open)": {
+      "mean_by_bucket": {
+        "1.0": 1.519,
+        "2.0": 1.979,
+        "3.0": 2.483,
+        "4.0": 3.535
+      },
+      "n_models": 5,
+      "datasets": [
+        "banking77",
+        "clinc150",
+        "hwu64",
+        "massive_en"
+      ]
+    },
+    "Embedding (API)": {
+      "mean_by_bucket": {
+        "1.0": 0.666,
+        "2.0": 0.605,
+        "3.0": 0.838,
+        "4.0": 1.959
+      },
+      "n_models": 3,
+      "datasets": [
+        "banking77",
+        "clinc150",
+        "hwu64",
+        "massive_en"
+      ]
+    },
+    "Decision model (API)": {
+      "mean_by_bucket": {
+        "1.0": -0.038,
+        "4.0": -0.113
+      },
+      "n_models": 4,
+      "datasets": [
+        "clinc150",
+        "massive_en"
+      ]
+    },
+    "Embedding (open) 2026 dev": {
+      "mean_by_bucket": {
+        "1.0": 1.356,
+        "2.0": 2.188,
+        "3.0": 2.648,
+        "4.0": 4.275
+      },
+      "n_models": 15,
+      "datasets": [
+        "banking77",
+        "clinc150",
+        "hwu64",
+        "massive_en"
+      ],
+      "techniques": [
+        "centring",
+        "centring_inverted_softmax",
+        "csls",
+        "inverted_softmax",
+        "option_prior",
+        "sinkhorn"
+      ],
+      "source": "hub-options dev2026_intent",
+      "split": "dev",
+      "tier": "exploratory",
+      "implementation": "embedding space (frozen test-grid code)"
+    },
+    "V1_val_selected_means": {
+      "Embedding (API)": {
+        "gap_k8": 0.17,
+        "gap_kmax": 1.735
+      },
+      "Embedding (open)": {
+        "gap_k8": 1.001,
+        "gap_kmax": 3.473
+      }
+    }
+  },
+  "b": {
+    "emb_open_test": {
+      "technique": "knn_smooth",
+      "n_points": 20,
+      "n_models": 5,
+      "median_share_fixed_pct": 21.827441131646154,
+      "share_range_pct": [
+        11.58333333333332,
+        35.549872122762146
+      ],
+      "n_below_axis": 0,
+      "spearman_raw_err_gain_model_cluster": [
+        0.437593984962406,
+        -0.0258751902587519,
+        0.6870229007633588
+      ],
+      "split": "test",
+      "n_dropped_raw_err_lt_3pct": 0,
+      "median_by_dataset_pct": {
+        "banking77": 20.1,
+        "clinc150": 24.4,
+        "hwu64": 29.2,
+        "massive_en": 12.5
+      }
+    },
+    "emb_open_dev": {
+      "technique": "sinkhorn+prior",
+      "n_points": 59,
+      "n_models": 15,
+      "median_share_fixed_pct": 21.71717171717172,
+      "share_range_pct": [
+        -0.36900369003693106,
+        49.12680334092633
+      ],
+      "n_below_axis": 0,
+      "spearman_raw_err_gain_model_cluster": [
+        0.3011528851673834,
+        -0.12697579307597387,
+        0.6529115642735052
+      ],
+      "split": "dev",
+      "n_dropped_raw_err_lt_3pct": 0,
+      "median_by_dataset_pct": {
+        "banking77": 16.3,
+        "clinc150": 33.4,
+        "hwu64": 26.5,
+        "massive_en": 18.2
+      }
+    },
+    "emb_api": {
+      "technique": "knn_smooth",
+      "n_points": 12,
+      "n_models": 3,
+      "median_share_fixed_pct": 19.786015991410977,
+      "share_range_pct": [
+        -6.695464362850944,
+        28.189910979228443
+      ],
+      "n_below_axis": 0,
+      "spearman_raw_err_gain_model_cluster": [
+        0.8251748251748254,
+        -0.39999999999999997,
+        1.0
+      ],
+      "split": "test",
+      "n_dropped_raw_err_lt_3pct": 0,
+      "median_by_dataset_pct": {
+        "banking77": 19.6,
+        "clinc150": 25.5,
+        "hwu64": 24.2,
+        "massive_en": 14.4
+      }
+    },
+    "dec_open": {
+      "technique": "inverted_softmax+prior",
+      "n_points": 16,
+      "n_models": 4,
+      "median_share_fixed_pct": 11.93760976227979,
+      "share_range_pct": [
+        1.2345679012345687,
+        31.958762886597917
+      ],
+      "n_below_axis": 0,
+      "spearman_raw_err_gain_model_cluster": [
+        0.7452143575243434,
+        0.33333333333333337,
+        0.8885542168674698
+      ],
+      "split": "dev",
+      "n_dropped_raw_err_lt_3pct": 0,
+      "median_by_dataset_pct": {
+        "banking77": 4.4,
+        "clinc150": 22.6,
+        "hwu64": 13.5,
+        "massive_en": 12.4
+      }
+    },
+    "dec_api": {
+      "technique": "knn_smooth+prior",
+      "n_points": 35,
+      "n_models": 10,
+      "median_share_fixed_pct": 2.5210084033613347,
+      "share_range_pct": [
+        -39.393939393939256,
+        17.834394904458627
+      ],
+      "n_below_axis": 4,
+      "spearman_raw_err_gain_model_cluster": [
+        0.7333018096392058,
+        0.5115172118355525,
+        0.8487577612390963
+      ],
+      "split": "dev",
+      "n_dropped_raw_err_lt_3pct": 5,
+      "median_by_dataset_pct": {
+        "banking77": 2.8,
+        "clinc150": -24.3,
+        "hwu64": 2.5,
+        "massive_en": 6.1
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "E2_1": "supported",
+ "E2_2": "not supported",
+ "E2_3": "supported",
+ "H1_encoders_pass": {
+  "matched": 4,
+  "unmatched": 4
+ },
+ "per_dataset": {
+  "banking77": {
+   "k8_best_gain_matched": 1.19,
+   "k8_best_gain_unmatched": 0.88,
+   "h1_encoders_pass_matched": 3,
+   "h1_encoders_pass_unmatched": 4,
+   "logK_coef_matched": -0.836,
+   "logK_coef_unmatched": -0.447
+  },
+  "clinc150": {
+   "k8_best_gain_matched": 1.62,
+   "k8_best_gain_unmatched": 1.01,
+   "h1_encoders_pass_matched": 5,
+   "h1_encoders_pass_unmatched": 5,
+   "logK_coef_matched": -0.56,
+   "logK_coef_unmatched": -0.149
+  },
+  "hwu64": {
+   "k8_best_gain_matched": 2.18,
+   "k8_best_gain_unmatched": 1.71,
+   "h1_encoders_pass_matched": 4,
+   "h1_encoders_pass_unmatched": 4,
+   "logK_coef_matched": -1.583,
+   "logK_coef_unmatched": -0.855
+  },
+  "massive_en": {
+   "k8_best_gain_matched": -1.29,
+   "k8_best_gain_unmatched": 0.94,
+   "h1_encoders_pass_matched": 5,
+   "h1_encoders_pass_unmatched": 4,
+   "logK_coef_matched": 0.407,
+   "logK_coef_unmatched": -0.211
+  }
+ }
+}

@@ -1,0 +1,28 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+jev clinc150__K8__s0: 1040/1040 ok, 602632 tok, $0.025
+jev clinc150__K8__s1: 1040/1040 ok, 612369 tok, $0.026
+jev clinc150__K8__s2: 1040/1040 ok, 593334 tok, $0.025
+jev clinc150__K32__s0: 1760/1760 ok, 2493870 tok, $0.105
+jev clinc150__K32__s1: 1760/1760 ok, 2481487 tok, $0.104
+jev clinc150__K32__s2: 1760/1760 ok, 2470610 tok, $0.104
+jev clinc150__K150__s0: 2300/2300 ok, 12623944 tok, $0.530
+jev massive_en__K8__s0: 883/883 ok, 515598 tok, $0.022
+jev massive_en__K8__s1: 1103/1103 ok, 661409 tok, $0.028
+jev massive_en__K8__s2: 784/784 ok, 471342 tok, $0.020
+jev massive_en__K60__s0: 2000/2000 ok, 4994862 tok, $0.210
+msd clinc150__K8__s0: 1039/1040 ok, 258990 tok, $0.011; errors e.g. ['HTTP 521: {"error":{"message":"HTTP 521: error code: 521\\n","code":521}}']
+msd clinc150__K8__s1: 1040/1040 ok, 267932 tok, $0.011
+msd clinc150__K8__s2: 1040/1040 ok, 248888 tok, $0.010
+msd clinc150__K32__s0: 1760/1760 ok, 1528414 tok, $0.064
+msd clinc150__K32__s1: 1760/1760 ok, 1507252 tok, $0.063
+msd clinc150__K32__s2: 1760/1760 ok, 1503371 tok, $0.063
+msd clinc150__K150__s0: 2300/2300 ok, 8886040 tok, $0.373
+msd massive_en__K8__s0: 883/883 ok, 224011 tok, $0.009
+msd massive_en__K8__s1: 1103/1103 ok, 290536 tok, $0.012
+msd massive_en__K8__s2: 784/784 ok, 208540 tok, $0.009
+msd massive_en__K60__s0: 2000/2000 ok, 3356987 tok, $0.141
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+jev drift_end: 200/200 ok, $0.012
+msd drift_end: 200/200 ok, $0.007
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+msd clinc150__K8__s0: 1/1 ok, 248 tok, $0.000

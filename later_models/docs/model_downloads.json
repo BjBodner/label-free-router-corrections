@@ -1,0 +1,83 @@
+{
+ "codefuse-ai/F2LLM-v2-80M": {
+  "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+  "bytes": 173048406
+ },
+ "codefuse-ai/F2LLM-v2-160M": {
+  "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+  "bytes": 331251087
+ },
+ "codefuse-ai/F2LLM-v2-330M": {
+  "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+  "bytes": 681587764
+ },
+ "codefuse-ai/F2LLM-v2-0.6B": {
+  "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+  "bytes": 1205004005
+ },
+ "Qwen/Qwen3-Embedding-0.6B": {
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "bytes": 1207487471
+ },
+ "microsoft/harrier-oss-v1-0.6b": {
+  "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+  "bytes": 1208034182
+ },
+ "google/embeddinggemma-2": {
+  "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+  "bytes": 1525808310
+ },
+ "ibm-granite/granite-embedding-311m-multilingual-r2": {
+  "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+  "bytes": 657906584
+ },
+ "Qwen/Qwen3-Reranker-0.6B": {
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "bytes": 1207486033
+ },
+ "codefuse-ai/F2LLM-v2-1.7B": {
+  "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+  "bytes": null,
+  "source": "Modal job w1__f2llm-v2-1.7b__clinc150__dev (2026-12-04)"
+ },
+ "codefuse-ai/F2LLM-v2-4B": {
+  "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+  "bytes": null,
+  "source": "Modal job w1__f2llm-v2-4b__clinc150__dev (2026-12-04)"
+ },
+ "Qwen/Qwen3-Embedding-4B": {
+  "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+  "bytes": null,
+  "source": "Modal job w1__qwen3-embed-4b__clinc150__dev (2026-12-04)"
+ },
+ "Qwen/Qwen3-Embedding-8B": {
+  "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+  "bytes": null,
+  "source": "Modal job w3__qwen3-embed-8b (2026-12-04)"
+ },
+ "Octen/Octen-Embedding-8B": {
+  "revision": "88695e4f8ed87b4ce08df2fea6ff25bfe0f9875b",
+  "bytes": null,
+  "source": "Modal job w3__octen-8b (2026-12-04)"
+ },
+ "codefuse-ai/F2LLM-v2-8B": {
+  "revision": "2f1beedbb8dca5318a76dce6e33576aff8cc6e98",
+  "bytes": null,
+  "source": "Modal job w3__f2llm-v2-8b (2026-12-04)"
+ },
+ "codefuse-ai/F2LLM-v2-14B": {
+  "revision": "8be6125a8acb7c6e103ae8dcd754e098a6ddc90d",
+  "bytes": null,
+  "source": "Modal job w3__f2llm-v2-14b (2026-12-04)"
+ },
+ "LIQIIIII/Jeva-4B": {
+  "revision": "f78e14e2e9c55e1b6aa1d6a3256ae78b763ac6d1",
+  "bytes": null,
+  "source": "Modal job w4__jeva-4b__clinc150 (2026-12-04)"
+ },
+ "microsoft/harrier-oss-v1-27b": {
+  "revision": "0c0fc62f6d8af9e8604cb818c412301b103a0093",
+  "bytes": null,
+  "source": "Modal job w3__harrier-27b (2026-12-04, rerun)"
+ }
+}

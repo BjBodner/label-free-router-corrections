@@ -1,0 +1,23 @@
+{
+ "configs/phase1_confirmatory.yaml": "3196e36f4a7705146ff70faace1f8479ba9fc62a461fcff04c5cf9879e428f26",
+ "configs/phase3_pool.yaml": "900cd94aeeb263f195b7664c37f743f46b6a3678b742d3ef1cac8ebf72e2560e",
+ "discovery/discovery.yaml": "a5e6d47569484461c4cc0f180a1221994d50e0b4577254b9de04c3c50d378106",
+ "discovery/eval_dev.py": "d74bdeac3004fd523b88bb12f5e5cf8a4c523ebc610e3d5cab396cf6eed1ee5a",
+ "discovery/seed_candidate.py": "503c89640af5a80e4ae1c1e86aa8e2da450972ab49d46b76fab635a6fbc73432",
+ "discovery/program.md": "00c04475a28d62a620d8f0ffcdc9a2ce847be546592a60d62db010422241f079",
+ "hubopt/corrections.py": "ae0ef7ff69df9dde6ba9a5af556a613f128e6a8c9e92646f6c2fda69298fc1e9",
+ "hubopt/metrics.py": "d867ea41355245b26eb99812f5371fab8c2f54582c705c18c99f2cee57910184",
+ "hubopt/stats.py": "1f7a1963468a80d035debcd21f4e9b4a03e5085bffc0c3d262d2fa88593bb016",
+ "hubopt/runner.py": "c1c88a44eca37eeacdf8c49e050b7d6c0c0c6f8d083a7b90d7ca303549b879fe",
+ "hubopt/data.py": "69b7f3da592e52938ffdd1c5a06063e3d9133c5c3bea09889dc2320730385b4f",
+ "definitions/banking77.json": "8ed369a561cade093e38201170d414d3cebf585e6a67736d1cab09d8db351447",
+ "definitions/clinc150.json": "fa794ab7eb1a8e0dcb7a6bdb2349a5f5a79f88cad74d5e6ca8d178f2ad53a3d3",
+ "definitions/hwu64.json": "855095b1d2224a010879509c2089dcba1ccead2cb4cbf083ddc5ec17ec67d2ae",
+ "definitions/massive_en.json": "9759cf7f3b2eebabfdfb777f0524b1ac8b7c7f2400026fcffc1000794e946a75",
+ "definitions/provenance.json": "e3d6608ea90fcdfbe6e25db7cfb6b405aed46c26ce78473545268da5f0d19360",
+ "splits/banking77.json": "eaf2996fcc6cd4120d6ff680b213172ca747b44cf38157a3a2d1dd1af8c8fcc2",
+ "splits/clinc150.json": "29a9303cf783ce7dbc23e1e7a2746fd9b8f10372c415839d50bd95438cada0f9",
+ "splits/hwu64.json": "8e0384448232a0ac1b10c2f0a29e4d3ecfd4e48c421c1fd5097a03ee04e62914",
+ "splits/massive_en.json": "716f8e352ba5ad754edbe8d21575da6c1193d74ffffac6e746596a142ae90865",
+ "encoder_specs": "dccff74e835dd0b9804926ae69de647885631dd12b967da8fb2bddf52de3ed9b"
+}

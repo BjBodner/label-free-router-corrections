@@ -1,0 +1,112 @@
+      0 [main] bash (53700) child_copy: cygheap read copy failed, 0x0..0x80000EC60, done 0, windows pid 53700, Win32 error 299
+      0 [main] bash 59196 dofork: child -1 - forked process 53700 died unexpectedly, retry 0, exit code 0xC0000142, errno 11
+bash: fork: retry: Resource temporarily unavailable
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-small name_def] done
+[banking77 bge-small name_def] done
+[hwu64 bge-small name_def] done
+[massive_en bge-small name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 bge-large name_def] done
+[banking77 bge-large name_def] done
+[hwu64 bge-large name_def] done
+[massive_en bge-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 e5-large name_def] done
+[banking77 e5-large name_def] done
+[hwu64 e5-large name_def] done
+[massive_en e5-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 gte-large name_def] done
+[banking77 gte-large name_def] done
+[hwu64 gte-large name_def] done
+[massive_en gte-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 modernbert name_def] done
+[banking77 modernbert name_def] done
+[hwu64 modernbert name_def] done
+[massive_en modernbert name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 openai-large name_def] done
+[banking77 openai-large name_def] done
+[hwu64 openai-large name_def] done
+[massive_en openai-large name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 openai-small name_def] done
+[banking77 openai-small name_def] done
+[hwu64 openai-small name_def] done
+[massive_en openai-small name_def] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[clinc150 gemini name_def] done
+[banking77 gemini name_def] done
+[hwu64 gemini name_def] done
+[massive_en gemini name_def] done
+{
+ "raw_identical_to_phase1": true,
+ "max_raw_diff": 0.0,
+ "x_knn_smooth": {
+  "R1_mean_gain_vs_cIS_pts": 3.56,
+  "R1_cells_ge_cIS": 20,
+  "R1_met": true,
+  "mean_gain_vs_raw_pts": 5.89,
+  "cells_below_raw": 0,
+  "R2_massive_encoders_above_raw": 5,
+  "R2_met": true,
+  "mcnemar_holm": {
+   "centring_inverted_softmax": {
+    "sig_better": 18,
+    "sig_worse": 0
+   },
+   "raw": {
+    "sig_better": 20,
+    "sig_worse": 0
+   }
+  },
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 5.29,
+   "clinc150": 4.73,
+   "hwu64": 8.77,
+   "massive_en": 4.75
+  },
+  "api_mean_gain_vs_raw_pts": 3.54
+ },
+ "x_proto_refine": {
+  "R1_mean_gain_vs_cIS_pts": 2.29,
+  "R1_cells_ge_cIS": 16,
+  "R1_met": true,
+  "mean_gain_vs_raw_pts": 4.62,
+  "cells_below_raw": 2,
+  "R2_massive_encoders_above_raw": 3,
+  "R2_met": true,
+  "mcnemar_holm": {
+   "centring_inverted_softmax": {
+    "sig_better": 12,
+    "sig_worse": 0
+   },
+   "raw": {
+    "sig_better": 16,
+    "sig_worse": 1
+   }
+  },
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 2.59,
+   "clinc150": 5.75,
+   "hwu64": 9.5,
+   "massive_en": 0.63
+  },
+  "api_mean_gain_vs_raw_pts": 2.45
+ },
+ "R3_clinc_oos_auroc_open": {
+  "centring": 0.9358,
+  "centring_inverted_softmax": 0.942,
+  "csls": 0.9324,
+  "inverted_softmax": 0.9284,
+  "option_prior": 0.923,
+  "raw": 0.9188,
+  "sinkhorn": 0.9306,
+  "whitening": 0.917,
+  "x_knn_smooth": 0.8707,
+  "x_proto_refine": 0.9613
+ }
+}
+EXT_TEST_DONE

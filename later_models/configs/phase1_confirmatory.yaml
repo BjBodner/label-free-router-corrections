@@ -1,0 +1,26 @@
+# Phase 1 confirmatory grid (H1-H3, H8). DRAFT: becomes binding only when its sha256 is
+# written into docs/preregistration.md and committed, before any Phase 1 result exists.
+# Hyper-parameters are fixed here (no tuning on test). The only tuning allowed is the dev-split
+# rule in docs/preregistration.md, if one is declared before the run.
+name: phase1
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150, banking77, hwu64, massive_en]
+bank_size: 5000
+encoders: [bge-small, bge-large, e5-large-v2, gte-large, modernbert-embed]
+option_text: [name, name_def_short, name_def_long]
+K: [8, 16, 32, 64, max]
+subsets_per_K: 30
+hub_top: 10
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  whitening: {shrink: 0.1}
+  option_prior: {beta: 20}
+  csls: {k: 10}
+  inverted_softmax: {beta: 20}
+  centring_inverted_softmax: {beta: 20}
+  nnn: {k: 16, alpha: 0.75}          # added from the Nov 2026 literature review (arXiv 2410.24114)
+  sinkhorn: {tau: 0.05, iters: 50}   # query-agnostic SN (arXiv 2508.02538, Sec. 3.3)

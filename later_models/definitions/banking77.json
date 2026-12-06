@@ -1,0 +1,310 @@
+{
+ "activate my card": {
+  "short": "User wants to activate a new or newly received card so it can be used.",
+  "long": "Covers requests on how to activate, enable or start using a newly issued card. Not for cards that are already active but failing (card not working), or for cards not yet received (card arrival)."
+ },
+ "age limit": {
+  "short": "User asks about minimum age requirements for opening or using an account.",
+  "long": "Covers questions about how old a customer must be to open an account or use the bank's services. Not for identity verification problems or editing personal details such as date of birth."
+ },
+ "apple pay or google pay": {
+  "short": "User asks about using Apple Pay or Google Pay with their card or account.",
+  "long": "Covers questions about adding the card to a mobile wallet, setting up or using Apple Pay or Google Pay. Not for general card linking to other apps or for contactless card failures."
+ },
+ "atm support": {
+  "short": "User asks where or how ATMs can be used to access their card or cash.",
+  "long": "Covers general questions about ATM availability, supported machines and how to use the card at ATMs. Not for declined withdrawals, unrecognised withdrawals, withdrawal fees, or a card retained by the machine."
+ },
+ "automatic top up": {
+  "short": "User asks about setting up, changing or turning off automatic account top-ups.",
+  "long": "Covers questions about recurring or automatic top-ups of the account balance from a linked card or source. Not for one-off top-up problems, or balances not updated after a transfer or deposit."
+ },
+ "balance not updated after bank transfer": {
+  "short": "User's balance did not reflect a bank transfer they made or expected to receive.",
+  "long": "Covers cases where funds sent by bank transfer have not appeared or the balance appears unchanged. Not for transfers that failed, were declined or were cancelled, nor for cheque or cash deposits."
+ },
+ "balance not updated after cheque or cash deposit": {
+  "short": "User's balance did not reflect a cheque or cash deposit they made.",
+  "long": "Covers cases where a deposited cheque or cash amount has not shown up in the account balance. Not for bank transfers that have not arrived, or for failed or declined transfers."
+ },
+ "beneficiary not allowed": {
+  "short": "User cannot add or send money to a recipient because the beneficiary is rejected.",
+  "long": "Covers problems where the system refuses a payee or beneficiary for a transfer. Not for transfers that fail or are declined after the beneficiary is accepted, nor for cancelling a transfer."
+ },
+ "cancel transfer": {
+  "short": "User wants to cancel or reverse a transfer they have made.",
+  "long": "Covers requests to stop, cancel or undo a transfer that was initiated by the user. Not for transfers that already failed or were declined, nor for unrecognised card payments."
+ },
+ "card about to expire": {
+  "short": "User asks about a card nearing expiry, including renewal or replacement.",
+  "long": "Covers questions on what to do when a card is close to its expiry date, how to renew it or get a replacement. Not for first-time card orders, spare cards, or lost or compromised cards."
+ },
+ "card acceptance": {
+  "short": "User asks where or by which merchants their card is accepted.",
+  "long": "Covers general questions about the card network, acceptance by merchants or online shops, and where the card can be used. Not for specific declined payments or a card that is not working."
+ },
+ "card arrival": {
+  "short": "User asks about a card that has been ordered but has not arrived or where it is.",
+  "long": "Covers tracking or reporting a physical card that has not yet been received. Not for general delivery time questions before ordering (card delivery estimate) or for ordering a card."
+ },
+ "card delivery estimate": {
+  "short": "User asks how long delivery of a new card will take.",
+  "long": "Covers questions about expected delivery times or shipping options for a physical card. Not for reports that an already overdue card has not arrived (card arrival)."
+ },
+ "card linking": {
+  "short": "User wants to link an existing card to their account or app.",
+  "long": "Covers requests on how to link, add or connect an existing card to the app or account. Not for adding a card to Apple Pay or Google Pay, or for activating a newly received card."
+ },
+ "card not working": {
+  "short": "User reports their card does not work in general, without a specific cause.",
+  "long": "Covers general reports that a card is not working or stopped working. Not for specifically declined payments, contactless-only problems, a card swallowed by an ATM, or a card that has not yet been activated."
+ },
+ "card payment fee charged": {
+  "short": "User sees an unexpected fee on a card payment.",
+  "long": "Covers questions about fees or extra charges applied to a card payment. Not for cash withdrawal charges, exchange charges, or an unspecified extra charge on the statement."
+ },
+ "card payment not recognised": {
+  "short": "User does not recognise a card payment on their account.",
+  "long": "Covers disputes about a card payment the user did not make or cannot identify, including possible fraud. Not for unrecognised cash withdrawals or direct debits."
+ },
+ "card payment wrong exchange rate": {
+  "short": "User believes a card payment used an incorrect exchange rate.",
+  "long": "Covers complaints that a foreign-currency card payment was converted at a wrong or unexpected rate. Not for general exchange rate questions or exchange fees in the app."
+ },
+ "card swallowed": {
+  "short": "User's card was retained or swallowed by an ATM.",
+  "long": "Covers situations where an ATM kept or swallowed the card. Not for declined withdrawals, a lost or stolen card, or a card that simply does not work."
+ },
+ "cash withdrawal charge": {
+  "short": "User asks about or disputes a fee charged for withdrawing cash.",
+  "long": "Covers fees or extra charges applied to ATM cash withdrawals. Not for unrecognised withdrawals, declined withdrawals, or card payment fees."
+ },
+ "cash withdrawal not recognised": {
+  "short": "User does not recognise a cash withdrawal on their account.",
+  "long": "Covers disputes about ATM withdrawals the user did not make or cannot identify. Not for withdrawal fees, declined withdrawals, or unrecognised card payments."
+ },
+ "change pin": {
+  "short": "User wants to change or set the PIN of their card.",
+  "long": "Covers requests on how to change, reset or set a card PIN. Not for compromised cards or for a card that is not working."
+ },
+ "compromised card": {
+  "short": "User suspects their card was lost, stolen or its details compromised.",
+  "long": "Covers reports of lost, stolen or possibly fraudulent use of a card and requests to block or secure it. Not for a card swallowed by an ATM or a single unrecognised payment query."
+ },
+ "contactless not working": {
+  "short": "User's contactless payments are not working on their card.",
+  "long": "Covers cases where tap-to-pay fails while the card may otherwise work. Not for general card failures, declined payments, or mobile wallet issues."
+ },
+ "country support": {
+  "short": "User asks which countries are supported for the account, card or services.",
+  "long": "Covers questions about the countries where the bank operates, where cards can be issued or sent, or where services are available. Not for supported currencies."
+ },
+ "declined card payment": {
+  "short": "User's card payment was declined or rejected.",
+  "long": "Covers card payments at merchants or online that were refused. Not for declined cash withdrawals, declined transfers, or a card that does not work at all."
+ },
+ "declined cash withdrawal": {
+  "short": "User's ATM cash withdrawal was declined or rejected.",
+  "long": "Covers attempts to withdraw cash that the ATM or bank refused. Not for card payments declined, withdrawal fees, or a card swallowed by the machine."
+ },
+ "declined transfer": {
+  "short": "User's transfer was declined or rejected by the bank.",
+  "long": "Covers transfers that were refused when attempted. Not for transfers that failed after processing, cancelled transfers, or beneficiary restrictions."
+ },
+ "direct debit payment not recognised": {
+  "short": "User does not recognise a direct debit payment on their account.",
+  "long": "Covers disputes about direct debit payments the user did not authorize or cannot identify. Not for unrecognised card payments or cash withdrawals."
+ },
+ "disposable card limits": {
+  "short": "User asks about limits that apply to disposable virtual cards.",
+  "long": "Covers questions about spending, usage or top-up limits for disposable virtual cards. Not for obtaining such a card or for limits on physical cards."
+ },
+ "edit personal details": {
+  "short": "User wants to change personal details held on their account.",
+  "long": "Covers updating details such as name, address, phone number or email. Not for identity verification problems or age requirements."
+ },
+ "exchange charge": {
+  "short": "User asks about fees charged for currency exchange.",
+  "long": "Covers questions about costs or fees for exchanging currencies in the account. Not for the exchange rate itself, wrong rates on card payments, or how to exchange in the app."
+ },
+ "exchange rate": {
+  "short": "User asks about the exchange rate used for currency conversion.",
+  "long": "Covers general questions about what exchange rates apply and how they are determined. Not for fees on exchanges or complaints about a wrong rate on a card payment."
+ },
+ "exchange via app": {
+  "short": "User asks how to exchange currencies using the mobile app.",
+  "long": "Covers how-to questions about performing currency exchanges in the app. Not for exchange fees, rates, or supported currencies."
+ },
+ "extra charge on statement": {
+  "short": "User sees an unexpected or extra charge on their statement.",
+  "long": "Covers general complaints about unexplained or additional charges appearing on the account statement. Not for specifically identified card payment fees, cash withdrawal charges or exchange charges."
+ },
+ "failed transfer": {
+  "short": "User's transfer failed to complete after being sent.",
+  "long": "Covers transfers that did not go through or were returned after initiation. Not for transfers declined upfront, cancelled by the user, or balance not updating for a received transfer."
+ },
+ "fiat currency support": {
+  "short": "User asks which fiat currencies the account supports.",
+  "long": "Covers questions about the currencies that can be held, exchanged or used for transfers. Not for supported countries or exchange rates and fees."
+ },
+ "get disposable virtual card": {
+  "short": "User wants to obtain a disposable virtual card.",
+  "long": "Covers requests on how to create or get a single-use or disposable virtual card. Not for physical cards, spare cards, or disposable card limits."
+ },
+ "get physical card": {
+  "short": "User wants to order or obtain a physical card.",
+  "long": "Covers requests to order a physical card for the account. Not for spare cards, virtual cards, delivery timing, or card renewal."
+ },
+ "getting spare card": {
+  "short": "User wants an additional or spare card besides their existing one.",
+  "long": "Covers requests for a second or backup card alongside the current card. Not for a first physical card, replacing a compromised card, or renewing an expiring one."
+ },
+ "getting virtual card": {
+  "short": "Asking how to get, create or set up a virtual card.",
+  "long": "Requests about obtaining a virtual card, including where or how to create one. Not for virtual cards that fail to work (virtual card not working) or ordering a physical card (order physical card)."
+ },
+ "lost or stolen card": {
+  "short": "Reporting a lost, stolen or missing card and wanting it blocked or replaced.",
+  "long": "Covers a physical or bank card that is missing, stolen or possibly compromised by theft. Not for a lost phone (lost or stolen phone) or a blocked PIN (pin blocked)."
+ },
+ "lost or stolen phone": {
+  "short": "Reporting a lost or stolen phone and securing the account or app.",
+  "long": "Covers concerns about account security after the phone with the banking app is lost or stolen. Not for a lost or stolen card (lost or stolen card) or a forgotten passcode (passcode forgotten)."
+ },
+ "order physical card": {
+  "short": "Asking how to order, get or receive a physical card.",
+  "long": "Requests about ordering a physical card, including delivery or activation of a new one. Not for virtual cards (getting virtual card) or replacing a lost or stolen card (lost or stolen card)."
+ },
+ "passcode forgotten": {
+  "short": "Having forgotten the account or app passcode and needing to regain access.",
+  "long": "Covers forgotten passcodes or login codes and how to reset or recover them. Not for a blocked card PIN (pin blocked) or identity verification problems (unable to verify identity)."
+ },
+ "pending card payment": {
+  "short": "Asking about a card payment that still shows as pending.",
+  "long": "Covers card purchases that remain pending, how long they take to complete, or whether they will go through. Not for reverted payments (reverted card payment?), double charges (transaction charged twice) or pending transfers (pending transfer)."
+ },
+ "pending cash withdrawal": {
+  "short": "Asking about a cash withdrawal that still shows as pending.",
+  "long": "Covers ATM or cash withdrawals that appear pending or not yet completed. Not for wrong cash amounts (wrong amount of cash received), wrong exchange rates (wrong exchange rate for cash withdrawal) or pending card payments (pending card payment)."
+ },
+ "pending top up": {
+  "short": "Asking about a top-up that is still pending or not yet credited.",
+  "long": "Covers top-ups that appear pending or have not yet arrived in the balance. Not for failed top-ups (top up failed), reverted top-ups (top up reverted) or pending transfers (pending transfer)."
+ },
+ "pending transfer": {
+  "short": "Asking about a transfer that still shows as pending.",
+  "long": "Covers outgoing transfers that remain pending or incomplete in the account. Not for general transfer timing questions (transfer timing), transfers the recipient did not receive (transfer not received by recipient) or pending top-ups (pending top up)."
+ },
+ "pin blocked": {
+  "short": "Reporting that the card PIN is blocked or locked after wrong attempts.",
+  "long": "Covers a card PIN that is blocked or locked and how to unblock it. Not for a forgotten app passcode (passcode forgotten) or a lost or stolen card (lost or stolen card)."
+ },
+ "receiving money": {
+  "short": "Asking how to receive money into the account from others.",
+  "long": "Covers how to receive payments, such as sharing account details or what is needed to get money from someone. Not for adding own funds (transfer into account, topping up by card) or missing transfers (transfer not received by recipient)."
+ },
+ "Refund not showing up": {
+  "short": "Saying an expected refund has not appeared in the account.",
+  "long": "Covers refunds already promised or issued that have not arrived or shown in the balance. Not for asking how to get a refund (request refund) or reverted payments (reverted card payment?)."
+ },
+ "request refund": {
+  "short": "Asking how to get a refund for a payment or purchase.",
+  "long": "Covers wanting money back for a purchase or payment and how to request it. Not for refunds that have not arrived (Refund not showing up) or duplicate charges (transaction charged twice)."
+ },
+ "reverted card payment?": {
+  "short": "Asking about a card payment that was reversed or cancelled.",
+  "long": "Covers card payments that were reverted, returned or disappeared from the account, and why. Not for pending payments (pending card payment) or refunds that have not arrived (Refund not showing up)."
+ },
+ "supported cards and currencies": {
+  "short": "Asking which cards, countries or currencies are supported.",
+  "long": "Covers which card types, currencies or regions can be used or held with the account. Not for the Visa or Mastercard network choice (visa or mastercard) or top-up limits (top up limits)."
+ },
+ "terminate account": {
+  "short": "Asking to close or delete the account.",
+  "long": "Covers requests to close, terminate or delete the account and how to do so. Not for lost cards or phones, or for identity verification questions."
+ },
+ "top up by bank transfer charge": {
+  "short": "Asking about fees charged for topping up by bank transfer.",
+  "long": "Covers questions about whether or why a fee applies to bank transfer top-ups. Not for card top-up fees (top up by card charge) or fees on outgoing transfers (transfer fee charged)."
+ },
+ "top up by card charge": {
+  "short": "Asking about fees charged for topping up by card.",
+  "long": "Covers questions about whether or why a fee applies to card top-ups. Not for bank transfer top-up fees (top up by bank transfer charge) or how to top up by card (topping up by card)."
+ },
+ "top up by cash or cheque": {
+  "short": "Asking about topping up by depositing cash or a cheque.",
+  "long": "Covers whether and how cash or cheque deposits can fund the account. Not for card top-ups (topping up by card) or bank transfer funding (transfer into account)."
+ },
+ "top up failed": {
+  "short": "Reporting that a top-up attempt failed or was declined.",
+  "long": "Covers top-ups that did not succeed or were rejected. Not for pending top-ups (pending top up), reverted top-ups after success (top up reverted) or limit questions (top up limits)."
+ },
+ "top up limits": {
+  "short": "Asking about minimum or maximum amounts allowed for top-ups.",
+  "long": "Covers limits on how much can be topped up at once or over a period. Not for failed top-ups (top up failed) or top-up fees (top up by card charge)."
+ },
+ "top up reverted": {
+  "short": "Reporting that a completed top-up was reversed or returned.",
+  "long": "Covers top-ups that were credited and then removed or sent back. Not for failed top-ups (top up failed) or pending top-ups (pending top up)."
+ },
+ "topping up by card": {
+  "short": "Asking how to add money to the account using a card.",
+  "long": "Covers the process of funding the account with a debit or credit card. Not for card top-up fees (top up by card charge), failures (top up failed) or other methods like cash or bank transfer."
+ },
+ "transaction charged twice": {
+  "short": "Reporting being charged twice for the same transaction.",
+  "long": "Covers duplicate charges or double debits for one payment or transaction. Not for refund requests in general (request refund) or reverted payments (reverted card payment?)."
+ },
+ "transfer fee charged": {
+  "short": "Asking about a fee charged on a transfer.",
+  "long": "Covers questions about why or how much was charged as a fee on an outgoing transfer. Not for top-up fees (top up by bank transfer charge, top up by card charge) or transfer delays (transfer timing)."
+ },
+ "transfer into account": {
+  "short": "Asking how to transfer money into the account from another bank.",
+  "long": "Covers adding funds by sending a transfer from an external account, including account details to use. Not for receiving money from others (receiving money) or card top-ups (topping up by card)."
+ },
+ "transfer not received by recipient": {
+  "short": "Saying a sent transfer has not reached the recipient.",
+  "long": "Covers outgoing transfers that the recipient reports as not received. Not for transfers still shown as pending (pending transfer) or general timing questions (transfer timing)."
+ },
+ "transfer timing": {
+  "short": "Asking how long a transfer takes to arrive.",
+  "long": "Covers general questions about transfer duration or expected arrival time. Not for a specific transfer stuck as pending (pending transfer) or one not received (transfer not received by recipient)."
+ },
+ "unable to verify identity": {
+  "short": "Reporting problems or failure when trying to verify identity.",
+  "long": "Covers identity verification attempts that fail, are rejected or cannot be completed. Not for how to start verification (verify my identity) or why it is required (why verify identity)."
+ },
+ "verify my identity": {
+  "short": "Asking how to complete identity verification.",
+  "long": "Covers how to start or complete the identity verification process and what is needed. Not for failed verification (unable to verify identity), reasons for it (why verify identity) or source of funds checks (verify source of funds)."
+ },
+ "verify source of funds": {
+  "short": "Asking about proving where deposited money comes from.",
+  "long": "Covers requests to verify or document the source of funds for deposits. Not for identity verification (verify my identity) or verifying a top-up (verify top up)."
+ },
+ "verify top up": {
+  "short": "Asking about verifying or confirming a top-up.",
+  "long": "Covers verification steps required for a top-up to be confirmed or completed. Not for source of funds checks (verify source of funds) or identity verification (verify my identity)."
+ },
+ "virtual card not working": {
+  "short": "Reporting that a virtual card does not work or is declined.",
+  "long": "Covers virtual cards that fail at payment, are declined or are unusable. Not for getting a virtual card (getting virtual card) or physical card problems (lost or stolen card)."
+ },
+ "visa or mastercard": {
+  "short": "Asking whether cards are Visa or Mastercard, or choosing between them.",
+  "long": "Covers the card network of the bank's cards and whether one can choose. Not for supported card types and currencies in general (supported cards and currencies)."
+ },
+ "why verify identity": {
+  "short": "Asking why identity verification is required.",
+  "long": "Covers questions about the reasons or necessity for identity checks. Not for how to verify (verify my identity) or verification failures (unable to verify identity)."
+ },
+ "wrong amount of cash received": {
+  "short": "Reporting that a cash withdrawal gave a different amount than requested.",
+  "long": "Covers ATM or cash withdrawals where the received cash differs from the amount requested or debited. Not for pending withdrawals (pending cash withdrawal) or exchange rate issues (wrong exchange rate for cash withdrawal)."
+ },
+ "wrong exchange rate for cash withdrawal": {
+  "short": "Reporting an incorrect exchange rate applied to a cash withdrawal.",
+  "long": "Covers cash withdrawals in another currency where the applied rate seems wrong. Not for wrong cash amounts dispensed (wrong amount of cash received) or pending withdrawals (pending cash withdrawal)."
+ }
+}

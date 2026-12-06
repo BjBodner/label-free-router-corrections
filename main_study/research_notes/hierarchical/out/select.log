@@ -1,0 +1,29 @@
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[select] bge-small done
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|2         | 9/391 [00:00<00:06, 56.01it/s]Loading weights:   6%|6         | 24/391 [00:00<00:07, 46.29it/s]Loading weights:   7%|7         | 29/391 [00:01<00:17, 20.48it/s]Loading weights:   9%|9         | 37/391 [00:02<00:25, 13.96it/s]Loading weights:  10%|#         | 40/391 [00:02<00:23, 15.15it/s]Loading weights:  11%|#         | 43/391 [00:02<00:27, 12.58it/s]Loading weights:  13%|#3        | 51/391 [00:02<00:17, 19.37it/s]Loading weights:  14%|#4        | 55/391 [00:02<00:17, 18.80it/s]Loading weights:  15%|#5        | 59/391 [00:03<00:15, 21.01it/s]Loading weights:  16%|#6        | 63/391 [00:03<00:17, 19.12it/s]Loading weights:  17%|#6        | 66/391 [00:03<00:15, 20.34it/s]Loading weights:  18%|#7        | 69/391 [00:03<00:18, 17.78it/s]Loading weights:  18%|#8        | 72/391 [00:03<00:16, 19.44it/s]Loading weights:  19%|#9        | 76/391 [00:03<00:14, 22.05it/s]Loading weights:  20%|##        | 79/391 [00:04<00:13, 22.40it/s]Loading weights:  21%|##        | 82/391 [00:04<00:13, 22.90it/s]Loading weights:  22%|##1       | 86/391 [00:04<00:13, 22.94it/s]Loading weights:  23%|##2       | 89/391 [00:04<00:14, 20.51it/s]Loading weights:  25%|##4       | 97/391 [00:04<00:08, 32.73it/s]Loading weights:  26%|##5       | 101/391 [00:04<00:13, 21.68it/s]Loading weights:  28%|##7       | 109/391 [00:05<00:09, 28.65it/s]Loading weights:  29%|##8       | 113/391 [00:05<00:11, 25.19it/s]Loading weights:  30%|##9       | 117/391 [00:05<00:11, 23.30it/s]Loading weights:  31%|###       | 121/391 [00:05<00:10, 25.00it/s]Loading weights:  32%|###1      | 124/391 [00:05<00:14, 18.69it/s]Loading weights:  33%|###3      | 130/391 [00:06<00:15, 16.91it/s]Loading weights:  34%|###4      | 134/391 [00:06<00:12, 19.88it/s]Loading weights:  35%|###5      | 137/391 [00:06<00:12, 19.97it/s]Loading weights:  36%|###5      | 140/391 [00:07<00:16, 14.89it/s]Loading weights:  37%|###6      | 144/391 [00:07<00:16, 14.99it/s]Loading weights:  37%|###7      | 146/391 [00:07<00:15, 15.50it/s]Loading weights:  38%|###7      | 148/391 [00:07<00:15, 15.33it/s]Loading weights:  38%|###8      | 150/391 [00:07<00:17, 14.16it/s]Loading weights:  39%|###9      | 153/391 [00:07<00:16, 14.55it/s]Loading weights: 100%|##########| 391/391 [00:07<00:00, 49.15it/s]
+[select] bge-large done
+method grouping   m  lam  accuracy
+  hcis    optkm 2.0  0.5  0.873000
+  hcis bankconf 0.5  0.5  0.870667
+  hcis    optkm 0.5  0.5  0.870667
+  hcis bankconf 1.0  0.0  0.870000
+  hcis bankconf 1.0  0.5  0.870000
+  hcis bankconf 0.5  0.0  0.869667
+  hcis   domain NaN  1.0  0.869333
+  hcis    optkm 1.0  0.5  0.869333
+  hcis bankconf 2.0  0.5  0.869000
+  hcis bankconf 2.0  0.0  0.868333
+  hcis    optkm 0.5  1.0  0.868000
+  hcis   domain NaN  0.5  0.867667
+  hcis bankconf 2.0  1.0  0.866333
+  hcis bankconf 0.5  1.0  0.866333
+  hcis    optkm 1.0  0.0  0.866000
+  hcis   domain NaN  0.0  0.866000
+  hcis    optkm 2.0  0.0  0.866000
+   cis          NaN  NaN  0.864333
+  hcis    optkm 1.0  1.0  0.864000
+  hcis    optkm 0.5  0.0  0.864000
+  hcis    optkm 2.0  1.0  0.863000
+  hcis bankconf 1.0  1.0  0.862333
+SELECTED {'grouping': 'optkm', 'm': 2.0, 'lam': 0.5, 'fit_acc': 0.873, 'domain_lam': 1.0, 'domain_fit_acc': 0.8693333333333333, 'cis_fit_acc': 0.8643333333333334}

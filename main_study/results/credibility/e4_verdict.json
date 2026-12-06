@@ -1,0 +1,69 @@
+{
+ "E4a": "not supported",
+ "E4b": "not supported",
+ "E4c": "supported",
+ "decomposition_pts": {
+  "inverted_softmax": {
+   "full": 2.51,
+   "bank_only": 1.87,
+   "test_only": 2.6,
+   "interaction": -1.96
+  },
+  "centring_inverted_softmax": {
+   "full": 2.17,
+   "bank_only": 2.11,
+   "test_only": 2.09,
+   "interaction": -2.03
+  },
+  "sinkhorn": {
+   "full": 5.2,
+   "bank_only": 0.58,
+   "test_only": 5.17,
+   "interaction": -0.55
+  }
+ },
+ "prior_aware_at_or_above_raw_NB_NT": {
+  "inverted_softmax": 5,
+  "centring_inverted_softmax": 5,
+  "sinkhorn": 5
+ },
+ "mean_gain_pts": {
+  "CB/CT": {
+   "centring": 1.1,
+   "centring_inverted_softmax": 1.12,
+   "inverted_softmax": 0.66,
+   "sinkhorn": 1.04
+  },
+  "CB/NT": {
+   "centring": 1.52,
+   "centring_inverted_softmax": 1.06,
+   "inverted_softmax": 0.02,
+   "sinkhorn": -3.58
+  },
+  "NB/CT": {
+   "centring": 1.2,
+   "centring_inverted_softmax": 1.04,
+   "centring_inverted_softmax+prior": -15.12,
+   "inverted_softmax": 0.76,
+   "inverted_softmax+prior": -13.91,
+   "sinkhorn": 1.02,
+   "sinkhorn+prior": -8.43
+  },
+  "NB/NT": {
+   "centring": 1.12,
+   "centring_inverted_softmax": -1.05,
+   "centring_inverted_softmax+prior": 7.33,
+   "inverted_softmax": -1.85,
+   "inverted_softmax+prior": 7.5,
+   "sinkhorn": -4.16,
+   "sinkhorn+prior": 10.95
+  }
+ },
+ "raw_acc_mean": {
+  "CB/CT": 26.74,
+  "CB/NT": 25.1,
+  "NB/CT": 26.74,
+  "NB/NT": 25.1
+ },
+ "reproduction_max_abs_diff": 0.0
+}

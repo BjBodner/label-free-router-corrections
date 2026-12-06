@@ -1,0 +1,25 @@
+0 3D animator | 3D animators are in charge of animating 3D models of objects, virtual environments, layout
+100 ammunition assembler | Ammunition assemblers put together explosives and other ammunition components.
+200 blending plant operator | Blending plant operators control equipment to weigh and mix vegetable oils used in product
+300 civil service administrative officer | Civil service administrative officers perform administrative duties in civil service organ
+400 crane crew supervisor | Crane crew supervisors are present to supervise crane operations.
+500 economic policy officer | Economic policy officers develop economic strategies.
+600 fisheries assistant engineer | Fisheries assistant engineers assist the marine chief engineer with checking operations an
+700 groundwater monitoring technician | Groundwater monitoring technician monitor the environment, gathering data in the form of s
+800 investor relations manager | Investor relations managers disseminate the investment strategy of the company and monitor
+900 market vendor | Market vendors sell products such as fruit, vegetables and household products on organised
+1000 moving truck driver | Moving truck drivers operate lorries or trucks intended for relocating and transporting go
+1100 pipe welder | Pipe welders assemble and install parts and components of pipelines for the transport of g
+1200 real estate surveyor | Real estate surveyors undertake research in order to assess the value of property for tax 
+1300 singer | Singers are professional musicians, skilled in the use of their voice as a musical instrum
+1400 technical sales representative in hardware, plumbing and heating equipment | Technical sales representatives in hardware, plumbing and heating equipment act for a busi
+1500 video artist | Video artists create videos using analogue or digital techniques to obtain special effects
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive\Papers\hubness\scripts\fetch_esco_defs.py", line 66, in <module>
+    main()
+  File "C:\Users\user\OneDrive\Papers\hubness\scripts\fetch_esco_defs.py", line 46, in main
+    d = fetch(u)
+        ^^^^^^^^
+  File "C:\Users\user\OneDrive\Papers\hubness\scripts\fetch_esco_defs.py", line 35, in fetch
+    raise RuntimeError(uri)
+RuntimeError: http://data.europa.eu/esco/occupation/b633af32-c8c0-4481-9971-7932ea4b16b5

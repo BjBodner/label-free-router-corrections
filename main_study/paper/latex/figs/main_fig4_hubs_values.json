@@ -1,0 +1,167 @@
+{
+  "_alt_text": "Three panels on embedders, test split. (a) Line chart on a log axis of the number of options: the busiest option's picks divided by its value under a chance model with errors spread uniformly rises from about 1.1 times at 8 options to about 2 times at the full option set on CLINC150 and BANKING77. (b) Dot strips: abstaining on the least confident 10 or 20 percent of queries raises the share of errors that land on hub options by about 3 to 4 points on average, in most of the 20 encoder and dataset cells. (c) Dot plot with 95 percent intervals for eight encoders: the 10 busiest options take about 8 to 14 percent of CLINC150 out-of-scope queries, about the same as their share of in-scope picks (about 9 to 13 percent, black ticks), and above a uniform share of 6.7 percent.",
+  "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
+  "a": {
+    "clinc150": {
+      "excess_by_K": {
+        "8": 1.055,
+        "16": 1.107,
+        "32": 1.394,
+        "64": 1.606,
+        "150": 2.04
+      },
+      "ci_at_full": [
+        1.8164705339585836,
+        2.249702167210304
+      ],
+      "observed_ratio_by_K": {
+        "8": 1.117,
+        "16": 1.206,
+        "32": 1.612,
+        "64": 1.946,
+        "150": 2.647
+      },
+      "chance_ratio_by_K": {
+        "8": 1.057,
+        "16": 1.088,
+        "32": 1.155,
+        "64": 1.208,
+        "150": 1.295
+      }
+    },
+    "banking77": {
+      "excess_by_K": {
+        "8": 1.122,
+        "16": 1.268,
+        "32": 1.549,
+        "64": 1.999,
+        "77": 2.059
+      },
+      "ci_at_full": [
+        1.4496804386492772,
+        3.128897588710918
+      ],
+      "observed_ratio_by_K": {
+        "8": 1.217,
+        "16": 1.444,
+        "32": 1.839,
+        "64": 2.516,
+        "77": 2.625
+      },
+      "chance_ratio_by_K": {
+        "8": 1.083,
+        "16": 1.137,
+        "32": 1.185,
+        "64": 1.251,
+        "77": 1.267
+      }
+    }
+  },
+  "b": {
+    "keep 90%": {
+      "mean_change_pts": 2.611478923209739,
+      "encoder_clustered_ci": [
+        1.9844253492666835,
+        3.4308564880422985
+      ],
+      "n_rise": 17,
+      "n": 20
+    },
+    "keep 80%": {
+      "mean_change_pts": 4.20134186203496,
+      "encoder_clustered_ci": [
+        2.962103496595823,
+        6.000147391580351
+      ],
+      "n_rise": 16,
+      "n": 20
+    },
+    "mean_share_all_errors_pct": 32.92666138313251
+  },
+  "c": {
+    "uniform_pct": 6.666666666666667,
+    "oos_absorbed_pct": {
+      "gemini": 9.2,
+      "openai-small": 9.6,
+      "openai-large": 10.8,
+      "bge-large": 7.8,
+      "gte-large": 9.8,
+      "bge-small": 10.3,
+      "modernbert": 12.7,
+      "e5-large": 13.5
+    },
+    "inscope_share_pct": {
+      "gemini": 9.09,
+      "openai-small": 9.56,
+      "openai-large": 10.82,
+      "bge-large": 9.71,
+      "gte-large": 11.07,
+      "bge-small": 12.67,
+      "modernbert": 11.31,
+      "e5-large": 13.13
+    },
+    "oos_minus_inscope_pts": {
+      "gemini": 0.11,
+      "openai-small": 0.04,
+      "openai-large": -0.02,
+      "bge-large": -1.91,
+      "gte-large": -1.27,
+      "bge-small": -2.37,
+      "modernbert": 1.39,
+      "e5-large": 0.37
+    },
+    "n_oos_lo_above_uniform": 7,
+    "n_oos_ci_contains_inscope": 6,
+    "oos_minus_inscope_newcombe_ci_pts": {
+      "gemini": [
+        0.11,
+        -1.75,
+        2.22
+      ],
+      "openai-small": [
+        0.04,
+        -1.85,
+        2.19
+      ],
+      "openai-large": [
+        -0.02,
+        -2.03,
+        2.23
+      ],
+      "bge-large": [
+        -1.91,
+        -3.66,
+        0.1
+      ],
+      "gte-large": [
+        -1.27,
+        -3.21,
+        0.92
+      ],
+      "bge-small": [
+        -2.37,
+        -4.37,
+        -0.12
+      ],
+      "modernbert": [
+        1.39,
+        -0.76,
+        3.77
+      ],
+      "e5-large": [
+        0.37,
+        -1.86,
+        2.82
+      ]
+    },
+    "n_diff_ci_contains_0": 7,
+    "n_diff_ci_below_0": 1,
+    "n_diff_ci_above_0": 0,
+    "mean_oos_minus_inscope_pts_encoder_boot": [
+      -0.46,
+      -1.28,
+      0.33
+    ],
+    "tier_note": "only E-H5-1 (OOS absorbed > 6.7%) was hashed; the in-scope reference was added post hoc in figure review round 2"
+  }
+}

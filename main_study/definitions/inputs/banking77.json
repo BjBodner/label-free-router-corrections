@@ -1,0 +1,622 @@
+{
+ "dataset": "banking77",
+ "source": "3 training utterances per intent, seed 20261130; never test data",
+ "intents": {
+  "Refund_not_showing_up": {
+   "rendered_name": "refund not showing up",
+   "train_examples": [
+    "I'm due a refund and it is not on my statement.",
+    "Hello. I bought an item a while ago, and have since requested a refund.  However, upon checking my online statements, it seems that I haven't been issued a refund yet.  How can this be remedied?",
+    "My statement has not shown my refund."
+   ]
+  },
+  "activate_my_card": {
+   "rendered_name": "activate my card",
+   "train_examples": [
+    "Hi, would you please activate my card?",
+    "My card needs to be activated.",
+    "How long does it take to activate the card, as it does not look like its working?"
+   ]
+  },
+  "age_limit": {
+   "rendered_name": "age limit",
+   "train_examples": [
+    "Is there a certain age I need to be?",
+    "are there age requirements",
+    "Can my children get an account?"
+   ]
+  },
+  "apple_pay_or_google_pay": {
+   "rendered_name": "apple pay or google pay",
+   "train_examples": [
+    "In regards to top-ups, can I do them via Google Pay?",
+    "Does google play offer the service to Top up?",
+    "how do i set up my apple pay watch to connect to my account"
+   ]
+  },
+  "atm_support": {
+   "rendered_name": "atm support",
+   "train_examples": [
+    "need to know places i can withdraw money",
+    "What ATM accepts Mastercard?",
+    "Where can I get money from my card?"
+   ]
+  },
+  "automatic_top_up": {
+   "rendered_name": "automatic top up",
+   "train_examples": [
+    "I have a trip coming up and want to add money automatically.",
+    "Can I setup top ups in advance?",
+    "Will the system automatically update once there is no more money left?"
+   ]
+  },
+  "balance_not_updated_after_bank_transfer": {
+   "rendered_name": "balance not updated after bank transfer",
+   "train_examples": [
+    "It has been a couple of hours but I do not see my balance updated, can you help?",
+    "I transferred money but the balance hasn't changed.",
+    "The balance does not appear to have updated."
+   ]
+  },
+  "balance_not_updated_after_cheque_or_cash_deposit": {
+   "rendered_name": "balance not updated after cheque or cash deposit",
+   "train_examples": [
+    "Why isn't my money from a check deposit showing?",
+    "I put money into my account in the form of a cheque, but my balance did not change.",
+    "I placed a cash deposit in my account but I can't see it yet."
+   ]
+  },
+  "beneficiary_not_allowed": {
+   "rendered_name": "beneficiary not allowed",
+   "train_examples": [
+    "is there something blocking me from making transfers",
+    "Why was I not allowed to do a transfer to a beneficiary?",
+    "For what reason can I not transfer money to a beneficiary?"
+   ]
+  },
+  "cancel_transfer": {
+   "rendered_name": "cancel transfer",
+   "train_examples": [
+    "I need to cancel a transaction immediately.",
+    "How can I cancel this transaction?",
+    "is it possible to cancel transactions?"
+   ]
+  },
+  "card_about_to_expire": {
+   "rendered_name": "card about to expire",
+   "train_examples": [
+    "My card expires very soon.  What is the cost and delivery time to get a new one?",
+    "How do I go about ordering a new bank card?",
+    "How can I get a card sent to China?"
+   ]
+  },
+  "card_acceptance": {
+   "rendered_name": "card acceptance",
+   "train_examples": [
+    "\nWhere can I use my card?",
+    "This card is accepted by what businesses?",
+    "Is my card valid everywhere?"
+   ]
+  },
+  "card_arrival": {
+   "rendered_name": "card arrival",
+   "train_examples": [
+    "I'm still waiting for my card.",
+    "How can I periodically check the delivery of the card you sent?",
+    "My card appears to have never arrived?"
+   ]
+  },
+  "card_delivery_estimate": {
+   "rendered_name": "card delivery estimate",
+   "train_examples": [
+    "I need my card ASAP!",
+    "How long will this take to get to me?",
+    "Can you tell me when my card will arrive?"
+   ]
+  },
+  "card_linking": {
+   "rendered_name": "card linking",
+   "train_examples": [
+    "Is it possible to reactivate the card I thought I lost but found this morning in my jacket?",
+    "how do I get my card to show in the app?",
+    "Can I reactivate my card? I reported it lost and found it this morning in my jacket."
+   ]
+  },
+  "card_not_working": {
+   "rendered_name": "card not working",
+   "train_examples": [
+    "What should I do if my card doesn't work?",
+    "I can't use my card for anything",
+    "Currently I can't get my card to work."
+   ]
+  },
+  "card_payment_fee_charged": {
+   "rendered_name": "card payment fee charged",
+   "train_examples": [
+    "Why am I charged a fee when using my debit or credit card?",
+    "Why was I charged for payments? You didn't warn me about additional fees.",
+    "Why was an extra charge added when I used my card?"
+   ]
+  },
+  "card_payment_not_recognised": {
+   "rendered_name": "card payment not recognised",
+   "train_examples": [
+    "I do not recognize the card payment.",
+    "There are a couple payments with my card displayed in the app which I didn't make. What is happening? Maybe someone has access to my card.",
+    "I think my card is being used by someone else to make purchases that I didn't authorize! I checked my account and see that there have been quite a few purchases over the last two days that I have no idea where they came from. We need to freeze my card now! And I need to find a way to get my money back."
+   ]
+  },
+  "card_payment_wrong_exchange_rate": {
+   "rendered_name": "card payment wrong exchange rate",
+   "train_examples": [
+    "I received the wrong exchange rate for an item i bought.",
+    "A foreign purchase I made has the incorrect rate applied to it.",
+    "I think the exchange rate on my card payment is incorrect."
+   ]
+  },
+  "card_swallowed": {
+   "rendered_name": "card swallowed",
+   "train_examples": [
+    "I have lost my credit card in the ATM!",
+    "The ATM took my card.",
+    "My card is stuck in the ATM?"
+   ]
+  },
+  "cash_withdrawal_charge": {
+   "rendered_name": "cash withdrawal charge",
+   "train_examples": [
+    "I got charged fees for withdrawing cash!",
+    "I used an ATM and there was an extra charge.",
+    "I don't understand why I was charged extra for withdrawing money?"
+   ]
+  },
+  "cash_withdrawal_not_recognised": {
+   "rendered_name": "cash withdrawal not recognised",
+   "train_examples": [
+    "There's a cash withdrawal on my account that I didn't make",
+    "A withdrawal is showing that I don't recognize",
+    "I have my card here with me and someone has just made a withdrawal for 500. Please help!"
+   ]
+  },
+  "change_pin": {
+   "rendered_name": "change pin",
+   "train_examples": [
+    "Do I have to change my PIN at a bank?",
+    "Set a new PIN please.",
+    "If I want to can I set up a new PIN?"
+   ]
+  },
+  "compromised_card": {
+   "rendered_name": "compromised card",
+   "train_examples": [
+    "My card info was stolen, what do I do?",
+    "I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?",
+    "i dont recognise some of these transactions, i think someone has my card details"
+   ]
+  },
+  "contactless_not_working": {
+   "rendered_name": "contactless not working",
+   "train_examples": [
+    "How can i get new card?",
+    "I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?",
+    "How do I troubleshoot when contactless doesn't work?"
+   ]
+  },
+  "country_support": {
+   "rendered_name": "country support",
+   "train_examples": [
+    "Where can I get a card in the EU?",
+    "Who gets support?",
+    "What countries do your accounts send and receive to?"
+   ]
+  },
+  "declined_card_payment": {
+   "rendered_name": "declined card payment",
+   "train_examples": [
+    "Why did my card payment not work?",
+    "I'm not sure why the card payment didn't work.",
+    "I could not get my card to work at a shop."
+   ]
+  },
+  "declined_cash_withdrawal": {
+   "rendered_name": "declined cash withdrawal",
+   "train_examples": [
+    "I cant get money out of the ATM with my card.  I just put my card in the ATM but it will not allow me to take any money out.  What do I need to do to fix this?",
+    "Could you tell me why my cash withdrawal was declined?",
+    "I cannot withdraw money from the ATM"
+   ]
+  },
+  "declined_transfer": {
+   "rendered_name": "declined transfer",
+   "train_examples": [
+    "Explain to me why a transfer would be declined.",
+    "How come my transfer got declined",
+    "I have tried a couple of times to make a purchase and my card keeps getting declined. Why do you keep denying my transfers? I have already tried a couple of times and it's not working."
+   ]
+  },
+  "direct_debit_payment_not_recognised": {
+   "rendered_name": "direct debit payment not recognised",
+   "train_examples": [
+    "There was a direct debit transaction I have don't think should be there.",
+    "I saw money was taken out of my account by a seller a while back. I do not recognize the seller, but I'm pretty certain I didn't make that payment. Can you track who the seller is?",
+    "There is a debit paymet that I don't recognize."
+   ]
+  },
+  "disposable_card_limits": {
+   "rendered_name": "disposable card limits",
+   "train_examples": [
+    "What are the restrictions on the virtual cards?",
+    "Where can I find a list of descriptions the disposable cards have?",
+    "Can you give me the restrictions of the disposable cards?"
+   ]
+  },
+  "edit_personal_details": {
+   "rendered_name": "edit personal details",
+   "train_examples": [
+    "How do I edit my details?",
+    "My details need to be changed, how can I do so?",
+    "How do I edit my personal details?"
+   ]
+  },
+  "exchange_charge": {
+   "rendered_name": "exchange charge",
+   "train_examples": [
+    "Is there a charge for exchanging foreign currency?",
+    "How much will I be charged for a cross-currency exchange?",
+    "Exchange fee help?"
+   ]
+  },
+  "exchange_rate": {
+   "rendered_name": "exchange rate",
+   "train_examples": [
+    "How do you decide what your exchange rates are?",
+    "I need to know what your exchange rates are.",
+    "How do you come up with your exchange rate"
+   ]
+  },
+  "exchange_via_app": {
+   "rendered_name": "exchange via app",
+   "train_examples": [
+    "How do you exchange currencies",
+    "Will it be possible to change from USD to GBP with this App?",
+    "I would like to change to a different currency."
+   ]
+  },
+  "extra_charge_on_statement": {
+   "rendered_name": "extra charge on statement",
+   "train_examples": [
+    "Do you also have this extra fee on your statement?",
+    "I checked my statement and saw a charge of one pound, where is this charge coming from?",
+    "Why is there a 1 euro fee on my statement?"
+   ]
+  },
+  "failed_transfer": {
+   "rendered_name": "failed transfer",
+   "train_examples": [
+    "Your system is broken. My transfers keep failing, 5 times now.",
+    "I have tried 5 times at this point to complete a transfer that's simply standard. What appears to be the problem? Is your system messed up?",
+    "Why was my transaction declined?"
+   ]
+  },
+  "fiat_currency_support": {
+   "rendered_name": "fiat currency support",
+   "train_examples": [
+    "Do you hold money and if so, what currencies do you accept?",
+    "Can you make exchanges with the EUR?",
+    "What kind of money can I hold?"
+   ]
+  },
+  "get_disposable_virtual_card": {
+   "rendered_name": "get disposable virtual card",
+   "train_examples": [
+    "I have heard about these disposable virtual cards but don't understand how they work.",
+    "I don't understand what a disposable virtual card is, can you help?",
+    "I need a disposable virtual card. Please tell me how to order one."
+   ]
+  },
+  "get_physical_card": {
+   "rendered_name": "get physical card",
+   "train_examples": [
+    "I'm not sure what to do about the PIN, because I don't have one yet.",
+    "Will my pin number be sent with my card?",
+    "How is my PIN sent?"
+   ]
+  },
+  "getting_spare_card": {
+   "rendered_name": "getting spare card",
+   "train_examples": [
+    "Will I get charged for sending out more cards?",
+    "How do I get a spare card?",
+    "I need a second card on this account for my daughter."
+   ]
+  },
+  "getting_virtual_card": {
+   "rendered_name": "getting virtual card",
+   "train_examples": [
+    "want to know how to get virtual card",
+    "Which part of the app do I order virtual cards from?",
+    "I can't find the virtual card"
+   ]
+  },
+  "lost_or_stolen_card": {
+   "rendered_name": "lost or stolen card",
+   "train_examples": [
+    "I have lost my card! What is my next step?",
+    "I misplaced my card and I dont know where the last place is where I used the card last. Can you look at my account and tell me the last place I used the card?",
+    "My card was stolen"
+   ]
+  },
+  "lost_or_stolen_phone": {
+   "rendered_name": "lost or stolen phone",
+   "train_examples": [
+    "I got mugged yesterday and they took everything. I can't use the app, so I need some help.",
+    "My phone was left at a hotel and I can't access the app.",
+    "Please help!  I was mugged and everything stolen.  What do I do to stop them from accessing my account?"
+   ]
+  },
+  "order_physical_card": {
+   "rendered_name": "order physical card",
+   "train_examples": [
+    "I need an actual card that I can hold in my hand, how do I do that?",
+    "Can I get a card in person?",
+    "How do I get a real card?"
+   ]
+  },
+  "passcode_forgotten": {
+   "rendered_name": "passcode forgotten",
+   "train_examples": [
+    "Please help me.  I don't know my code to get into the app.",
+    "I can't log in",
+    "What do I do if I forgot my passcode?"
+   ]
+  },
+  "pending_card_payment": {
+   "rendered_name": "pending card payment",
+   "train_examples": [
+    "Why hasn't my payment shown up yet?",
+    "I made a purchase earlier today but it is still listed as pending- when will it go through?",
+    "I noticed that there's a payment on my card that's pending."
+   ]
+  },
+  "pending_cash_withdrawal": {
+   "rendered_name": "pending cash withdrawal",
+   "train_examples": [
+    "Hi there, earlier today I tried to take money out of an ATM machine, and something wasn't working.  I didn't actually receive the money, but I just checked and it says that the transaction is still pending.  Can you tell me what's going on here? Am I still being charged for the withdrawal even though I didn't end up getting any money?",
+    "My last ATM request did not go through due to a declined card. Please cancel the request on my account.",
+    "How is my ATM deposit not available yet?"
+   ]
+  },
+  "pending_top_up": {
+   "rendered_name": "pending top up",
+   "train_examples": [
+    "When will my top-up happen?",
+    "My top up is still pending",
+    "How long do I need to wait til my top up isn't pending?"
+   ]
+  },
+  "pending_transfer": {
+   "rendered_name": "pending transfer",
+   "train_examples": [
+    "Will my transfer be done soon?",
+    "When will my transfer move out of pending stage?",
+    "How long is the wait for a money transfer to show up?"
+   ]
+  },
+  "pin_blocked": {
+   "rendered_name": "pin blocked",
+   "train_examples": [
+    "I may have entered the PIN wrong and the account is blocked.  What do I have to do to get it unblocked.",
+    "I tried the wrong PIN too many times.",
+    "What should I do if I have used all of my PIN tries?"
+   ]
+  },
+  "receiving_money": {
+   "rendered_name": "receiving money",
+   "train_examples": [
+    "I use GBP for my salary deposits. Must I set this up somewhere?",
+    "My friend would like to send me money. What are the options available to them?",
+    "How can my friend pay me?"
+   ]
+  },
+  "request_refund": {
+   "rendered_name": "request refund",
+   "train_examples": [
+    "How do I reverse a transaction on my account?",
+    "Can I get a refund?",
+    "I need a refund and cancel a transaction on an item I purchased and i need it as soon as possible, please!"
+   ]
+  },
+  "reverted_card_payment?": {
+   "rendered_name": "reverted card payment",
+   "train_examples": [
+    "I an not sure but it looks as if a card payment I made was cancelled.",
+    "There's a problem - I bought something about a week or two ago but just today the payment somehow came back into my account! I already received the item though, what's going on here?",
+    "Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?"
+   ]
+  },
+  "supported_cards_and_currencies": {
+   "rendered_name": "supported cards and currencies",
+   "train_examples": [
+    "How can I top up my card with another card?",
+    "What cards do you accept to top up my account?",
+    "How can I pay for top-ups?"
+   ]
+  },
+  "terminate_account": {
+   "rendered_name": "terminate account",
+   "train_examples": [
+    "I want to cancel my account.",
+    "I am very dissatisfied with the services that you are providing.  I want to cancel my account.",
+    "The company is no good, please terminate my account."
+   ]
+  },
+  "top_up_by_bank_transfer_charge": {
+   "rendered_name": "top up by bank transfer charge",
+   "train_examples": [
+    "I want to do a swift transfer",
+    "What are the charges for receiving a SEPA transfer?",
+    "What is the charge to make a transfer"
+   ]
+  },
+  "top_up_by_card_charge": {
+   "rendered_name": "top up by card charge",
+   "train_examples": [
+    "What is the charge for topping up a card?",
+    "Are there fees for using an international card to top up?",
+    "Is it free for top ups?"
+   ]
+  },
+  "top_up_by_cash_or_cheque": {
+   "rendered_name": "top up by cash or cheque",
+   "train_examples": [
+    "What apps can I use to top up my account?",
+    "Can I top up online?",
+    "How do I use cash to top up my account?"
+   ]
+  },
+  "top_up_failed": {
+   "rendered_name": "top up failed",
+   "train_examples": [
+    "Top up did not work on the app.",
+    "My top up isnt working",
+    "I tried to top up my account and it didn't work"
+   ]
+  },
+  "top_up_limits": {
+   "rendered_name": "top up limits",
+   "train_examples": [
+    "What's the top-up limit?",
+    "What is the max I can top up?",
+    "Will you set a limit to my top-up?"
+   ]
+  },
+  "top_up_reverted": {
+   "rendered_name": "top up reverted",
+   "train_examples": [
+    "Why did my money disappear when I topped up??",
+    "My money disappeared! Please help??",
+    "Hello. I tried doing a topup and I thought it worked, but now the money is no longer in my account. Can you explain?"
+   ]
+  },
+  "topping_up_by_card": {
+   "rendered_name": "topping up by card",
+   "train_examples": [
+    "I can't see my top up in my wallet!",
+    "I used my card to top-up but the money is gone!",
+    "What do I need to do to transfer money with my credit card?"
+   ]
+  },
+  "transaction_charged_twice": {
+   "rendered_name": "transaction charged twice",
+   "train_examples": [
+    "I'm really concerned because I only made one transaction, but it's appearing multiple times.",
+    "Why was I charged twice for the same transaction?",
+    "I got charged twice with a duplicate card. How do I resolve this?"
+   ]
+  },
+  "transfer_fee_charged": {
+   "rendered_name": "transfer fee charged",
+   "train_examples": [
+    "I need to know how much it costs to transfer funds.",
+    "I shouldn't be charged any fee for transferring .",
+    "Why did I get charged for a transfer?"
+   ]
+  },
+  "transfer_into_account": {
+   "rendered_name": "transfer into account",
+   "train_examples": [
+    "Can you help me transfer funds from another bank account to this account?",
+    "I am out of money in my account and I was wondering if I could do a bank transfer is put more in it?",
+    "How do I transfer money into my account?"
+   ]
+  },
+  "transfer_not_received_by_recipient": {
+   "rendered_name": "transfer not received by recipient",
+   "train_examples": [
+    "I sent money about 5 days ago and the recipient has not received the money yet.",
+    "I transferred some money but it hasn't arrived.",
+    "Why hasn't my transaction been completed?"
+   ]
+  },
+  "transfer_timing": {
+   "rendered_name": "transfer timing",
+   "train_examples": [
+    "It's been a couple days how much longer do I have to wait for my transfer?",
+    "There is an urgent transfer I need to make from China.  How long will it take to get it processed?",
+    "When will my transfer post to my account?"
+   ]
+  },
+  "unable_to_verify_identity": {
+   "rendered_name": "unable to verify identity",
+   "train_examples": [
+    "The app doesn't believe its me.",
+    "I will not be able to verify my identity.",
+    "I am not able to prove my identity"
+   ]
+  },
+  "verify_my_identity": {
+   "rendered_name": "verify my identity",
+   "train_examples": [
+    "What is necessary for the identity verification?",
+    "For the identity check, do I need any kind of documentation?",
+    "What forms of ID work for verification?"
+   ]
+  },
+  "verify_source_of_funds": {
+   "rendered_name": "verify source of funds",
+   "train_examples": [
+    "Can I check to see where the funds came from?",
+    "Is there a way for me to check my balance?",
+    "where can I see who sent me funds"
+   ]
+  },
+  "verify_top_up": {
+   "rendered_name": "verify top up",
+   "train_examples": [
+    "Where is the top-up verification code?",
+    "Is the verification number on the top up card",
+    "Please tell me how to verify my top up card."
+   ]
+  },
+  "virtual_card_not_working": {
+   "rendered_name": "virtual card not working",
+   "train_examples": [
+    "I can't use my virtual disposable card",
+    "I can't make purchases with my virtual card.",
+    "What do I have to do to get the virtual card to work?"
+   ]
+  },
+  "visa_or_mastercard": {
+   "rendered_name": "visa or mastercard",
+   "train_examples": [
+    "Will you guys do Visa or Mastercard?",
+    "Can you make sure I get a MasterCard and not a Visa?",
+    "I prefer to get a Mastercard."
+   ]
+  },
+  "why_verify_identity": {
+   "rendered_name": "why verify identity",
+   "train_examples": [
+    "I don't want to use this method to identify myself.",
+    "Can I go ahead and use my account even though my identify hasn't been verified yet?",
+    "how do I speed up identity verification?"
+   ]
+  },
+  "wrong_amount_of_cash_received": {
+   "rendered_name": "wrong amount of cash received",
+   "train_examples": [
+    "I didn't get the correct amount of money from the ATM machine",
+    "I withdrew money from an ATM today, and now my account is showing a different amount than what I withdrew. I checked the amount the ATM gave me, and it looks like it gave me the wrong amount of money. What is the best thin for me to do to get this fixed?",
+    "I requested money from the ATM and it didn't give me as much as I requested."
+   ]
+  },
+  "wrong_exchange_rate_for_cash_withdrawal": {
+   "rendered_name": "wrong exchange rate for cash withdrawal",
+   "train_examples": [
+    "The exchange rate for the money I took out in a foreign country is wrong.",
+    "Why is the exchange rate wrong for my cash withdrawal?",
+    "My rate is not right when I used my card in a different country's money."
+   ]
+  }
+ }
+}

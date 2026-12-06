@@ -1,0 +1,126 @@
+{
+  "_note": "Toy router, not measured data (scripts/hub_toy.py).",
+  "toy": {
+    "K": 6,
+    "even_counts": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "skew_counts": [
+      9,
+      9,
+      9,
+      45,
+      9,
+      9
+    ],
+    "T_is": 0.3,
+    "T_sinkhorn": 0.05,
+    "option_radius": 1.8,
+    "cluster_sd": 0.2,
+    "hub_position": [
+      0.0,
+      0.15
+    ],
+    "seeds": [
+      3,
+      5
+    ]
+  },
+  "raw": {
+    "picks": [
+      35,
+      11,
+      11,
+      11,
+      13,
+      9
+    ],
+    "correct": 70,
+    "n": 90,
+    "stolen_by_hub": 20
+  },
+  "sink": {
+    "picks": [
+      15,
+      15,
+      16,
+      14,
+      15,
+      15
+    ],
+    "correct": 85,
+    "n": 90,
+    "stolen_by_hub": 2
+  },
+  "is": {
+    "picks": [
+      15,
+      17,
+      14,
+      14,
+      15,
+      15
+    ],
+    "correct": 84,
+    "n": 90,
+    "stolen_by_hub": 3
+  },
+  "skew_raw": {
+    "picks": [
+      21,
+      9,
+      8,
+      39,
+      8,
+      5
+    ],
+    "correct": 78,
+    "n": 90,
+    "stolen_by_hub": 12
+  },
+  "skew_sink": {
+    "picks": [
+      15,
+      15,
+      15,
+      14,
+      16,
+      15
+    ],
+    "correct": 47,
+    "n": 90,
+    "stolen_by_hub": 14
+  },
+  "skew_is": {
+    "picks": [
+      17,
+      10,
+      10,
+      33,
+      11,
+      9
+    ],
+    "correct": 74,
+    "n": 90,
+    "stolen_by_hub": 10
+  },
+  "skew_prior": {
+    "picks": [
+      9,
+      9,
+      9,
+      45,
+      9,
+      9
+    ],
+    "correct": 88,
+    "n": 90,
+    "stolen_by_hub": 1
+  },
+  "_alt_text": "Four small maps of a two-dimensional toy router with six options, H and B to F, drawn as diamonds, and the queries of six intents as dots on a ring. (a) With raw cosine, option H, whose text is generic, sits in the middle of the queries; its shaded territory covers the inner edge of every cluster, so it is picked 35 times against a fair share of 15, and 70 of 90 queries are routed right. (b) A balancing correction (Sinkhorn) shrinks H's territory until every option is picked about 15 times; 85 of 90 are right. (c) When intent D is half of the traffic, the same correction still gives D about one sixth of the picks (14 instead of 45) and misroutes most of D's queries: 47 of 90 right, against 78 without any correction. (d) Given the real traffic share as its target, it routes 88 of 90 right."
+}

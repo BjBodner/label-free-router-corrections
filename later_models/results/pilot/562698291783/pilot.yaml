@@ -1,0 +1,23 @@
+# Phase 0 gate: rebuild of laptop_testbed/hub_options_pilot.py from the proposal text.
+# Target (proposal p.2): BGE-large, K=150: raw 71.9%, centring 74.1%, option prior 73.4%,
+# CSLS 74.6%, inverted softmax 76.0%; gains over raw +1.6/+3.1/+3.7/+4.1 at K=8/32/75/150.
+# Gate: reproduce within +/-0.5 points. Hyper-parameters below are the rebuild's guesses
+# (the original script is lost); every variant tried is logged in docs/phase0_log.md.
+name: pilot
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150]
+bank_size: 5000
+encoders: [bge-large, bge-small]
+option_text: [name]
+K: [8, 32, 75, max]
+subsets_per_K: 30
+hub_top: 10
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  option_prior: {beta: 20}
+  csls: {k: 10}
+  inverted_softmax: {beta: 20}

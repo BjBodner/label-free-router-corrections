@@ -1,0 +1,20 @@
+# Phase 3 / H7: how much unlabelled traffic is needed. Same grid at max K, nested bank prefixes.
+name: phase3_pool
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150, banking77, hwu64, massive_en]
+bank_size: 10000
+bank_sizes: [100, 300, 1000, 3000, 10000]
+encoders: [bge-large]
+option_text: [name_def_short]
+K: [max]
+subsets_per_K: 1
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  inverted_softmax: {beta: 20}
+  centring_inverted_softmax: {beta: 20}
+  nnn: {k: 16, alpha: 0.75}
+  sinkhorn: {tau: 0.05, iters: 50}

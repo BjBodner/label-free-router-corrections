@@ -1,0 +1,1 @@
+Seven heatmaps in the same layout showing the change in the pre-registered concentration metric (busiest_ratio for CLINC150 and BANKING77, max_vs_true for HWU64 and MASSIVE) when the in-domain bank is replaced by the column's bank. Here positive (blue) means MORE concentration than in-domain, i.e. worse.

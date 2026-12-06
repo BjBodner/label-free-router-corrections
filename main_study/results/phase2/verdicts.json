@@ -1,0 +1,769 @@
+{
+ "H4": {
+  "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+  "cells": [
+   {
+    "dataset": "clinc150",
+    "encoder": "bge-small",
+    "n_hub_err": 329,
+    "conf_ratio": 0.6331,
+    "auroc_correct_vs_hub_err": 0.8276,
+    "h4_auroc_lo": 0.8055,
+    "h4_auroc_hi": 0.8472,
+    "pass": false
+   },
+   {
+    "dataset": "clinc150",
+    "encoder": "bge-large",
+    "n_hub_err": 202,
+    "conf_ratio": 0.6917,
+    "auroc_correct_vs_hub_err": 0.8579,
+    "h4_auroc_lo": 0.8365,
+    "h4_auroc_hi": 0.8766,
+    "pass": false
+   },
+   {
+    "dataset": "clinc150",
+    "encoder": "e5-large",
+    "n_hub_err": 345,
+    "conf_ratio": 0.7267,
+    "auroc_correct_vs_hub_err": 0.7706,
+    "h4_auroc_lo": 0.7456,
+    "h4_auroc_hi": 0.7944,
+    "pass": false
+   },
+   {
+    "dataset": "clinc150",
+    "encoder": "gte-large",
+    "n_hub_err": 243,
+    "conf_ratio": 0.6234,
+    "auroc_correct_vs_hub_err": 0.8677,
+    "h4_auroc_lo": 0.8471,
+    "h4_auroc_hi": 0.884,
+    "pass": false
+   },
+   {
+    "dataset": "clinc150",
+    "encoder": "modernbert",
+    "n_hub_err": 274,
+    "conf_ratio": 0.5621,
+    "auroc_correct_vs_hub_err": 0.8543,
+    "h4_auroc_lo": 0.8344,
+    "h4_auroc_hi": 0.8723,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "bge-small",
+    "n_hub_err": 316,
+    "conf_ratio": 0.5666,
+    "auroc_correct_vs_hub_err": 0.8245,
+    "h4_auroc_lo": 0.8027,
+    "h4_auroc_hi": 0.8462,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "bge-large",
+    "n_hub_err": 220,
+    "conf_ratio": 0.6925,
+    "auroc_correct_vs_hub_err": 0.8053,
+    "h4_auroc_lo": 0.781,
+    "h4_auroc_hi": 0.832,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "e5-large",
+    "n_hub_err": 481,
+    "conf_ratio": 0.5824,
+    "auroc_correct_vs_hub_err": 0.7822,
+    "h4_auroc_lo": 0.7615,
+    "h4_auroc_hi": 0.803,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "gte-large",
+    "n_hub_err": 261,
+    "conf_ratio": 0.5911,
+    "auroc_correct_vs_hub_err": 0.8215,
+    "h4_auroc_lo": 0.7962,
+    "h4_auroc_hi": 0.8464,
+    "pass": false
+   },
+   {
+    "dataset": "banking77",
+    "encoder": "modernbert",
+    "n_hub_err": 285,
+    "conf_ratio": 0.5419,
+    "auroc_correct_vs_hub_err": 0.8325,
+    "h4_auroc_lo": 0.81,
+    "h4_auroc_hi": 0.8544,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "bge-small",
+    "n_hub_err": 120,
+    "conf_ratio": 0.5291,
+    "auroc_correct_vs_hub_err": 0.8674,
+    "h4_auroc_lo": 0.8421,
+    "h4_auroc_hi": 0.8925,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "bge-large",
+    "n_hub_err": 98,
+    "conf_ratio": 0.5076,
+    "auroc_correct_vs_hub_err": 0.888,
+    "h4_auroc_lo": 0.8602,
+    "h4_auroc_hi": 0.9127,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "e5-large",
+    "n_hub_err": 220,
+    "conf_ratio": 0.5776,
+    "auroc_correct_vs_hub_err": 0.7612,
+    "h4_auroc_lo": 0.7265,
+    "h4_auroc_hi": 0.7949,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "gte-large",
+    "n_hub_err": 120,
+    "conf_ratio": 0.4526,
+    "auroc_correct_vs_hub_err": 0.8637,
+    "h4_auroc_lo": 0.8315,
+    "h4_auroc_hi": 0.8925,
+    "pass": false
+   },
+   {
+    "dataset": "hwu64",
+    "encoder": "modernbert",
+    "n_hub_err": 149,
+    "conf_ratio": 0.4525,
+    "auroc_correct_vs_hub_err": 0.8393,
+    "h4_auroc_lo": 0.8051,
+    "h4_auroc_hi": 0.8705,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "bge-small",
+    "n_hub_err": 432,
+    "conf_ratio": 0.4725,
+    "auroc_correct_vs_hub_err": 0.8321,
+    "h4_auroc_lo": 0.8127,
+    "h4_auroc_hi": 0.8504,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "bge-large",
+    "n_hub_err": 377,
+    "conf_ratio": 0.4164,
+    "auroc_correct_vs_hub_err": 0.8641,
+    "h4_auroc_lo": 0.8444,
+    "h4_auroc_hi": 0.8825,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "e5-large",
+    "n_hub_err": 458,
+    "conf_ratio": 0.5066,
+    "auroc_correct_vs_hub_err": 0.7935,
+    "h4_auroc_lo": 0.772,
+    "h4_auroc_hi": 0.8159,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "gte-large",
+    "n_hub_err": 390,
+    "conf_ratio": 0.4631,
+    "auroc_correct_vs_hub_err": 0.8186,
+    "h4_auroc_lo": 0.797,
+    "h4_auroc_hi": 0.8391,
+    "pass": false
+   },
+   {
+    "dataset": "massive_en",
+    "encoder": "modernbert",
+    "n_hub_err": 366,
+    "conf_ratio": 0.3746,
+    "auroc_correct_vs_hub_err": 0.8471,
+    "h4_auroc_lo": 0.8253,
+    "h4_auroc_hi": 0.8672,
+    "pass": false
+   }
+  ],
+  "n_required": 20,
+  "n_pass": 0,
+  "supported": false
+ },
+ "H5": {
+  "rule": "CLINC150: raw OOS absorbed by top-10 hubs has 95% CI lower bound > 10/150, and >= 1 correction raises OOS AUROC (bootstrap p, Holm-adjusted across the 7 corrections, < 0.05); supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "oos_absorbed": 0.112,
+    "ci": [
+     0.093,
+     0.13202499999999998
+    ],
+    "corrections_raising_auroc_holm": [
+     "centring",
+     "whitening",
+     "option_prior",
+     "csls",
+     "inverted_softmax",
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "pass": true
+   },
+   "bge-small": {
+    "oos_absorbed": 0.153,
+    "ci": [
+     0.131975,
+     0.174
+    ],
+    "corrections_raising_auroc_holm": [
+     "centring",
+     "option_prior",
+     "csls",
+     "inverted_softmax",
+     "centring_inverted_softmax"
+    ],
+    "pass": true
+   },
+   "e5-large": {
+    "oos_absorbed": 0.131,
+    "ci": [
+     0.11,
+     0.152
+    ],
+    "corrections_raising_auroc_holm": [
+     "centring",
+     "csls",
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "pass": true
+   },
+   "gte-large": {
+    "oos_absorbed": 0.094,
+    "ci": [
+     0.076,
+     0.11302499999999999
+    ],
+    "corrections_raising_auroc_holm": [
+     "option_prior",
+     "csls",
+     "inverted_softmax",
+     "centring_inverted_softmax"
+    ],
+    "pass": true
+   },
+   "modernbert": {
+    "oos_absorbed": 0.124,
+    "ci": [
+     0.104,
+     0.145
+    ],
+    "corrections_raising_auroc_holm": [
+     "centring",
+     "option_prior",
+     "inverted_softmax",
+     "centring_inverted_softmax"
+    ],
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": true
+ },
+ "H6": {
+  "rule": "CLINC150, name_def, K_max: no correction is best (ties included) on accuracy, busiest_ratio and OOS AUROC together, and centring+IS is within 0.5 pt of the best accuracy and on the Pareto front; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "sinkhorn"
+     ],
+     "oos_auroc": [
+      "centring_inverted_softmax"
+     ]
+    },
+    "pareto_front": [
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": false,
+    "pass": false
+   },
+   "bge-small": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "sinkhorn"
+     ],
+     "oos_auroc": [
+      "centring_inverted_softmax"
+     ]
+    },
+    "pareto_front": [
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": false,
+    "pass": false
+   },
+   "e5-large": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "centring_inverted_softmax"
+     ],
+     "oos_auroc": [
+      "centring_inverted_softmax"
+     ]
+    },
+    "pareto_front": [
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": false,
+    "pass": false
+   },
+   "gte-large": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "sinkhorn"
+     ],
+     "oos_auroc": [
+      "centring_inverted_softmax"
+     ]
+    },
+    "pareto_front": [
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": true,
+    "pass": true
+   },
+   "modernbert": {
+    "best": {
+     "accuracy": [
+      "sinkhorn"
+     ],
+     "busiest_ratio": [
+      "sinkhorn"
+     ],
+     "oos_auroc": [
+      "centring_inverted_softmax"
+     ]
+    },
+    "pareto_front": [
+     "sinkhorn",
+     "centring_inverted_softmax"
+    ],
+    "no_single_winner": true,
+    "cis_within_0.5pt_and_on_front": false,
+    "pass": false
+   }
+  },
+  "n_required": 5,
+  "supported": false
+ },
+ "ECE": {
+  "centring": 0.0313,
+  "centring_inverted_softmax": 0.0285,
+  "csls": 0.026,
+  "inverted_softmax": 0.0298,
+  "option_prior": 0.0317,
+  "raw": 0.0318,
+  "sinkhorn": 0.0301,
+  "whitening": 0.0307
+ },
+ "sensitivity_excluding_bge-large_clinc150": {
+  "H4": {
+   "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+   "cells": [
+    {
+     "dataset": "clinc150",
+     "encoder": "bge-small",
+     "n_hub_err": 329,
+     "conf_ratio": 0.6331,
+     "auroc_correct_vs_hub_err": 0.8276,
+     "h4_auroc_lo": 0.8055,
+     "h4_auroc_hi": 0.8472,
+     "pass": false
+    },
+    {
+     "dataset": "clinc150",
+     "encoder": "e5-large",
+     "n_hub_err": 345,
+     "conf_ratio": 0.7267,
+     "auroc_correct_vs_hub_err": 0.7706,
+     "h4_auroc_lo": 0.7456,
+     "h4_auroc_hi": 0.7944,
+     "pass": false
+    },
+    {
+     "dataset": "clinc150",
+     "encoder": "gte-large",
+     "n_hub_err": 243,
+     "conf_ratio": 0.6234,
+     "auroc_correct_vs_hub_err": 0.8677,
+     "h4_auroc_lo": 0.8471,
+     "h4_auroc_hi": 0.884,
+     "pass": false
+    },
+    {
+     "dataset": "clinc150",
+     "encoder": "modernbert",
+     "n_hub_err": 274,
+     "conf_ratio": 0.5621,
+     "auroc_correct_vs_hub_err": 0.8543,
+     "h4_auroc_lo": 0.8344,
+     "h4_auroc_hi": 0.8723,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "bge-small",
+     "n_hub_err": 316,
+     "conf_ratio": 0.5666,
+     "auroc_correct_vs_hub_err": 0.8245,
+     "h4_auroc_lo": 0.8027,
+     "h4_auroc_hi": 0.8462,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "bge-large",
+     "n_hub_err": 220,
+     "conf_ratio": 0.6925,
+     "auroc_correct_vs_hub_err": 0.8053,
+     "h4_auroc_lo": 0.781,
+     "h4_auroc_hi": 0.832,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "e5-large",
+     "n_hub_err": 481,
+     "conf_ratio": 0.5824,
+     "auroc_correct_vs_hub_err": 0.7822,
+     "h4_auroc_lo": 0.7615,
+     "h4_auroc_hi": 0.803,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "gte-large",
+     "n_hub_err": 261,
+     "conf_ratio": 0.5911,
+     "auroc_correct_vs_hub_err": 0.8215,
+     "h4_auroc_lo": 0.7962,
+     "h4_auroc_hi": 0.8464,
+     "pass": false
+    },
+    {
+     "dataset": "banking77",
+     "encoder": "modernbert",
+     "n_hub_err": 285,
+     "conf_ratio": 0.5419,
+     "auroc_correct_vs_hub_err": 0.8325,
+     "h4_auroc_lo": 0.81,
+     "h4_auroc_hi": 0.8544,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "bge-small",
+     "n_hub_err": 120,
+     "conf_ratio": 0.5291,
+     "auroc_correct_vs_hub_err": 0.8674,
+     "h4_auroc_lo": 0.8421,
+     "h4_auroc_hi": 0.8925,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "bge-large",
+     "n_hub_err": 98,
+     "conf_ratio": 0.5076,
+     "auroc_correct_vs_hub_err": 0.888,
+     "h4_auroc_lo": 0.8602,
+     "h4_auroc_hi": 0.9127,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "e5-large",
+     "n_hub_err": 220,
+     "conf_ratio": 0.5776,
+     "auroc_correct_vs_hub_err": 0.7612,
+     "h4_auroc_lo": 0.7265,
+     "h4_auroc_hi": 0.7949,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "gte-large",
+     "n_hub_err": 120,
+     "conf_ratio": 0.4526,
+     "auroc_correct_vs_hub_err": 0.8637,
+     "h4_auroc_lo": 0.8315,
+     "h4_auroc_hi": 0.8925,
+     "pass": false
+    },
+    {
+     "dataset": "hwu64",
+     "encoder": "modernbert",
+     "n_hub_err": 149,
+     "conf_ratio": 0.4525,
+     "auroc_correct_vs_hub_err": 0.8393,
+     "h4_auroc_lo": 0.8051,
+     "h4_auroc_hi": 0.8705,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "bge-small",
+     "n_hub_err": 432,
+     "conf_ratio": 0.4725,
+     "auroc_correct_vs_hub_err": 0.8321,
+     "h4_auroc_lo": 0.8127,
+     "h4_auroc_hi": 0.8504,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "bge-large",
+     "n_hub_err": 377,
+     "conf_ratio": 0.4164,
+     "auroc_correct_vs_hub_err": 0.8641,
+     "h4_auroc_lo": 0.8444,
+     "h4_auroc_hi": 0.8825,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "e5-large",
+     "n_hub_err": 458,
+     "conf_ratio": 0.5066,
+     "auroc_correct_vs_hub_err": 0.7935,
+     "h4_auroc_lo": 0.772,
+     "h4_auroc_hi": 0.8159,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "gte-large",
+     "n_hub_err": 390,
+     "conf_ratio": 0.4631,
+     "auroc_correct_vs_hub_err": 0.8186,
+     "h4_auroc_lo": 0.797,
+     "h4_auroc_hi": 0.8391,
+     "pass": false
+    },
+    {
+     "dataset": "massive_en",
+     "encoder": "modernbert",
+     "n_hub_err": 366,
+     "conf_ratio": 0.3746,
+     "auroc_correct_vs_hub_err": 0.8471,
+     "h4_auroc_lo": 0.8253,
+     "h4_auroc_hi": 0.8672,
+     "pass": false
+    }
+   ],
+   "n_required": 19,
+   "n_pass": 0,
+   "supported": false
+  },
+  "H5": {
+   "rule": "CLINC150: raw OOS absorbed by top-10 hubs has 95% CI lower bound > 10/150, and >= 1 correction raises OOS AUROC (bootstrap p, Holm-adjusted across the 7 corrections, < 0.05); supported if a majority of open encoders pass",
+   "per_encoder": {
+    "bge-small": {
+     "oos_absorbed": 0.153,
+     "ci": [
+      0.131975,
+      0.174
+     ],
+     "corrections_raising_auroc_holm": [
+      "centring",
+      "option_prior",
+      "csls",
+      "inverted_softmax",
+      "centring_inverted_softmax"
+     ],
+     "pass": true
+    },
+    "e5-large": {
+     "oos_absorbed": 0.131,
+     "ci": [
+      0.11,
+      0.152
+     ],
+     "corrections_raising_auroc_holm": [
+      "centring",
+      "csls",
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "pass": true
+    },
+    "gte-large": {
+     "oos_absorbed": 0.094,
+     "ci": [
+      0.076,
+      0.11302499999999999
+     ],
+     "corrections_raising_auroc_holm": [
+      "option_prior",
+      "csls",
+      "inverted_softmax",
+      "centring_inverted_softmax"
+     ],
+     "pass": true
+    },
+    "modernbert": {
+     "oos_absorbed": 0.124,
+     "ci": [
+      0.104,
+      0.145
+     ],
+     "corrections_raising_auroc_holm": [
+      "centring",
+      "option_prior",
+      "inverted_softmax",
+      "centring_inverted_softmax"
+     ],
+     "pass": true
+    }
+   },
+   "n_required": 4,
+   "supported": true
+  },
+  "H6": {
+   "rule": "CLINC150, name_def, K_max: no correction is best (ties included) on accuracy, busiest_ratio and OOS AUROC together, and centring+IS is within 0.5 pt of the best accuracy and on the Pareto front; supported if a majority of open encoders pass",
+   "per_encoder": {
+    "bge-small": {
+     "best": {
+      "accuracy": [
+       "sinkhorn"
+      ],
+      "busiest_ratio": [
+       "sinkhorn"
+      ],
+      "oos_auroc": [
+       "centring_inverted_softmax"
+      ]
+     },
+     "pareto_front": [
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "no_single_winner": true,
+     "cis_within_0.5pt_and_on_front": false,
+     "pass": false
+    },
+    "e5-large": {
+     "best": {
+      "accuracy": [
+       "sinkhorn"
+      ],
+      "busiest_ratio": [
+       "centring_inverted_softmax"
+      ],
+      "oos_auroc": [
+       "centring_inverted_softmax"
+      ]
+     },
+     "pareto_front": [
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "no_single_winner": true,
+     "cis_within_0.5pt_and_on_front": false,
+     "pass": false
+    },
+    "gte-large": {
+     "best": {
+      "accuracy": [
+       "sinkhorn"
+      ],
+      "busiest_ratio": [
+       "sinkhorn"
+      ],
+      "oos_auroc": [
+       "centring_inverted_softmax"
+      ]
+     },
+     "pareto_front": [
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "no_single_winner": true,
+     "cis_within_0.5pt_and_on_front": true,
+     "pass": true
+    },
+    "modernbert": {
+     "best": {
+      "accuracy": [
+       "sinkhorn"
+      ],
+      "busiest_ratio": [
+       "sinkhorn"
+      ],
+      "oos_auroc": [
+       "centring_inverted_softmax"
+      ]
+     },
+     "pareto_front": [
+      "sinkhorn",
+      "centring_inverted_softmax"
+     ],
+     "no_single_winner": true,
+     "cis_within_0.5pt_and_on_front": false,
+     "pass": false
+    }
+   },
+   "n_required": 4,
+   "supported": false
+  },
+  "ECE": {
+   "centring": 0.0316,
+   "centring_inverted_softmax": 0.0288,
+   "csls": 0.0262,
+   "inverted_softmax": 0.0299,
+   "option_prior": 0.0341,
+   "raw": 0.0323,
+   "sinkhorn": 0.0311,
+   "whitening": 0.0308
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "H4": {
+  "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+  "cells": [],
+  "n_required": 20,
+  "n_pass": 0,
+  "supported": null
+ },
+ "ECE": {},
+ "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]",
+ "sensitivity_excluding_bge-large_clinc150": {
+  "H4": {
+   "rule": "per (dataset, open encoder) cell: >= 20 hub errors, median conf(hub errors)/conf(correct) >= 0.9 and AUROC(correct vs hub errors) point estimate <= 0.65 (95% CI reported); supported if a majority of the required cells pass",
+   "cells": [],
+   "n_required": 19,
+   "n_pass": 0,
+   "supported": null
+  },
+  "ECE": {},
+  "status": "INCOMPLETE GRID: no verdicts; missing [('bge-large', 'banking77'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "dataset": "hwu64",
+ "status": "FROZEN 2026-12-01 (prereg-v1): accepted by Benjy as drafted; the planned 10% manual check was waived",
+ "writer": "claude-sonnet-5-5 (Claude Code subagent), 2026-11-30; protocol in definitions/PROTOCOL.md",
+ "definitions": {
+  "alarm_query": {
+   "short": "The user asks the assistant to report which alarms are currently scheduled and when they will ring.",
+   "long": "The user wants to check the alarms already stored on the device. Typical requests ask whether any alarm exists for a given day, what time the wake-up alarm is set for, or to list everything that is scheduled. The scope covers any read-only look at existing alarms, without creating, changing, or deleting any of them."
+  },
+  "alarm_remove": {
+   "short": "The user asks the assistant to cancel, delete, or switch off an alarm that was previously scheduled.",
+   "long": "The user wants an existing alarm taken away so it no longer rings. Typical requests name a particular alarm by its day or by position, such as the earliest one, or simply ask to shut off the alarm. The scope covers deleting or cancelling one or several scheduled alarms."
+  },
+  "alarm_set": {
+   "short": "The user asks the assistant to create a new alarm that rings at a specified time or after a delay.",
+   "long": "The user wants to schedule a wake-up call or timed alert on the device. Typical requests give a clock time, a date, or a duration to wait, such as an hour on the next morning or a number of hours from now. The scope covers creating one-off or dated alarms, with the time details supplied in the request."
+  },
+  "audio_volume_down": {
+   "short": "The user asks the assistant to make the sound output quieter by reducing the speaker volume.",
+   "long": "The user finds the audio too loud and wants the playback level decreased. Typical requests tell the assistant to lower or reduce the volume of the speakers or the current media. The scope covers any request for a quieter output level."
+  },
+  "audio_volume_mute": {
+   "short": "The user asks the assistant to silence the sound output completely or pause audio for a while.",
+   "long": "The user wants the device to go quiet right away. Typical requests ask to mute the speakers, bring the volume down to nothing, or stop the sound for a short time. The scope covers fully silencing audio output and general volume control requests that lean toward making everything quiet."
+  },
+  "audio_volume_up": {
+   "short": "The user asks the assistant to make the sound louder by raising the playback volume.",
+   "long": "The user has trouble hearing the audio and wants the level increased. Typical requests ask to turn it up, boost the media volume, or make the current music easier to hear. The scope covers any request to raise the output level of speakers or media playing on the device, by a small or large amount."
+  },
+  "calendar_query": {
+   "short": "The user asks the assistant what events or meetings are scheduled on their calendar for a given time.",
+   "long": "The user wants to look up what is planned in their personal schedule. Typical requests ask about a particular day, the weekend, or a specific hour, and may ask to list meetings or check for commitments. The scope covers reading existing calendar entries to learn what is coming up, without adding or removing any."
+  },
+  "calendar_remove": {
+   "short": "The user asks the assistant to delete or cancel an event or appointment from their calendar.",
+   "long": "The user wants an existing entry taken off their schedule. Typical requests mention cancelling an appointment, removing a dinner plan, or clearing out all events, often naming the day or the kind of event. The scope covers deleting one or many calendar entries, including cancelling attendance and having the calendar updated to match."
+  },
+  "calendar_set": {
+   "short": "The user asks the assistant to add an event, appointment, or reminder to their calendar.",
+   "long": "The user wants a new item recorded in their schedule so it is not forgotten. Typical requests give an activity, a date, a time, and sometimes a place or another person, or ask to be reminded of an upcoming appointment. The scope covers creating calendar entries and event reminders tied to a specific date."
+  },
+  "cooking_recipe": {
+   "short": "The user asks the assistant for cooking instructions, recipes, or food measurement information.",
+   "long": "The user wants help with preparing food in the kitchen. Typical requests ask how to make a particular dish, how to cook something in general, or how to convert between cooking quantities such as spoons and cups. The scope covers recipes, ingredient amounts, and practical culinary guidance."
+  },
+  "datetime_convert": {
+   "short": "The user asks the assistant to convert a time from one time zone into another.",
+   "long": "The user wants to know what a clock time equals in a different part of the world. Typical requests name two regions or time zone abbreviations and ask for the matching hour, either for the current moment or for a stated time. The scope covers translating times between zones or countries."
+  },
+  "datetime_query": {
+   "short": "The user asks the assistant for the current date or time, or when a particular day falls.",
+   "long": "The user wants basic calendar or clock information. Typical requests ask what today's date is, what the time or date is in some city, or on which day a holiday or event occurs. The scope covers factual questions about dates, days, and the present time, without involving the user's personal schedule."
+  },
+  "email_addcontact": {
+   "short": "The user asks the assistant to save an email address as a new contact entry.",
+   "long": "The user wants to store a person's email address in their address book so it can be used later. Typical requests refer to an address that was just shown or mentioned and ask to keep it among the saved people. The scope covers adding or saving new contact details tied to email addresses."
+  },
+  "email_query": {
+   "short": "The user asks the assistant to check the inbox for new or recent messages and report on them.",
+   "long": "The user wants to know what mail has arrived. Typical requests ask whether there is any new mail, which messages were received today, or what the subjects of the latest messages are. The scope covers reading or summarizing incoming email in the user's mailbox, without writing or sending any message."
+  },
+  "email_querycontact": {
+   "short": "The user asks the assistant to look up details about a person stored in their contacts.",
+   "long": "The user wants to retrieve information from their address book. Typical requests ask for a named person's phone number or email address, or ask which contact appears most often in call records. The scope covers finding and reporting saved contact details and simple facts about the people the user knows."
+  },
+  "email_sendemail": {
+   "short": "The user asks the assistant to write and send an email message to a recipient.",
+   "long": "The user wants to compose a message and deliver it by electronic mail. Typical requests name a recipient or a group such as family, mention the topic of the message, or supply a new address to use. The scope covers drafting, composing, and sending outgoing emails."
+  },
+  "general_affirm": {
+   "short": "The user expresses agreement or approval, indicating the assistant understood or answered correctly.",
+   "long": "The user gives a short positive reply to something the assistant said or did. Typical utterances say yes, confirm that the instruction was understood properly, or comment that a response was wonderful. The scope covers general expressions of agreement and satisfaction that do not ask for any new action."
+  },
+  "general_commandstop": {
+   "short": "The user tells the assistant to stop what it is doing, cancel the task, or shut down.",
+   "long": "The user wants the current activity or the assistant itself to end immediately. Typical utterances tell the assistant to be quiet, say that everything is finished and the request should be cancelled, or ask it to power off. The scope covers commands that halt, abort, or terminate ongoing operation."
+  },
+  "general_confirm": {
+   "short": "The user asks the assistant to verify and confirm the details of what was just said.",
+   "long": "The user wants the assistant to check back on the most recent exchange and state that it is correct. Typical requests ask the assistant to confirm the last instruction, double check a detail, or verify what was understood. The scope covers requests for confirmation of earlier information in the conversation."
+  },
+  "general_dontcare": {
+   "short": "The user says they have no preference and any of the offered options would be acceptable.",
+   "long": "The user responds to a choice by showing indifference. Typical utterances say that any option is fine, that it makes no difference to them, or that the assistant may decide, often addressing the assistant by name. The scope covers expressions of having no preference when asked to pick among alternatives."
+  },
+  "general_explain": {
+   "short": "The user asks the assistant to clarify, elaborate, or rephrase something it said earlier.",
+   "long": "The user did not fully understand the assistant's last statement and wants it expressed differently or in more detail. Typical requests ask the assistant to elaborate, explain once more, or put its words another way. The scope covers requests for clarification of the assistant's previous answer."
+  },
+  "general_joke": {
+   "short": "The user asks the assistant to tell a joke or say something funny.",
+   "long": "The user wants light entertainment from the assistant. Typical requests ask for a joke, a bit of humor, or something to make them laugh, sometimes specifying a style such as mildly risque but not too much. The scope covers any request for the assistant to deliver comedy or amusing content."
+  },
+  "general_negate": {
+   "short": "The user indicates the assistant made a mistake and rejects or objects to what it did.",
+   "long": "The user is unhappy with the assistant's response or action and says it was wrong. Typical utterances complain that this is not what was asked, ask for a faulty command to be corrected, or suggest that the assistant made an error and should recheck. The scope covers disagreement, correction, and complaints about the assistant's behavior."
+  },
+  "general_praise": {
+   "short": "The user compliments the assistant and thanks it for being helpful or doing a good job.",
+   "long": "The user wants to express appreciation for the assistant's performance. Typical utterances call the answer useful, say the assistant did well, or offer thanks, sometimes addressing it by name. The scope covers positive feedback and gratitude directed at the assistant, with no further task requested."
+  },
+  "general_quirky": {
+   "short": "The user makes an unusual, open-ended, or personal query about the assistant or what they could do.",
+   "long": "The user asks something offbeat that does not fit a standard task category. Typical utterances question whether the assistant is a person, ask vague things about what the user is doing today, or ask what features are available for a topic such as fitness. The scope covers miscellaneous chit-chat and curiosity about the assistant's nature or abilities."
+  },
+  "general_repeat": {
+   "short": "The user asks the assistant to say its previous response again.",
+   "long": "The user missed or wants to hear the assistant's last reply once more. Typical requests ask the assistant to repeat what it just said, tell them one more time, or restate the last answer or procedure aloud. The scope covers requests to replay or restate earlier output without changing its content."
+  },
+  "iot_cleaning": {
+   "short": "The user asks the assistant to start a robot vacuum or other cleaning device, possibly at a given time.",
+   "long": "The user wants a connected cleaning appliance to run. Typical requests ask to start the vacuum, to clean a certain room, or to begin cleaning after a delay. The scope covers controlling smart cleaning devices around the home, whether immediately or on a schedule."
+  },
+  "iot_coffee": {
+   "short": "The user asks the assistant to brew coffee with a connected coffee machine, now or at a set time.",
+   "long": "The user wants a hot cup of coffee prepared by a smart machine. Typical utterances state a desire for coffee, ask the assistant to start the coffee maker, or request that it be programmed to brew at a certain hour. The scope covers triggering or scheduling coffee preparation."
+  },
+  "iot_hue_lightchange": {
+   "short": "The user asks the assistant to change the color of the smart lights in their home.",
+   "long": "The user wants the lighting to take on a different hue. Typical requests name a target color such as green, pink, or yellow, and may mention the original color or the rooms involved. The scope covers adjusting the color setting of connected lamps and bulbs."
+  },
+  "iot_hue_lightdim": {
+   "short": "The user asks the assistant to make the smart lights dimmer by lowering their brightness.",
+   "long": "The user wants softer or darker lighting while keeping the lights on. Typical requests ask to dim the lights in a room, to turn them down by a given percentage, or to show a dimmer setting. The scope covers decreasing the brightness level of connected lights."
+  },
+  "iot_hue_lightoff": {
+   "short": "The user asks the assistant to switch the smart lights off in a room or throughout the home.",
+   "long": "The user wants the lighting turned off. Typical requests name a room and ask for its lights to go off, use informal wording such as closing the light, or simply say that no lights are wanted. The scope covers powering down connected lamps and bulbs, in one location or in many."
+  },
+  "iot_hue_lighton": {
+   "short": "The user asks the assistant to switch on the smart lights in a particular place.",
+   "long": "The user wants illumination turned on. Typical requests name a spot such as a balcony or a corner and ask for its lights to come on, and some use loosely worded phrasing for turning lights on or off. The scope covers powering up connected lamps and bulbs in a chosen area."
+  },
+  "iot_hue_lightup": {
+   "short": "The user asks the assistant to make the smart lights brighter by raising their level.",
+   "long": "The user finds the room too dark and wants more light output. Typical requests ask for the lights to be a little brighter, to be turned up in a specific room, or to open the lighting controls. The scope covers increasing the brightness of connected lights that are already in use."
+  },
+  "iot_wemo_off": {
+   "short": "The user asks the assistant to turn off a smart plug or socket.",
+   "long": "The user wants power cut to an appliance connected through a smart outlet. Typical requests tell the assistant to switch off or disable the plug or socket, sometimes with typos or shorthand. The scope covers deactivating networked power outlets and whatever device is attached to them."
+  },
+  "iot_wemo_on": {
+   "short": "The user asks the assistant to turn on a smart plug or socket so a device gets power.",
+   "long": "The user wants a connected outlet activated. Typical requests ask to turn on a specific smart plug, often mentioning the gadget that will be attached, such as a charger or a small accessory. The scope covers switching on networked power sockets so that plugged-in devices receive electricity."
+  },
+  "lists_createoradd": {
+   "short": "The user asks the assistant to start a new list or add an item to an existing list.",
+   "long": "The user wants to keep track of things in a list kept by the assistant. Typical requests ask to create a fresh list, such as for shopping, or to put an entry on a list. The scope covers creating lists and appending items to them, including to-do and shopping lists."
+  },
+  "lists_query": {
+   "short": "The user asks the assistant to show which lists exist or what a list contains.",
+   "long": "The user wants to view stored list information. Typical requests ask what lists are available, what is currently on file, or which groups are listed in a collection. The scope covers retrieving and reading out the names and contents of the user's lists without altering them."
+  },
+  "lists_remove": {
+   "short": "The user asks the assistant to delete an item from a list.",
+   "long": "The user wants an entry taken off one of their lists. Typical requests name the item, such as a grocery product or an event, or give its position number, and ask for it to be deleted. The scope covers removing entries from shopping lists, to-do lists, and similar collections."
+  },
+  "music_likeness": {
+   "short": "The user tells the assistant about their musical tastes or rates music they like.",
+   "long": "The user shares preferences about songs, artists, or genres so the assistant can learn what they enjoy. Typical utterances name a favorite singer or an all-time favorite track, or give a numeric rating to the music currently playing. The scope covers expressing likes and giving feedback on music."
+  },
+  "music_query": {
+   "short": "The user asks the assistant for information about the music currently playing or about their taste.",
+   "long": "The user wants facts about a song or about their own listening habits. Typical requests ask who the singer is, what the title of the playing track is, or what kind of music the assistant thinks they would like. The scope covers informational questions about songs, artists, and music preferences."
+  },
+  "music_settings": {
+   "short": "The user asks the assistant to change a playback mode such as repeat or shuffle.",
+   "long": "The user wants to adjust how the music player behaves. Typical requests ask to loop the current song, randomize the order of tracks, or end an existing repeat mode. The scope covers toggling playback options such as turning shuffle or repeat on and off for the current queue or playlist."
+  },
+  "news_query": {
+   "short": "The user asks the assistant to fetch news headlines or stories on a subject or from a source.",
+   "long": "The user wants to catch up on current events. Typical requests ask for news about a company or topic, news in a field such as politics, or news from a named broadcaster or outlet. The scope covers requesting, opening, or reading out recent news coverage."
+  },
+  "play_audiobook": {
+   "short": "The user asks the assistant to play or resume an audiobook.",
+   "long": "The user wants to listen to a spoken-word book. Typical requests ask to continue where they left off, resume a named title or a numbered book in a series, or start the audiobook that is currently selected. The scope covers starting and resuming audiobook playback."
+  },
+  "play_game": {
+   "short": "The user asks the assistant to start or find a game to play.",
+   "long": "The user wants to play a game through the assistant or device. Typical requests name a particular video game to launch or locate, or suggest a simple game such as rolling dice. The scope covers opening, finding, and starting games and playful activities."
+  },
+  "play_music": {
+   "short": "The user asks the assistant to play songs, an artist, a genre, or a playlist.",
+   "long": "The user wants music to start playing. Typical requests name a singer, a style such as country, or a personal playlist, or ask to hear a favorite song again. The scope covers choosing and starting music playback from the user's library or a streaming service."
+  },
+  "play_podcasts": {
+   "short": "The user asks the assistant to play a podcast or a specific podcast episode.",
+   "long": "The user wants to listen to a podcast. Typical requests name a show, ask for today's installment, restart the current episode from the start, or jump to a numbered episode. The scope covers starting, restarting, and navigating podcast playback, including picking a show, moving between episodes, and listening to a recent installment."
+  },
+  "play_radio": {
+   "short": "The user asks the assistant to tune into a radio station or broadcast.",
+   "long": "The user wants live radio. Typical requests name a station by its frequency, ask to open the radio, or ask for a favorite show such as a morning program, sometimes mentioning the car or commute. The scope covers tuning to and playing radio stations."
+  },
+  "qa_currency": {
+   "short": "The user asks the assistant for currency exchange rates or to convert money between currencies.",
+   "long": "The user wants to know the value of one currency in terms of another. Typical requests name two currencies and ask for the conversion, ask what an amount in one currency equals in another, or ask generally about exchange rates. The scope covers money conversion and rate lookups."
+  },
+  "qa_definition": {
+   "short": "The user asks the assistant for the meaning or dictionary definition of a word.",
+   "long": "The user wants to learn what a word or term means. Typical requests ask the assistant to look up a definition, to cite how a specific dictionary defines a word, or simply to say what an everyday object is. The scope covers explanations of words and concepts."
+  },
+  "qa_factoid": {
+   "short": "The user asks the assistant a general knowledge question with a short factual answer.",
+   "long": "The user wants a specific fact from the world. Typical requests ask for a person's birth date, a geographic record such as the tallest peak, a distance, or whether some claim is true. The scope covers short, objective, trivia-style questions about people, places, and things."
+  },
+  "qa_maths": {
+   "short": "The user asks the assistant to solve an arithmetic or mathematical calculation.",
+   "long": "The user wants a numerical answer to a math problem. Typical requests ask for a square, a subtraction, or how many times one number fits into another, spoken in plain words. The scope covers calculations and quantitative questions that the assistant can compute directly."
+  },
+  "qa_stock": {
+   "short": "The user asks the assistant for the current price of a company's stock.",
+   "long": "The user wants market information about a publicly traded company. Typical requests name a company or ticker and ask what its shares cost right now, or ask the assistant to look up a stock quote. The scope covers real-time or latest share price lookups."
+  },
+  "recommendation_events": {
+   "short": "The user asks the assistant to suggest events or activities to attend nearby or in a named city.",
+   "long": "The user is looking for something to do and wants suggestions for happenings. Typical requests ask what shows or fairs are on tonight or next week, what is available for fun on a small budget, or what is going on in a given city. The scope covers finding local events and entertainment options."
+  },
+  "recommendation_locations": {
+   "short": "The user asks the assistant to find nearby places such as restaurants or shops.",
+   "long": "The user wants to locate a place to go. Typical requests ask for a type of food or a kind of store close to home or in the area, sometimes adding a constraint such as low price or a particular product sold. The scope covers recommending and finding businesses and venues by location."
+  },
+  "recommendation_movies": {
+   "short": "The user asks the assistant about films showing nearby, theaters, or which movies are well reviewed.",
+   "long": "The user wants help choosing or finding a film to watch out. Typical requests ask what is currently playing in their area, which movie has the best reviews, or where the cinemas are in a certain town. The scope covers movie listings, ratings, and theater locations."
+  },
+  "social_post": {
+   "short": "The user asks the assistant to publish a message or complaint on a social media platform.",
+   "long": "The user wants to post content to a social network on their behalf. Typical requests ask to tweet a complaint to a company about a delayed order or a faulty product, or to submit a grievance. The scope covers composing and publishing posts, messages, and public complaints to social accounts."
+  },
+  "social_query": {
+   "short": "The user asks the assistant what is happening on their social media feeds or what others posted.",
+   "long": "The user wants to read social media content. Typical requests ask what a friend posted on a particular page, whether anything interesting is happening on a platform today, or what video is trending about a person or topic. The scope covers checking posts, feeds, and viral content."
+  },
+  "takeaway_order": {
+   "short": "The user asks the assistant to order prepared food for delivery or pickup from a restaurant.",
+   "long": "The user wants a meal brought to them or ready to collect. Typical requests name a restaurant or a cuisine, mention a number of items such as pizzas, or express a craving for fast food. The scope covers placing food orders with takeaway and delivery places."
+  },
+  "takeaway_query": {
+   "short": "The user asks the assistant about a restaurant's takeaway or delivery availability.",
+   "long": "The user wants information about getting food from a restaurant before ordering. Typical questions ask whether a place delivers to their address, whether they can get a dish to go, or whether a restaurant appears on a delivery app. The scope covers checking takeaway options and service availability."
+  },
+  "transport_query": {
+   "short": "The user asks the assistant about public transport schedules, journey times, or fares.",
+   "long": "The user wants information about traveling by public transit. Typical requests ask how long a trip by train will take, when the next service leaves for a given stop, or how much a fare between two cities costs. The scope covers timetables, durations, and prices for transit journeys."
+  },
+  "transport_taxi": {
+   "short": "The user asks the assistant to call or book a taxi or ride for them.",
+   "long": "The user wants a car to pick them up and take them somewhere. Typical requests ask the assistant to call a cab, arrange a ride at a future time, or have a driver collect them at home and drop them in town. The scope covers ordering rides from taxi and ride-hailing services."
+  },
+  "transport_ticket": {
+   "short": "The user asks the assistant to book or purchase a travel ticket.",
+   "long": "The user wants to reserve transport for a trip. Typical requests ask the assistant to get or make a train ticket, or to book a journey to a destination. The scope covers buying and reserving tickets for trains and similar public transport."
+  },
+  "transport_traffic": {
+   "short": "The user asks the assistant about current road traffic conditions in a city or region.",
+   "long": "The user wants to know how busy the roads are. Typical requests ask about congestion in a named city or state, or whether traffic is heavy at the moment. The scope covers real-time reports on road conditions and delays for drivers planning a trip."
+  },
+  "weather_query": {
+   "short": "The user asks the assistant about current or forecast weather conditions.",
+   "long": "The user wants to know what the weather is or will be. Typical requests ask for an update for a particular day, whether conditions have shifted for an upcoming date, or whether it is raining at the moment. The scope covers forecasts and present conditions such as rain, temperature, and sky."
+  }
+ }
+}

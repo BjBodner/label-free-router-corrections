@@ -1,0 +1,11 @@
+encoder,dataset,option_text,correction,slope_per_logK
+bge-large,clinc150,name,centring,-0.07500416011849181
+bge-large,clinc150,name,csls,-0.07304025723695327
+bge-large,clinc150,name,inverted_softmax,-0.06920599781605372
+bge-large,clinc150,name,option_prior,-0.07679070696873072
+bge-large,clinc150,name,raw,-0.08149035474932352
+bge-small,clinc150,name,centring,-0.07400723699805847
+bge-small,clinc150,name,csls,-0.0747763721014969
+bge-small,clinc150,name,inverted_softmax,-0.07249214177139218
+bge-small,clinc150,name,option_prior,-0.07678381853346916
+bge-small,clinc150,name,raw,-0.07941782129988009

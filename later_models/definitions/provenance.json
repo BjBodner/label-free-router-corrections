@@ -1,0 +1,38 @@
+{
+ "clinc150": {
+  "model": "sonnet",
+  "date": "2026-12-01",
+  "cost_usd": 0.1438,
+  "prompt_template_sha256": "5ad5bb62a75dfe8f57b6c267dba2223a80fa8f06e36550b025b3682384dd9212",
+  "domain": "a general-purpose virtual assistant covering banking, credit cards, travel, kitchen and dining, home, auto and commute, work, utility, small talk and meta-requests to the assistant",
+  "n_options": 150,
+  "file_sha256": "fa794ab7eb1a8e0dcb7a6bdb2349a5f5a79f88cad74d5e6ca8d178f2ad53a3d3"
+ },
+ "banking77": {
+  "model": "sonnet",
+  "date": "2026-12-01",
+  "cost_usd": 0.0829,
+  "prompt_template_sha256": "5ad5bb62a75dfe8f57b6c267dba2223a80fa8f06e36550b025b3682384dd9212",
+  "domain": "the customer-support assistant of a digital bank that offers cards, top-ups, transfers, currency exchange and identity verification",
+  "n_options": 77,
+  "file_sha256": "8ed369a561cade093e38201170d414d3cebf585e6a67736d1cab09d8db351447"
+ },
+ "hwu64": {
+  "model": "sonnet",
+  "date": "2026-12-01",
+  "cost_usd": 0.0738,
+  "prompt_template_sha256": "5ad5bb62a75dfe8f57b6c267dba2223a80fa8f06e36550b025b3682384dd9212",
+  "domain": "a home voice assistant covering alarms, audio, calendar, cooking, datetime, email, IoT devices, lists, music, news, play, questions, recommendations, social media, takeaway, transport and weather",
+  "n_options": 64,
+  "file_sha256": "855095b1d2224a010879509c2089dcba1ccead2cb4cbf083ddc5ec17ec67d2ae"
+ },
+ "massive_en": {
+  "model": "sonnet",
+  "date": "2026-12-01",
+  "cost_usd": 0.0685,
+  "prompt_template_sha256": "5ad5bb62a75dfe8f57b6c267dba2223a80fa8f06e36550b025b3682384dd9212",
+  "domain": "a voice assistant covering alarms, audio, calendar, cooking, datetime, email, IoT devices, lists, music, news, play, questions, recommendations, social media, takeaway, transport and weather",
+  "n_options": 60,
+  "file_sha256": "9759cf7f3b2eebabfdfb777f0524b1ac8b7c7f2400026fcffc1000794e946a75"
+ }
+}

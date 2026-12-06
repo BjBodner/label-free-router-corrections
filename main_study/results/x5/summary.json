@@ -1,0 +1,187 @@
+{
+ "validity_max_abs_diff": {
+  "raw": 0.0,
+  "centring_inverted_softmax": 0.0,
+  "x_knn_smooth": 0.0
+ },
+ "selection": {
+  "cis": {
+   "lame": 3,
+   "label_spreading": 0.5,
+   "t3a": -1
+  },
+  "raw": {
+   "lame": 5,
+   "label_spreading": 0.5,
+   "t3a": 20
+  }
+ },
+ "n_pairs": 20,
+ "x5_label_spreading": {
+  "mean_gain_vs_raw_pts": 6.12,
+  "min_gain_vs_raw_pts": 2.51,
+  "max_gain_vs_raw_pts": 12.92,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": 0.24,
+  "pairs_knn_ge": 7,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 5.69,
+   "clinc150": 4.66,
+   "hwu64": 8.94,
+   "massive_en": 5.21
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 1,
+  "vs_knn_sig_worse": 0,
+  "clinc_oos_auroc_open": 0.877
+ },
+ "x5_label_spreading_rawbase": {
+  "mean_gain_vs_raw_pts": 2.79,
+  "min_gain_vs_raw_pts": 0.31,
+  "max_gain_vs_raw_pts": 5.18,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": -3.1,
+  "pairs_knn_ge": 19,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 2.84,
+   "clinc150": 1.4,
+   "hwu64": 3.38,
+   "massive_en": 3.54
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 0,
+  "vs_knn_sig_worse": 14,
+  "clinc_oos_auroc_open": 0.8399
+ },
+ "x5_lame": {
+  "mean_gain_vs_raw_pts": 5.79,
+  "min_gain_vs_raw_pts": 2.51,
+  "max_gain_vs_raw_pts": 12.08,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": -0.1,
+  "pairs_knn_ge": 11,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 5.6,
+   "clinc150": 4.74,
+   "hwu64": 8.46,
+   "massive_en": 4.34
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 0,
+  "vs_knn_sig_worse": 0,
+  "clinc_oos_auroc_open": 0.8941
+ },
+ "x5_lame_rawbase": {
+  "mean_gain_vs_raw_pts": 2.96,
+  "min_gain_vs_raw_pts": 0.07,
+  "max_gain_vs_raw_pts": 6.83,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": -2.93,
+  "pairs_knn_ge": 18,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 2.81,
+   "clinc150": 0.93,
+   "hwu64": 3.61,
+   "massive_en": 4.48
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 1,
+  "vs_knn_sig_worse": 12,
+  "clinc_oos_auroc_open": 0.8786
+ },
+ "x5_t3a": {
+  "mean_gain_vs_raw_pts": 7.88,
+  "min_gain_vs_raw_pts": 3.26,
+  "max_gain_vs_raw_pts": 17.57,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": 1.99,
+  "pairs_knn_ge": 3,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 6.0,
+   "clinc150": 7.81,
+   "hwu64": 12.01,
+   "massive_en": 5.69
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 12,
+  "vs_knn_sig_worse": 0,
+  "clinc_oos_auroc_open": 0.9719
+ },
+ "x5_t3a_rawbase": {
+  "mean_gain_vs_raw_pts": 5.46,
+  "min_gain_vs_raw_pts": 0.24,
+  "max_gain_vs_raw_pts": 15.52,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": -0.43,
+  "pairs_knn_ge": 12,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 3.82,
+   "clinc150": 6.58,
+   "hwu64": 9.13,
+   "massive_en": 2.31
+  },
+  "massive_encoders_above_raw": 5,
+  "vs_knn_sig_better": 5,
+  "vs_knn_sig_worse": 5,
+  "clinc_oos_auroc_open": 0.964
+ },
+ "x_knn_smooth": {
+  "mean_gain_vs_raw_pts": 5.89,
+  "min_gain_vs_raw_pts": 2.6,
+  "max_gain_vs_raw_pts": 12.92,
+  "pairs_below_raw": 0,
+  "mean_diff_vs_knn_pts": 0.0,
+  "pairs_knn_ge": 20,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 5.29,
+   "clinc150": 4.73,
+   "hwu64": 8.77,
+   "massive_en": 4.75
+  },
+  "massive_encoders_above_raw": 5,
+  "clinc_oos_auroc_open": 0.8707
+ },
+ "centring_inverted_softmax": {
+  "mean_gain_vs_raw_pts": 2.33,
+  "min_gain_vs_raw_pts": -1.61,
+  "max_gain_vs_raw_pts": 8.36,
+  "pairs_below_raw": 5,
+  "mean_diff_vs_knn_pts": -3.56,
+  "pairs_knn_ge": 20,
+  "per_dataset_gain_vs_raw_pts": {
+   "banking77": 2.44,
+   "clinc150": 3.2,
+   "hwu64": 4.68,
+   "massive_en": -1.02
+  },
+  "massive_encoders_above_raw": 0,
+  "vs_knn_sig_better": 0,
+  "vs_knn_sig_worse": 18,
+  "clinc_oos_auroc_open": 0.942
+ },
+ "dedup": {
+  "x_knn_smooth": {
+   "gain_vs_raw_pts": 5.31,
+   "share_of_full_gain_pct": 90.0
+  },
+  "x5_lame": {
+   "gain_vs_raw_pts": 4.48,
+   "share_of_full_gain_pct": 77.0
+  },
+  "x5_label_spreading": {
+   "gain_vs_raw_pts": 5.49,
+   "share_of_full_gain_pct": 90.0
+  },
+  "x5_t3a": {
+   "gain_vs_raw_pts": 7.03,
+   "share_of_full_gain_pct": 89.0
+  }
+ },
+ "predictions": {
+  "X5-P1_knn_exceeds_t3a_by_ge1": false,
+  "X5-P2_label_spreading_within_1": true,
+  "X5-P3_lame_within_1.5": true,
+  "X5-P4_each_baseline_gains": true,
+  "X5-P5_no_baseline_sig_better_gt5": false
+ }
+}

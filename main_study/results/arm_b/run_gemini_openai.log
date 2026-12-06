@@ -1,0 +1,26 @@
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+Using the latest cached version of the dataset since SetFit/amazon_massive_intent_en-US couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\SetFit___amazon_massive_intent_en-us\default\0.0.0\f7672a018e8ceb37fc0184dcfbb7e665155ffea6 (last modified on Mon Nov 30 22:56:29 2026).
+gemini clinc150__K8__s0: 1040/1040 ok, 343597 tok, $0.034
+gemini clinc150__K8__s1: 1040/1040 ok, 353486 tok, $0.035
+gemini clinc150__K8__s2: 1040/1040 ok, 333377 tok, $0.033
+gemini clinc150__K32__s0: 1760/1760 ok, 1820245 tok, $0.182
+gemini clinc150__K32__s1: 1760/1760 ok, 1795571 tok, $0.180
+gemini clinc150__K32__s2: 1760/1760 ok, 1797019 tok, $0.180
+gemini clinc150__K150__s0: 2298/2300 ok, 10247076 tok, $1.025; errors e.g. ['HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-decision-1 (limit: 1000000 input tokens per minute on Tier 1). Please retry in 54s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}', 'HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-decision-1 (limit: 1000000 input tokens per minute on Tier 1). Please retry in 53s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}']
+gemini massive_en__K8__s0: 883/883 ok, 296613 tok, $0.030
+gemini massive_en__K8__s1: 1103/1103 ok, 379015 tok, $0.038
+gemini massive_en__K8__s2: 784/784 ok, 271461 tok, $0.027
+gemini massive_en__K60__s0: 2000/2000 ok, 3881059 tok, $0.388
+openai clinc150__K8__s0: 744/1040 ok, 245617 tok, $0.025; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K8__s1: 472/1040 ok, 164881 tok, $0.016; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K8__s2: 409/1040 ok, 136983 tok, $0.014; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K32__s0: 1464/1760 ok, 1392211 tok, $0.139; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K32__s1: 1370/1760 ok, 1283854 tok, $0.128; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K32__s2: 1452/1760 ok, 1361516 tok, $0.136; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai clinc150__K150__s0: 2183/2300 ok, 8677633 tok, $0.868; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai massive_en__K8__s0: 624/883 ok, 209782 tok, $0.021; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai massive_en__K8__s1: 1090/1103 ok, 368741 tok, $0.037; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai massive_en__K8__s2: 581/784 ok, 200884 tok, $0.020; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]
+openai massive_en__K60__s0: 1998/2000 ok, 3539116 tok, $0.354; errors e.g. ["no answer / refusal: {'type': 'refusal', 'name': 'intent'}", "no answer / refusal: {'type': 'refusal', 'name': 'intent'}"]

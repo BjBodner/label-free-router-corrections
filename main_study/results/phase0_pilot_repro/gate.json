@@ -1,0 +1,64 @@
+{
+ "raw_reproduces_within_0.5pt": true,
+ "raw_busiest_matches": true,
+ "pilot_settings_reproduce": {
+  "raw": {
+   "acc_diff": -0.033,
+   "busiest_diff": 0,
+   "within_0.5pt": true
+  },
+  "centring": {
+   "acc_diff": -0.011,
+   "busiest_diff": 0,
+   "within_0.5pt": true
+  },
+  "option_prior": {
+   "acc_diff": 0.044,
+   "busiest_diff": 0,
+   "within_0.5pt": true
+  },
+  "csls": {
+   "acc_diff": -0.044,
+   "busiest_diff": 0,
+   "within_0.5pt": true
+  },
+  "inverted_softmax": {
+   "acc_diff": 0.044,
+   "busiest_diff": 0,
+   "within_0.5pt": true
+  }
+ },
+ "GATE_PASS": true,
+ "pattern": {
+  "every_correction_beats_raw_on_accuracy": true,
+  "inverted_softmax_best_accuracy_among_pilot_set": true,
+  "inverted_softmax_lowest_busiest_among_pilot_set": true,
+  "csls_auroc_below_raw": true,
+  "best_auroc_correction": "centring"
+ },
+ "bge_small": {
+  "raw_busiest": 81,
+  "raw_busiest_pilot": 81,
+  "is_gain_k150": 3.71,
+  "is_gain_k150_pilot": 3.3
+ },
+ "is_gain_by_K": {
+  "8": {
+   "gain": 1.4,
+   "pilot": 1.6
+  },
+  "32": {
+   "gain": 3.48,
+   "pilot": 3.1
+  },
+  "75": {
+   "gain": 4.01,
+   "pilot": 3.7
+  },
+  "150": {
+   "gain": 5.0,
+   "pilot": 4.1
+  }
+ },
+ "is_gain_monotone_in_K": true
+}

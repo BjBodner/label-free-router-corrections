@@ -1,0 +1,732 @@
+{
+  "_alt_text": "Bubble matrix with the advice on top: five columns (open embedders 2025, test split; open embedders 2026, dev split; API embedders, test split; open decision models up to 4B, dev split; API decision models, dev split) and fourteen corrections in three groups. Bubble area is the mean accuracy gain over raw; coloured bubbles are gains, grey outlines are losses; solid bubbles are test-split results and light ones dev-split results. The top row gives the verdict with its mean gain: kNN smoothing for 2025 open and API embedders if traffic is even, Sinkhorn with the train label prior for 2026 open embedders and any prior-aware correction for open decision models if traffic matches the train prior, and no gain of at least 1 point for API decision models on the dev split. EM prior estimation loses heavily wherever it was run.",
+  "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
+  "emb_open_test": {
+    "category": "Embedding (open)",
+    "split": "test split",
+    "n_models": 5,
+    "best": "knn_smooth",
+    "has_winner": true,
+    "ties": [],
+    "worst": "csls",
+    "verdict": "kNN smoothing",
+    "note": "+5.9 points if traffic is even; + prior not run",
+    "rule": "model-cluster CI",
+    "stats": {
+      "option_prior": {
+        "mean": 1.1286656210107293,
+        "lo": 0.5553539417898828,
+        "hi": 1.7054937906445127,
+        "n_cells": 20,
+        "n_gain": 16,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -4.7585519346880485,
+          -5.253458292262661,
+          -4.287622167617291
+        ]
+      },
+      "csls": {
+        "mean": -0.3982310742157158,
+        "lo": -0.7658241502041536,
+        "hi": -0.08737441709446736,
+        "n_cells": 20,
+        "n_gain": 12,
+        "n_models": 5,
+        "n_models_gain": 1,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -6.285448629914495,
+          -7.505869902829082,
+          -5.025809282945527
+        ]
+      },
+      "inverted_softmax": {
+        "mean": 1.3537665690090295,
+        "lo": 0.8674505656940804,
+        "hi": 1.9323624171844664,
+        "n_cells": 20,
+        "n_gain": 15,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -4.533450986689749,
+          -5.085550982934726,
+          -3.952623841053515
+        ]
+      },
+      "sinkhorn": {
+        "mean": 2.423121082742673,
+        "lo": 1.6029957859501673,
+        "hi": 3.428408238705887,
+        "n_cells": 20,
+        "n_gain": 15,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.464096472956105,
+          -3.768805987724933,
+          -3.1593869581872775
+        ]
+      },
+      "knn_smooth": {
+        "mean": 5.887217555698778,
+        "lo": 4.901005496805817,
+        "hi": 7.029274557767654,
+        "n_cells": 20,
+        "n_gain": 20,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4
+      },
+      "centring": {
+        "mean": 2.253543140706387,
+        "lo": 1.504632031619793,
+        "hi": 3.101273009319674,
+        "n_cells": 20,
+        "n_gain": 19,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.6336744149923907,
+          -3.9204991268662135,
+          -3.3752521955183497
+        ]
+      },
+      "whitening": {
+        "mean": 1.0278591053965365,
+        "lo": 0.579410763167475,
+        "hi": 1.5080779324349856,
+        "n_cells": 20,
+        "n_gain": 17,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -4.859358450302242,
+          -5.5172025289716515,
+          -4.317467689875712
+        ]
+      },
+      "centring_inverted_softmax": {
+        "mean": 2.3275264818630745,
+        "lo": 1.6677027958545743,
+        "hi": 3.1723110574686566,
+        "n_cells": 20,
+        "n_gain": 15,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.5596910738357037,
+          -3.99409002471803,
+          -3.1252921229533777
+        ]
+      },
+      "proto_refine": {
+        "mean": 4.616395443827101,
+        "lo": 3.2634547526607847,
+        "hi": 6.199333860930386,
+        "n_cells": 20,
+        "n_gain": 18,
+        "n_models": 5,
+        "n_models_gain": 5,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -1.2708221118716776,
+          -1.8276818571227238,
+          -0.7139623666206312
+        ]
+      }
+    }
+  },
+  "emb_open_dev": {
+    "category": "Embedding (open)",
+    "split": "dev split\nprob. space",
+    "n_models": 15,
+    "best": "sinkhorn+prior",
+    "has_winner": true,
+    "ties": [],
+    "worst": "em_prior",
+    "verdict": "Sinkhorn + prior",
+    "note": "+8.2 points if traffic matches the train prior",
+    "rule": "model-cluster CI",
+    "stats": {
+      "option_prior": {
+        "mean": 1.9497680124302739,
+        "lo": 1.2461590469325212,
+        "hi": 2.736584480946484,
+        "n_cells": 81,
+        "n_gain": 51,
+        "n_models": 15,
+        "n_models_gain": 13,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -6.230283284295402,
+          -6.8273708868687155,
+          -5.649212970547993
+        ]
+      },
+      "csls": {
+        "mean": 0.9887909654787183,
+        "lo": 0.8123007188520649,
+        "hi": 1.1524072376797394,
+        "n_cells": 81,
+        "n_gain": 70,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -7.04829101352675,
+          -7.860686884622851,
+          -6.254483975268863
+        ]
+      },
+      "inverted_softmax": {
+        "mean": 4.357928117771001,
+        "lo": 3.6044728111948476,
+        "hi": 5.151893623196526,
+        "n_cells": 81,
+        "n_gain": 72,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -3.796608892496823,
+          -4.291609913650621,
+          -3.299483239639705
+        ]
+      },
+      "sinkhorn": {
+        "mean": 3.1855770893667565,
+        "lo": 2.0783773514472315,
+        "hi": 4.143496560630645,
+        "n_cells": 81,
+        "n_gain": 60,
+        "n_models": 15,
+        "n_models_gain": 12,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -5.089440950711907,
+          -5.553152860095359,
+          -4.62668396099823
+        ]
+      },
+      "knn_smooth": {
+        "mean": 5.147635574808822,
+        "lo": 4.394328255794213,
+        "hi": 5.932834622562793,
+        "n_cells": 81,
+        "n_gain": 76,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -3.027210385036782,
+          -3.4998717907835104,
+          -2.53669912585707
+        ]
+      },
+      "em_prior": {
+        "mean": -12.109628172146348,
+        "lo": -13.93949057547183,
+        "hi": -10.087344550550526,
+        "n_cells": 81,
+        "n_gain": 1,
+        "n_models": 15,
+        "n_models_gain": 0,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -19.50438546339318,
+          -22.296048769453932,
+          -16.710072376264943
+        ]
+      },
+      "raw+prior": {
+        "mean": 0.40964797846387785,
+        "lo": 0.07594925503431799,
+        "hi": 0.7743631257384446,
+        "n_cells": 81,
+        "n_gain": 43,
+        "n_models": 15,
+        "n_models_gain": 12,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -7.5888001181372555,
+          -8.635223590337379,
+          -6.59485281157557
+        ]
+      },
+      "inverted_softmax+prior": {
+        "mean": 6.356916045154343,
+        "lo": 5.6053232461963205,
+        "hi": 7.110794634236193,
+        "n_cells": 81,
+        "n_gain": 81,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -1.8590102879984565,
+          -2.196219663641527,
+          -1.543386916891888
+        ]
+      },
+      "sinkhorn+prior": {
+        "mean": 8.203407699080524,
+        "lo": 7.321232976436794,
+        "hi": 9.062205940343631,
+        "n_cells": 81,
+        "n_gain": 80,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6
+      },
+      "knn_smooth+prior": {
+        "mean": 6.859326584124686,
+        "lo": 6.068260839947274,
+        "hi": 7.655181042694405,
+        "n_cells": 81,
+        "n_gain": 81,
+        "n_models": 15,
+        "n_models_gain": 15,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -1.3630575997663246,
+          -1.6773288482023907,
+          -1.04986630462211
+        ]
+      }
+    }
+  },
+  "emb_api": {
+    "category": "Embedding (API)",
+    "split": "test split",
+    "n_models": 3,
+    "best": "knn_smooth",
+    "has_winner": true,
+    "ties": [],
+    "worst": "csls",
+    "verdict": "kNN smoothing",
+    "note": "+3.5 points if traffic is even; + prior not run",
+    "rule": "every model gains",
+    "stats": {
+      "option_prior": {
+        "mean": 0.008685413515002738,
+        "lo": -0.6029111282386868,
+        "hi": 0.5480480155417577,
+        "n_cells": 12,
+        "n_gain": 7,
+        "n_models": 3,
+        "n_models_gain": 2,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.5288655764675307,
+          -4.815842903093811,
+          -2.0194356900909067
+        ]
+      },
+      "csls": {
+        "mean": -0.8597379122650812,
+        "lo": -1.4872511727265973,
+        "hi": -0.526892669336726,
+        "n_cells": 12,
+        "n_gain": 5,
+        "n_models": 3,
+        "n_models_gain": 0,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -4.397288902247614,
+          -5.461832151067669,
+          -2.903775734578817
+        ]
+      },
+      "inverted_softmax": {
+        "mean": 0.023372098338411734,
+        "lo": -0.6108453273000135,
+        "hi": 0.5997521191029725,
+        "n_cells": 12,
+        "n_gain": 7,
+        "n_models": 3,
+        "n_models_gain": 2,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.5141788916441214,
+          -4.815552753123471,
+          -2.0273698891522334
+        ]
+      },
+      "sinkhorn": {
+        "mean": 0.520345710712844,
+        "lo": -0.8439320276526523,
+        "hi": 1.2589475231713525,
+        "n_cells": 12,
+        "n_gain": 9,
+        "n_models": 3,
+        "n_models_gain": 2,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -3.017205279269689,
+          -3.7507406197159163,
+          -2.260456589504872
+        ]
+      },
+      "knn_smooth": {
+        "mean": 3.5375509899825333,
+        "lo": 1.4165245618522198,
+        "hi": 4.896762256335748,
+        "n_cells": 12,
+        "n_gain": 11,
+        "n_models": 3,
+        "n_models_gain": 3,
+        "n_datasets": 4
+      },
+      "centring": {
+        "mean": 0.8571258996281426,
+        "lo": 0.13013975510262898,
+        "hi": 1.2789362659325483,
+        "n_cells": 12,
+        "n_gain": 11,
+        "n_models": 3,
+        "n_models_gain": 3,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -2.6804250903543902,
+          -3.734460578486497,
+          -1.2863848067495907
+        ]
+      },
+      "whitening": {
+        "mean": -0.7972667499065426,
+        "lo": -1.2503278398031057,
+        "hi": -0.5377216812829155,
+        "n_cells": 12,
+        "n_gain": 6,
+        "n_models": 3,
+        "n_models_gain": 0,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -4.3348177398890755,
+          -5.434483937618663,
+          -2.666852401655325
+        ]
+      },
+      "centring_inverted_softmax": {
+        "mean": 0.8214001455054003,
+        "lo": -0.15919356732169698,
+        "hi": 1.4670829707233157,
+        "n_cells": 12,
+        "n_gain": 10,
+        "n_models": 3,
+        "n_models_gain": 2,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -2.716150844477133,
+          -3.740451223221166,
+          -1.5757181291739168
+        ]
+      },
+      "proto_refine": {
+        "mean": 2.448387401554564,
+        "lo": 0.7517937104829536,
+        "hi": 3.319435058782514,
+        "n_cells": 12,
+        "n_gain": 11,
+        "n_models": 3,
+        "n_models_gain": 3,
+        "n_datasets": 4,
+        "diff_to_best": [
+          -1.0891635884279693,
+          -1.6228288209375237,
+          -0.6647308513692661
+        ]
+      }
+    }
+  },
+  "dec_open": {
+    "category": "Decision model (open weights)",
+    "split": "dev split",
+    "n_models": 4,
+    "best": "inverted_softmax+prior",
+    "has_winner": true,
+    "ties": [
+      "knn_smooth+prior",
+      "sinkhorn+prior"
+    ],
+    "worst": "em_prior",
+    "verdict": "Any + prior",
+    "note": "+5.3 points if traffic matches the train prior",
+    "rule": "every model gains",
+    "stats": {
+      "option_prior": {
+        "mean": 1.7956737340222093,
+        "lo": 1.0359370401014225,
+        "hi": 2.450540718279943,
+        "n_cells": 24,
+        "n_gain": 14,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -3.4956058273925716,
+          -4.130119835959698,
+          -2.8501824329316605
+        ]
+      },
+      "csls": {
+        "mean": 1.3628282267214855,
+        "lo": 0.9470259885479368,
+        "hi": 1.675947002159603,
+        "n_cells": 24,
+        "n_gain": 17,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -3.928451334693295,
+          -5.058367885058367,
+          -2.7985347843282247
+        ]
+      },
+      "inverted_softmax": {
+        "mean": 3.161911428828075,
+        "lo": 1.5565496864318014,
+        "hi": 4.055786517366804,
+        "n_cells": 24,
+        "n_gain": 19,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -2.129368132586706,
+          -2.7472161803422614,
+          -1.196290449890086
+        ]
+      },
+      "sinkhorn": {
+        "mean": 0.2927585238982638,
+        "lo": -2.3830540895067363,
+        "hi": 2.9685711373032646,
+        "n_cells": 24,
+        "n_gain": 13,
+        "n_models": 4,
+        "n_models_gain": 2,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -4.998521037516517,
+          -6.384952658096658,
+          -3.612089416936377
+        ]
+      },
+      "knn_smooth": {
+        "mean": 3.9024444872916404,
+        "lo": 1.9137435076249272,
+        "hi": 4.95017411223262,
+        "n_cells": 24,
+        "n_gain": 19,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -1.3888350741231406,
+          -2.0281882697421647,
+          -0.46420504035797805
+        ]
+      },
+      "em_prior": {
+        "mean": -28.11647190329529,
+        "lo": -48.60460883497274,
+        "hi": -7.628334971617839,
+        "n_cells": 24,
+        "n_gain": 1,
+        "n_models": 4,
+        "n_models_gain": 0,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -33.407751464710074,
+          -55.18526938921238,
+          -11.630233540207758
+        ]
+      },
+      "raw+prior": {
+        "mean": -0.3252963040019827,
+        "lo": -1.1713841255661777,
+        "hi": 0.5207915175622124,
+        "n_cells": 24,
+        "n_gain": 9,
+        "n_models": 4,
+        "n_models_gain": 2,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -5.616575865416763,
+          -7.7520446798058185,
+          -3.481107051027709
+        ]
+      },
+      "inverted_softmax+prior": {
+        "mean": 5.291279561414782,
+        "lo": 3.9298727070813277,
+        "hi": 6.580660554239642,
+        "n_cells": 24,
+        "n_gain": 24,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6
+      },
+      "sinkhorn+prior": {
+        "mean": 4.731665992398123,
+        "lo": 2.842870104636651,
+        "hi": 6.620461880159593,
+        "n_cells": 24,
+        "n_gain": 19,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -0.5596135690166587,
+          -1.4857348933886136,
+          0.10899457876542806
+        ]
+      },
+      "knn_smooth+prior": {
+        "mean": 5.204044262717171,
+        "lo": 3.579894977204266,
+        "hi": 6.596007434330519,
+        "n_cells": 24,
+        "n_gain": 23,
+        "n_models": 4,
+        "n_models_gain": 4,
+        "n_datasets": 6,
+        "diff_to_best": [
+          -0.08723529869760915,
+          -0.4126869102616475,
+          0.2382163128664292
+        ]
+      }
+    }
+  },
+  "dec_api": {
+    "category": "Decision model (API)",
+    "split": "dev split",
+    "n_models": 10,
+    "best": "knn_smooth+prior",
+    "has_winner": false,
+    "ties": [],
+    "worst": "em_prior",
+    "verdict": "No gain \u2265 1 point",
+    "note": "WoS test, 3 APIs: +2.2 kNN + prior vs raw + prior",
+    "rule": "model-cluster CI",
+    "stats": {
+      "option_prior": {
+        "mean": -1.9506928915719917,
+        "lo": -3.2956694165301186,
+        "hi": -0.6571092132505161,
+        "n_cells": 58,
+        "n_gain": 17,
+        "n_models": 10,
+        "n_models_gain": 0,
+        "n_datasets": 10
+      },
+      "csls": {
+        "mean": -1.2135726045628352,
+        "lo": -2.8031106642525985,
+        "hi": 0.020946557971014353,
+        "n_cells": 58,
+        "n_gain": 17,
+        "n_models": 10,
+        "n_models_gain": 3,
+        "n_datasets": 10
+      },
+      "inverted_softmax": {
+        "mean": -2.341758916770242,
+        "lo": -3.1046042868098653,
+        "hi": -1.278979357159062,
+        "n_cells": 58,
+        "n_gain": 17,
+        "n_models": 10,
+        "n_models_gain": 1,
+        "n_datasets": 10
+      },
+      "sinkhorn": {
+        "mean": -10.234647442212275,
+        "lo": -12.940872458922016,
+        "hi": -6.128926630434783,
+        "n_cells": 58,
+        "n_gain": 3,
+        "n_models": 10,
+        "n_models_gain": 0,
+        "n_datasets": 10
+      },
+      "knn_smooth": {
+        "mean": -0.8511510156574523,
+        "lo": -1.4015843665506007,
+        "hi": -0.19637323692307274,
+        "n_cells": 58,
+        "n_gain": 19,
+        "n_models": 10,
+        "n_models_gain": 1,
+        "n_datasets": 10
+      },
+      "em_prior": {
+        "mean": -11.31069743023011,
+        "lo": -20.417926470000285,
+        "hi": -7.272429592909427,
+        "n_cells": 58,
+        "n_gain": 0,
+        "n_models": 10,
+        "n_models_gain": 0,
+        "n_datasets": 10
+      },
+      "raw+prior": {
+        "mean": 0.23083288090308798,
+        "lo": -0.15586050724637657,
+        "hi": 0.5230587740679736,
+        "n_cells": 58,
+        "n_gain": 25,
+        "n_models": 10,
+        "n_models_gain": 6,
+        "n_datasets": 10
+      },
+      "inverted_softmax+prior": {
+        "mean": 0.44087244990487007,
+        "lo": -0.30670792548226555,
+        "hi": 0.979504549882856,
+        "n_cells": 58,
+        "n_gain": 30,
+        "n_models": 10,
+        "n_models_gain": 5,
+        "n_datasets": 10
+      },
+      "sinkhorn+prior": {
+        "mean": -3.10685480705354,
+        "lo": -4.328255208333334,
+        "hi": -1.7462651982622956,
+        "n_cells": 58,
+        "n_gain": 11,
+        "n_models": 10,
+        "n_models_gain": 1,
+        "n_datasets": 10
+      },
+      "knn_smooth+prior": {
+        "mean": 0.786018560345712,
+        "lo": 0.17747282608695553,
+        "hi": 1.2623880643276215,
+        "n_cells": 58,
+        "n_gain": 36,
+        "n_models": 10,
+        "n_models_gain": 5,
+        "n_datasets": 10
+      }
+    }
+  },
+  "_wos_test_knn_prior_vs_raw_prior_pts": 2.202937249666226,
+  "_wos_note": "WoS test confirmation: 3 of the column's API decision models, baseline raw + prior, dataset and correction chosen from a dev screen of ~25 corrections",
+  "_emb_open_dev_source": "probability space only: hub-options embed_dev/embed_all_methods(_topic).csv",
+  "_emb_open_dev_cells": "15 encoders x 4 intent datasets + 11 encoders x WoS/LEDGAR = 81 of 89 encoder x dataset cells (4 largest encoders lack WoS/LEDGAR); means are cell-weighted; CI = percentile bootstrap over models (clusters)",
+  "_excluded": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)"
+}

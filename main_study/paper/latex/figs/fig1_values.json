@@ -1,0 +1,766 @@
+{
+ "fig1a_n_cells_open5": {
+  "value": 90,
+  "source": "results/phase1/rows.csv (option_text name_def, 5 open encoders; mean over the 30 subsets per K < K_max) and results/phase1/analysis/best_gap_by_K.csv (pre-registered best correction per encoder x dataset)"
+ },
+ "fig1a_n_fit_cells_open5": {
+  "value": 70,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets"
+ },
+ "fig1a_slope_open5": {
+  "value": 0.16,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets; gain points per point of raw error",
+  "ci95": [
+   0.13,
+   0.2
+  ]
+ },
+ "fig1a_intercept_open5": {
+  "value": -0.08,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets"
+ },
+ "fig1a_r_open5": {
+  "value": 0.79,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets; Pearson r of gain and raw error"
+ },
+ "fig1a_r2_open5": {
+  "value": 0.63,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets"
+ },
+ "fig1a_logk_given_err_open5": {
+  "value": 0.08,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets; coefficient on log2 K in gain ~ raw_err + log2 K (points per doubling of K at matched raw error)",
+  "ci95": [
+   -0.21,
+   0.36
+  ]
+ },
+ "fig1a_logk_alone_open5": {
+  "value": 0.8,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets; coefficient on log2 K in gain ~ log2 K"
+ },
+ "fig1a_rawerr_min_open5": {
+  "value": 1.9,
+  "source": "results/phase1/rows.csv (option_text name_def, 5 open encoders; mean over the 30 subsets per K < K_max) and results/phase1/analysis/best_gap_by_K.csv (pre-registered best correction per encoder x dataset); balanced datasets"
+ },
+ "fig1a_rawerr_max_open5": {
+  "value": 36.3,
+  "source": "results/phase1/rows.csv (option_text name_def, 5 open encoders; mean over the 30 subsets per K < K_max) and results/phase1/analysis/best_gap_by_K.csv (pre-registered best correction per encoder x dataset); balanced datasets"
+ },
+ "fig1a_massive_resid_mean_open5": {
+  "value": -2.64,
+  "source": "make_fig1_axes.py, panel (a) cells of CLINC150, BANKING77 and HWU64 (MASSIVE excluded); OLS on cell means, descriptive: intervals ignore clustering by encoder and nested K subsets; mean residual of the MASSIVE cells from the balanced-data fit (points)"
+ },
+ "fig1a_best_correction_counts_open5": {
+  "value": {
+   "sinkhorn": 13,
+   "centring": 5,
+   "centring_inverted_softmax": 2
+  },
+  "source": "results/phase1/analysis/best_gap_by_K.csv, column best (encoder x dataset pairs)"
+ },
+ "fig1b_calprior_oracle_s0_open5": {
+  "value": 0.0,
+  "source": "results/review_v2/prior/prior.csv, cell E3 (calibrated log-prior control; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   0.0,
+   0.0
+  ],
+  "per_dataset": {
+   "clinc150": 0.0,
+   "banking77": 0.0
+  }
+ },
+ "fig1b_calprior_oracle_s05_open5": {
+  "value": 1.85,
+  "source": "results/review_v2/prior/prior.csv, cell E3 (calibrated log-prior control; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   1.17,
+   2.95
+  ],
+  "per_dataset": {
+   "clinc150": 1.57,
+   "banking77": 2.12
+  }
+ },
+ "fig1b_calprior_oracle_s1_open5": {
+  "value": 6.29,
+  "source": "results/review_v2/prior/prior.csv, cell E3 (calibrated log-prior control; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   5.23,
+   6.78
+  ],
+  "per_dataset": {
+   "clinc150": 6.45,
+   "banking77": 6.12
+  }
+ },
+ "fig1b_calprior_oracle_s15_open5": {
+  "value": 11.75,
+  "source": "results/review_v2/prior/prior.csv, cell E3 (calibrated log-prior control; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   10.23,
+   13.64
+  ],
+  "per_dataset": {
+   "clinc150": 6.04,
+   "banking77": 17.45
+  }
+ },
+ "fig1b_sinkhorn_oracle_s0_open5": {
+  "value": 3.88,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   2.8,
+   5.15
+  ],
+  "per_dataset": {
+   "clinc150": 4.18,
+   "banking77": 3.58
+  }
+ },
+ "fig1b_sinkhorn_oracle_s05_open5": {
+  "value": 4.78,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   3.33,
+   5.86
+  ],
+  "per_dataset": {
+   "clinc150": 5.3,
+   "banking77": 4.25
+  }
+ },
+ "fig1b_sinkhorn_oracle_s1_open5": {
+  "value": 4.95,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   3.41,
+   6.74
+  ],
+  "per_dataset": {
+   "clinc150": 4.65,
+   "banking77": 5.26
+  }
+ },
+ "fig1b_sinkhorn_oracle_s15_open5": {
+  "value": 10.11,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   8.76,
+   12.23
+  ],
+  "per_dataset": {
+   "clinc150": 4.22,
+   "banking77": 15.99
+  }
+ },
+ "fig1b_centring_s0_open5": {
+  "value": 1.59,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   0.15,
+   2.87
+  ],
+  "per_dataset": {
+   "clinc150": 1.79,
+   "banking77": 1.4
+  }
+ },
+ "fig1b_centring_s05_open5": {
+  "value": 1.66,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   0.3,
+   3.08
+  ],
+  "per_dataset": {
+   "clinc150": 1.76,
+   "banking77": 1.55
+  }
+ },
+ "fig1b_centring_s1_open5": {
+  "value": -0.41,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   -1.15,
+   0.14
+  ],
+  "per_dataset": {
+   "clinc150": -0.28,
+   "banking77": -0.54
+  }
+ },
+ "fig1b_centring_s15_open5": {
+  "value": -8.39,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   -10.73,
+   -6.17
+  ],
+  "per_dataset": {
+   "clinc150": -4.87,
+   "banking77": -11.92
+  }
+ },
+ "fig1b_sinkhorn_s0_open5": {
+  "value": 3.88,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   2.8,
+   5.15
+  ],
+  "per_dataset": {
+   "clinc150": 4.18,
+   "banking77": 3.58
+  }
+ },
+ "fig1b_sinkhorn_s05_open5": {
+  "value": 0.74,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   -0.73,
+   2.69
+  ],
+  "per_dataset": {
+   "clinc150": 0.95,
+   "banking77": 0.52
+  }
+ },
+ "fig1b_sinkhorn_s1_open5": {
+  "value": -19.11,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   -22.02,
+   -14.9
+  ],
+  "per_dataset": {
+   "clinc150": -19.43,
+   "banking77": -18.78
+  }
+ },
+ "fig1b_sinkhorn_s15_open5": {
+  "value": -41.22,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); mean of CLINC150 and BANKING77, then over 5 open encoders",
+  "range_over_encoders": [
+   -43.78,
+   -36.83
+  ],
+  "per_dataset": {
+   "clinc150": -49.85,
+   "banking77": -32.58
+  }
+ },
+ "fig1b_sinkhorn_s05_nbelow0_open5": {
+  "value": 2,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); open encoders (of 5) whose two-dataset mean gain is below zero"
+ },
+ "fig1b_sinkhorn_s1_nbelow0_open5": {
+  "value": 5,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); open encoders (of 5) whose two-dataset mean gain is below zero"
+ },
+ "fig1b_centring_s05_nbelow0_open5": {
+  "value": 0,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); open encoders (of 5) whose two-dataset mean gain is below zero"
+ },
+ "fig1b_centring_s1_nbelow0_open5": {
+  "value": 4,
+  "source": "results/credibility/e3/<dataset>.csv (E3, exploratory; mean over 3 seeds per encoder); open encoders (of 5) whose two-dataset mean gain is below zero"
+ },
+ "c2_ratio_clinc150_s0_data": {
+  "value": 1.0,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_clinc150_s05_data": {
+  "value": 6.5,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_clinc150_s1_data": {
+  "value": 26.8,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_clinc150_s15_data": {
+  "value": 61.2,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_banking77_s0_data": {
+  "value": 1.0,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_banking77_s05_data": {
+  "value": 4.8,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_banking77_s1_data": {
+  "value": 15.6,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_ratio_banking77_s15_data": {
+  "value": 32.3,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv"
+ },
+ "c2_realised_clinc150_s0_data": {
+  "value": 1.5,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_clinc150_s05_data": {
+  "value": 6.8,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_clinc150_s1_data": {
+  "value": 27.2,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_clinc150_s15_data": {
+  "value": 61.7,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_banking77_s0_data": {
+  "value": 1.5,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_banking77_s05_data": {
+  "value": 4.7,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_banking77_s1_data": {
+  "value": 16.1,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_realised_banking77_s15_data": {
+  "value": 32.0,
+  "source": "replay of the E3 sampler (seed, ranking, bank draws, test draws as in research_notes/credibility/e3_zipf.py); busiest gold count / mean count of the scored test queries, mean over 3 seeds; check only, not plotted"
+ },
+ "c2_massive_ratio_data": {
+  "value": 4.22,
+  "source": "numbers.tex imb_massive_en_data (paper/data_an6_an9.json, training labels max / mean; test split max / mean over all 60 intents is 4.22 as well)"
+ },
+ "c2_massive_s_equiv_clinc150_data": {
+  "value": 0.38,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv; s at which the Zipf ratio with K = 150 equals MASSIVE's ratio (exact solve)",
+  "loglinear_interpolation": 0.38
+ },
+ "c2_massive_s_equiv_banking77_data": {
+  "value": 0.46,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv; s at which the Zipf ratio with K = 77 equals MASSIVE's ratio (exact solve)",
+  "loglinear_interpolation": 0.46
+ },
+ "c2_massive_s_equiv_mean_data": {
+  "value": 0.42,
+  "source": "C2 rule (make_fig1_axes.py docstring): Zipf prior busiest share / mean share = K / sum_k k^-s; equals the top_over_mean column of results/credibility/e3/<dataset>.csv; marker x position (mean of the two)"
+ },
+ "c2_massive_cv_data": {
+  "value": 0.93,
+  "source": "numbers.tex imbcv_massive_en_data (test split CV of intent counts)"
+ },
+ "c2_massive_s_equiv_cv_clinc150_data": {
+  "value": 0.57,
+  "source": "s at which the Zipf prior's CV of shares equals MASSIVE's test CV (alternative placement, not plotted)"
+ },
+ "c2_massive_s_equiv_cv_banking77_data": {
+  "value": 0.62,
+  "source": "s at which the Zipf prior's CV of shares equals MASSIVE's test CV (alternative placement, not plotted)"
+ },
+ "fig1b_massive_centring_open5": {
+  "value": 2.03,
+  "source": "results/phase1/rows.csv, MASSIVE K = 60, name_def, mean over 5 open encoders (= key gap_centring_massive_en_full_open5)"
+ },
+ "fig1b_massive_sinkhorn_open5": {
+  "value": -2.31,
+  "source": "results/phase1/rows.csv, MASSIVE K = 60, name_def, mean over 5 open encoders (= key gap_sinkhorn_massive_en_full_open5)"
+ },
+ "fig1b_curve_at_massive_centring_open5": {
+  "value": 1.65,
+  "source": "linear interpolation of the plotted panel (b) mean at the MASSIVE marker's x"
+ },
+ "fig1b_curve_at_massive_sinkhorn_open5": {
+  "value": 1.26,
+  "source": "linear interpolation of the plotted panel (b) mean at the MASSIVE marker's x"
+ },
+ "_checks_against_numbers_tex": {
+  "value": [
+   {
+    "key": "best_gap_clinc150_k8_open5",
+    "figure_value": 0.6917,
+    "printed": "0.69",
+    "match": true
+   },
+   {
+    "key": "best_gap_clinc150_full_open5",
+    "figure_value": 3.9022,
+    "printed": "3.90",
+    "match": true
+   },
+   {
+    "key": "best_gap_banking77_k8_open5",
+    "figure_value": 0.3812,
+    "printed": "0.38",
+    "match": true
+   },
+   {
+    "key": "best_gap_banking77_full_open5",
+    "figure_value": 3.3571,
+    "printed": "3.36",
+    "match": true
+   },
+   {
+    "key": "best_gap_hwu64_k8_open5",
+    "figure_value": 1.5058,
+    "printed": "1.51",
+    "match": true
+   },
+   {
+    "key": "best_gap_hwu64_full_open5",
+    "figure_value": 4.8513,
+    "printed": "4.85",
+    "match": true
+   },
+   {
+    "key": "best_gap_massive_en_k8_open5",
+    "figure_value": 0.9285,
+    "printed": "0.93",
+    "match": true
+   },
+   {
+    "key": "best_gap_massive_en_full_open5",
+    "figure_value": 2.0309,
+    "printed": "2.03",
+    "match": true
+   },
+   {
+    "key": "best_gap_k8_min_open5",
+    "figure_value": 0.3812,
+    "printed": "0.38",
+    "match": true
+   },
+   {
+    "key": "best_gap_k8_max_open5",
+    "figure_value": 1.5058,
+    "printed": "1.51",
+    "match": true
+   },
+   {
+    "key": "best_gap_full_min_open5",
+    "figure_value": 2.0309,
+    "printed": "2.03",
+    "match": true
+   },
+   {
+    "key": "best_gap_full_max_open5",
+    "figure_value": 4.8513,
+    "printed": "4.85",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_cent_s0_open5",
+    "figure_value": 1.7911,
+    "printed": "1.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_cent_s05_open5",
+    "figure_value": 1.76,
+    "printed": "1.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_cent_s1_open5",
+    "figure_value": -0.277,
+    "printed": "$-$0.3",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_cent_s15_open5",
+    "figure_value": -4.8696,
+    "printed": "$-$4.9",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sink_s0_open5",
+    "figure_value": 4.1763,
+    "printed": "4.2",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sink_s05_open5",
+    "figure_value": 0.9541,
+    "printed": "1.0",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sink_s1_open5",
+    "figure_value": -19.4311,
+    "printed": "$-$19.4",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sink_s15_open5",
+    "figure_value": -49.8474,
+    "printed": "$-$49.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sinkor_s0_open5",
+    "figure_value": 4.1763,
+    "printed": "4.2",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sinkor_s05_open5",
+    "figure_value": 5.2993,
+    "printed": "5.3",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sinkor_s1_open5",
+    "figure_value": 4.6489,
+    "printed": "4.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_sinkor_s15_open5",
+    "figure_value": 4.2222,
+    "printed": "4.2",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s0_calor_open5",
+    "figure_value": 0.0,
+    "printed": "0.00",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s05_calor_open5",
+    "figure_value": 1.5748,
+    "printed": "1.57",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s1_calor_open5",
+    "figure_value": 6.4519,
+    "printed": "6.45",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s15_calor_open5",
+    "figure_value": 6.043,
+    "printed": "6.04",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s0_sinkor_open5",
+    "figure_value": 4.1763,
+    "printed": "4.18",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s05_sinkor_open5",
+    "figure_value": 5.2993,
+    "printed": "5.30",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s1_sinkor_open5",
+    "figure_value": 4.6489,
+    "printed": "4.65",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_clinc150_s15_sinkor_open5",
+    "figure_value": 4.2222,
+    "printed": "4.22",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_cent_s0_open5",
+    "figure_value": 1.3961,
+    "printed": "1.4",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_cent_s05_open5",
+    "figure_value": 1.5541,
+    "printed": "1.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_cent_s1_open5",
+    "figure_value": -0.5411,
+    "printed": "$-$0.5",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_cent_s15_open5",
+    "figure_value": -11.9177,
+    "printed": "$-$11.9",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sink_s0_open5",
+    "figure_value": 3.5844,
+    "printed": "3.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sink_s05_open5",
+    "figure_value": 0.5238,
+    "printed": "0.5",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sink_s1_open5",
+    "figure_value": -18.7835,
+    "printed": "$-$18.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sink_s15_open5",
+    "figure_value": -32.5844,
+    "printed": "$-$32.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sinkor_s0_open5",
+    "figure_value": 3.5844,
+    "printed": "3.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sinkor_s05_open5",
+    "figure_value": 4.2511,
+    "printed": "4.3",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sinkor_s1_open5",
+    "figure_value": 5.2597,
+    "printed": "5.3",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_sinkor_s15_open5",
+    "figure_value": 15.9892,
+    "printed": "16.0",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s0_calor_open5",
+    "figure_value": 0.0,
+    "printed": "0.00",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s05_calor_open5",
+    "figure_value": 2.1212,
+    "printed": "2.12",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s1_calor_open5",
+    "figure_value": 6.1212,
+    "printed": "6.12",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s15_calor_open5",
+    "figure_value": 17.4481,
+    "printed": "17.45",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s0_sinkor_open5",
+    "figure_value": 3.5844,
+    "printed": "3.58",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s05_sinkor_open5",
+    "figure_value": 4.2511,
+    "printed": "4.25",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s1_sinkor_open5",
+    "figure_value": 5.2597,
+    "printed": "5.26",
+    "match": true
+   },
+   {
+    "key": "rv2_prior_banking77_s15_sinkor_open5",
+    "figure_value": 15.9892,
+    "printed": "15.99",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_top_s0_data",
+    "figure_value": 1.0,
+    "printed": "1.0",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_top_s05_data",
+    "figure_value": 6.5004,
+    "printed": "6.5",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_top_s1_data",
+    "figure_value": 26.828,
+    "printed": "26.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_clinc150_top_s15_data",
+    "figure_value": 61.2408,
+    "printed": "61.2",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_top_s0_data",
+    "figure_value": 1.0,
+    "printed": "1.0",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_top_s05_data",
+    "figure_value": 4.7688,
+    "printed": "4.8",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_top_s1_data",
+    "figure_value": 15.6266,
+    "printed": "15.6",
+    "match": true
+   },
+   {
+    "key": "crv_e3_banking77_top_s15_data",
+    "figure_value": 32.2825,
+    "printed": "32.3",
+    "match": true
+   },
+   {
+    "key": "gap_centring_massive_en_full_open5",
+    "figure_value": 2.0309,
+    "printed": "2.03",
+    "match": true
+   },
+   {
+    "key": "gap_sinkhorn_massive_en_full_open5",
+    "figure_value": -2.3067,
+    "printed": "$-$2.31",
+    "match": true
+   }
+  ],
+  "source": "paper/latex/numbers.tex (all matched)"
+ },
+ "_figure": {
+  "value": "fig1_two_axes.pdf",
+  "source": "make_fig1_axes.py",
+  "size_in": [
+   6.5,
+   2.85
+  ],
+  "include_at": "width=\\textwidth"
+ }
+}

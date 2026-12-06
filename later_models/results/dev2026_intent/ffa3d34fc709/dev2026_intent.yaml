@@ -1,0 +1,28 @@
+# Exploratory (2026-12-04): the 2026 open embedders on the four intent datasets, *dev* (validation) split only,
+# same protocol as pilot2026_dev (bare names, bank of 5,000 train utterances, 30 option subsets per K).
+# Embeddings come from the Modal W2/W3 caches (float32); nothing is re-encoded. Test is never scored here.
+# Models <= 4B are the main set (Benjy, 2026-12-04); the four 8B/14B encoders are reference rows only.
+name: dev2026_intent
+eval_part: dev
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150, banking77, hwu64, massive_en]
+bank_size: 5000
+encoders: [f2llm-v2-80m, f2llm-v2-160m, granite-r2-311m, f2llm-v2-330m, f2llm-v2-0.6b, qwen3-embed-0.6b,
+           harrier-0.6b, embeddinggemma-2, f2llm-v2-1.7b, f2llm-v2-4b, qwen3-embed-4b,
+           qwen3-embed-8b, octen-8b, f2llm-v2-8b, f2llm-v2-14b]
+option_text: [name]
+K: [8, 16, 32, 60, max]
+subsets_per_K: 30
+hub_top: 10
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  option_prior: {beta: 20}
+  csls: {k: 10}
+  inverted_softmax: {beta: 20}
+  centring_inverted_softmax: {beta: 20}
+  nnn: {k: 16, alpha: 0.75}
+  sinkhorn: {tau: 0.05, iters: 50}

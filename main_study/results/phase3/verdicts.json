@@ -1,0 +1,503 @@
+{
+ "H7b_ema_drift": {
+  "rule": "drift stream: EMA accuracy >= static-bank accuracy - 0.5 pt and > raw, for the same correction on >= 3 of 4 datasets; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 2,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "bge-small": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 2,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "e5-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "option_prior": 2,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "gte-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "modernbert": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "openai-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "openai-small": {
+    "datasets_passing_by_correction": {
+     "option_prior": 1,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": true
+ },
+ "H7b_ema_drift_excluding_bge-large_clinc150": {
+  "rule": "drift stream: EMA accuracy >= static-bank accuracy - 0.5 pt and > raw, for the same correction on >= 3 of 4 datasets; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 1,
+     "inverted_softmax": 0,
+     "centring": 2,
+     "centring_inverted_softmax": 0
+    },
+    "pass": false
+   },
+   "bge-small": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 2,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "e5-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "option_prior": 2,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "gte-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "modernbert": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "openai-large": {
+    "datasets_passing_by_correction": {
+     "option_prior": 3,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   },
+   "openai-small": {
+    "datasets_passing_by_correction": {
+     "option_prior": 1,
+     "inverted_softmax": 0,
+     "centring": 4,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": true
+ },
+ "coldstart_summary": [
+  {
+   "correction": "centring",
+   "variant": "cold",
+   "new_recall": 0.8026,
+   "new_precision": 0.747,
+   "old_accuracy": 0.7623,
+   "new_pick_share": 0.1275,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring",
+   "variant": "warm",
+   "new_recall": 0.7989,
+   "new_precision": 0.7585,
+   "old_accuracy": 0.7636,
+   "new_pick_share": 0.1247,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring_inverted_softmax",
+   "variant": "cold",
+   "new_recall": 0.8377,
+   "new_precision": 0.6826,
+   "old_accuracy": 0.7531,
+   "new_pick_share": 0.1483,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring_inverted_softmax",
+   "variant": "warm",
+   "new_recall": 0.8044,
+   "new_precision": 0.7629,
+   "old_accuracy": 0.7632,
+   "new_pick_share": 0.1251,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "csls",
+   "variant": "cold",
+   "new_recall": 0.8542,
+   "new_precision": 0.5891,
+   "old_accuracy": 0.7182,
+   "new_pick_share": 0.1747,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "csls",
+   "variant": "warm",
+   "new_recall": 0.7759,
+   "new_precision": 0.7551,
+   "old_accuracy": 0.7408,
+   "new_pick_share": 0.1225,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "inverted_softmax",
+   "variant": "cold",
+   "new_recall": 0.8288,
+   "new_precision": 0.674,
+   "old_accuracy": 0.744,
+   "new_pick_share": 0.148,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "inverted_softmax",
+   "variant": "warm",
+   "new_recall": 0.7979,
+   "new_precision": 0.7547,
+   "old_accuracy": 0.7539,
+   "new_pick_share": 0.1255,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "option_prior",
+   "variant": "cold",
+   "new_recall": 0.7935,
+   "new_precision": 0.7379,
+   "old_accuracy": 0.752,
+   "new_pick_share": 0.1278,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "option_prior",
+   "variant": "warm",
+   "new_recall": 0.7897,
+   "new_precision": 0.7492,
+   "old_accuracy": 0.7534,
+   "new_pick_share": 0.1249,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "raw",
+   "variant": "warm",
+   "new_recall": 0.7782,
+   "new_precision": 0.7523,
+   "old_accuracy": 0.7469,
+   "new_pick_share": 0.1223,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "sinkhorn",
+   "variant": "cold",
+   "new_recall": 0.8349,
+   "new_precision": 0.6901,
+   "old_accuracy": 0.7543,
+   "new_pick_share": 0.1455,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "sinkhorn",
+   "variant": "warm",
+   "new_recall": 0.8053,
+   "new_precision": 0.7609,
+   "old_accuracy": 0.7632,
+   "new_pick_share": 0.1256,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "whitening",
+   "variant": "cold",
+   "new_recall": 0.7992,
+   "new_precision": 0.7235,
+   "old_accuracy": 0.7459,
+   "new_pick_share": 0.1316,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "whitening",
+   "variant": "warm",
+   "new_recall": 0.7885,
+   "new_precision": 0.7454,
+   "old_accuracy": 0.7493,
+   "new_pick_share": 0.1254,
+   "new_true_share": 0.1171
+  }
+ ],
+ "H7a_pool": {
+  "rule": "the same non-transductive correction has max mean gain over pools <= 1,000 >= 0.8 x its gain at the largest pool (gain > 0) on >= 3 of 4 datasets; supported if a majority of open encoders pass (Sinkhorn reported, not eligible)",
+  "per_encoder": {
+   "bge-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 3
+    },
+    "pass": true
+   },
+   "bge-small": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 3,
+     "inverted_softmax": 3,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 3
+    },
+    "pass": true
+   },
+   "e5-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 1,
+     "inverted_softmax": 2,
+     "option_prior": 4,
+     "sinkhorn": 3,
+     "whitening": 3
+    },
+    "pass": true
+   },
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "centring": 3,
+     "centring_inverted_softmax": 1,
+     "csls": 1,
+     "inverted_softmax": 0,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 1
+    },
+    "pass": true
+   },
+   "gte-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 3,
+     "inverted_softmax": 3,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 4
+    },
+    "pass": true
+   },
+   "modernbert": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 2,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 4,
+     "sinkhorn": 3,
+     "whitening": 4
+    },
+    "pass": true
+   },
+   "openai-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 2
+    },
+    "pass": true
+   },
+   "openai-small": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 2
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": true
+ },
+ "H7a_pool_excluding_bge-large_clinc150": {
+  "rule": "the same non-transductive correction has max mean gain over pools <= 1,000 >= 0.8 x its gain at the largest pool (gain > 0) on >= 3 of 4 datasets; supported if a majority of open encoders pass (Sinkhorn reported, not eligible)",
+  "per_encoder": {
+   "bge-large": {
+    "datasets_passing_by_correction": {
+     "centring": 3,
+     "centring_inverted_softmax": 2,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 1,
+     "sinkhorn": 2,
+     "whitening": 2
+    },
+    "pass": true
+   },
+   "bge-small": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 3,
+     "inverted_softmax": 3,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 3
+    },
+    "pass": true
+   },
+   "e5-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 1,
+     "inverted_softmax": 2,
+     "option_prior": 4,
+     "sinkhorn": 3,
+     "whitening": 3
+    },
+    "pass": true
+   },
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "centring": 3,
+     "centring_inverted_softmax": 1,
+     "csls": 1,
+     "inverted_softmax": 0,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 1
+    },
+    "pass": true
+   },
+   "gte-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 3,
+     "inverted_softmax": 3,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 4
+    },
+    "pass": true
+   },
+   "modernbert": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 2,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 4,
+     "sinkhorn": 3,
+     "whitening": 4
+    },
+    "pass": true
+   },
+   "openai-large": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 3,
+     "sinkhorn": 3,
+     "whitening": 2
+    },
+    "pass": true
+   },
+   "openai-small": {
+    "datasets_passing_by_correction": {
+     "centring": 4,
+     "centring_inverted_softmax": 3,
+     "csls": 2,
+     "inverted_softmax": 1,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 2
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": true
+ }
+}

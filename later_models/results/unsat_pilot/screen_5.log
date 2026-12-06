@@ -1,0 +1,366 @@
+
+=== screen empathetic jev-1.14 (budget left $2.718)
+[iter] jev-1.14 empathetic dev: 10/200 scored, 0.19s/query, ETA 1 min
+[iter] jev-1.14 empathetic dev: 20/200 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 empathetic dev: 30/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 40/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 50/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 60/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 70/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 80/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 90/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 100/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 110/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 120/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 130/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 140/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 150/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 160/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 170/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 180/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 190/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 empathetic dev: 200/200 scored, 0.15s/query, ETA 0 min
+jev-1.14 empathetic: 200 paid calls, 0 cache hits, $0.0070 spent (cap $2.7175) | all-time API spend $2.2762
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== screen empathetic openai-decisions (budget left $2.711)
+[iter] openai-decisions empathetic dev: 10/200 scored, 0.32s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 20/200 scored, 0.26s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 30/200 scored, 0.26s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 40/200 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 50/200 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 60/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 70/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions empathetic dev: 80/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 90/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 100/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 110/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 120/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 130/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 140/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 150/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 160/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 170/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 180/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 190/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions empathetic dev: 200/200 scored, 0.22s/query, ETA 0 min
+openai-decisions empathetic: 200 paid calls, 0 cache hits, $0.0070 spent (cap $2.7106) | all-time API spend $2.2832
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== screen empathetic gemini-decision-1 (budget left $2.704)
+[iter] gemini-decision-1 empathetic dev: 10/200 scored, 0.31s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 20/200 scored, 0.30s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 30/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 40/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 50/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 60/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 70/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 80/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 empathetic dev: 90/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 100/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 110/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 120/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 130/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 140/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 150/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 160/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 170/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 180/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 190/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 empathetic dev: 200/200 scored, 0.24s/query, ETA 0 min
+gemini-decision-1 empathetic: 200 paid calls, 0 cache hits, $0.0078 spent (cap $2.7036) | all-time API spend $2.2909
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+=== screen massive_sw jev-1.14 (budget left $2.696)
+[iter] jev-1.14 massive_sw dev: 10/200 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 massive_sw dev: 20/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 30/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 40/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 50/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 60/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 70/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 80/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 90/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 100/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 110/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 120/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 130/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 140/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 150/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 160/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 170/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 180/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 190/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 massive_sw dev: 200/200 scored, 0.15s/query, ETA 0 min
+jev-1.14 massive_sw: 200 paid calls, 0 cache hits, $0.0110 spent (cap $2.6958) | all-time API spend $2.3019
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== screen massive_sw openai-decisions (budget left $2.685)
+[iter] openai-decisions massive_sw dev: 10/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions massive_sw dev: 20/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions massive_sw dev: 30/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions massive_sw dev: 40/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions massive_sw dev: 50/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions massive_sw dev: 60/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 70/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 80/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 90/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 100/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 110/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 120/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 130/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 140/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 150/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 160/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 170/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 180/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 190/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_sw dev: 200/200 scored, 0.22s/query, ETA 0 min
+openai-decisions massive_sw: 200 paid calls, 0 cache hits, $0.0125 spent (cap $2.6849) | all-time API spend $2.3144
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== screen massive_sw gemini-decision-1 (budget left $2.672)
+[iter] gemini-decision-1 massive_sw dev: 10/200 scored, 0.34s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 20/200 scored, 0.29s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 30/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 40/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 50/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 60/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 70/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 80/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 massive_sw dev: 90/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 100/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 110/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 120/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 130/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 140/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 150/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 160/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 170/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 180/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 190/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_sw dev: 200/200 scored, 0.26s/query, ETA 0 min
+gemini-decision-1 massive_sw: 200 paid calls, 0 cache hits, $0.0143 spent (cap $2.6723) | all-time API spend $2.3287
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+=== screen massive_am jev-1.14 (budget left $2.658)
+[iter] jev-1.14 massive_am dev: 10/200 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 massive_am dev: 20/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 30/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 40/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 50/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 60/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 70/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 80/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 90/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 100/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 110/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 120/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 130/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 140/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 150/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 160/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 170/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 180/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 190/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 massive_am dev: 200/200 scored, 0.16s/query, ETA 0 min
+jev-1.14 massive_am: 200 paid calls, 0 cache hits, $0.0112 spent (cap $2.658) | all-time API spend $2.3400
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== screen massive_am openai-decisions (budget left $2.647)
+[iter] openai-decisions massive_am dev: 10/200 scored, 0.28s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 20/200 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 30/200 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 40/200 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 50/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 60/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 70/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions massive_am dev: 80/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 90/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 100/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 110/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 120/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 130/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 140/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 150/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 160/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 170/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 180/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 190/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions massive_am dev: 200/200 scored, 0.22s/query, ETA 0 min
+openai-decisions massive_am: 200 paid calls, 0 cache hits, $0.0131 spent (cap $2.6468) | all-time API spend $2.3531
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== screen massive_am gemini-decision-1 (budget left $2.634)
+[iter] gemini-decision-1 massive_am dev: 10/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 20/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 30/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 40/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 50/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 60/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 70/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 80/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 massive_am dev: 90/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 100/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 110/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 120/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 130/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 140/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 150/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 160/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 170/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 180/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 190/200 scored, 0.25s/query, ETA 0 min
+[iter] gemini-decision-1 massive_am dev: 200/200 scored, 0.25s/query, ETA 0 min
+gemini-decision-1 massive_am: 200 paid calls, 0 cache hits, $0.0144 spent (cap $2.6336) | all-time API spend $2.3675
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+=== screen mtop_en jev-1.14 (budget left $2.619)
+[iter] jev-1.14 mtop_en dev: 10/200 scored, 0.16s/query, ETA 1 min
+[iter] jev-1.14 mtop_en dev: 20/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 30/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 40/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 50/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 60/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 70/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 80/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 90/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 100/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 110/200 scored, 0.15s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 120/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 130/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 140/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 150/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 160/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 170/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 180/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 190/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 mtop_en dev: 200/200 scored, 0.16s/query, ETA 0 min
+jev-1.14 mtop_en: 200 paid calls, 0 cache hits, $0.0182 spent (cap $2.6193) | all-time API spend $2.3857
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== screen mtop_en openai-decisions (budget left $2.601)
+[iter] openai-decisions mtop_en dev: 10/200 scored, 0.22s/query, ETA 1 min
+[iter] openai-decisions mtop_en dev: 20/200 scored, 0.21s/query, ETA 1 min
+[iter] openai-decisions mtop_en dev: 30/200 scored, 0.21s/query, ETA 1 min
+[iter] openai-decisions mtop_en dev: 40/200 scored, 0.21s/query, ETA 1 min
+[iter] openai-decisions mtop_en dev: 50/200 scored, 0.21s/query, ETA 1 min
+[iter] openai-decisions mtop_en dev: 60/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 70/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 80/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 90/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 100/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 110/200 scored, 0.21s/query, ETA 0 min
+[refusal] dev query 1296: refused question 'intent': {'type': 'refusal', 'name': 'intent'}
+[iter] openai-decisions mtop_en dev: 120/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 130/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 140/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 150/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 160/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 170/200 scored, 0.21s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 180/200 scored, 0.22s/query, ETA 0 min
+[iter] openai-decisions mtop_en dev: 190/200 scored, 0.22s/query, ETA 0 min
+[refusal] dev query 2184: refused question 'intent': {'type': 'refusal', 'name': 'intent'}
+[iter] openai-decisions mtop_en dev: 200/200 scored, 0.22s/query, ETA 0 min
+openai-decisions mtop_en: 200 paid calls, 0 cache hits, $0.0213 spent (cap $2.6011) | all-time API spend $2.4070
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== screen mtop_en gemini-decision-1 (budget left $2.580)
+[iter] gemini-decision-1 mtop_en dev: 10/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 20/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 30/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 40/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 50/200 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 60/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 70/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 80/200 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 mtop_en dev: 90/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 100/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 110/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 120/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 130/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 140/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 150/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 160/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 170/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 180/200 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 190/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 mtop_en dev: 200/200 scored, 0.27s/query, ETA 0 min
+gemini-decision-1 mtop_en: 200 paid calls, 0 cache hits, $0.0255 spent (cap $2.5798) | all-time API spend $2.4325
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+=== screen wos jev-1.14 (budget left $2.554)
+[iter] jev-1.14 wos dev: 10/200 scored, 0.19s/query, ETA 1 min
+[iter] jev-1.14 wos dev: 20/200 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 wos dev: 30/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 40/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 50/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 60/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 70/200 scored, 0.16s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 80/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 90/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 100/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 110/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 120/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 130/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 140/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 150/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 160/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 170/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 180/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 190/200 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 wos dev: 200/200 scored, 0.17s/query, ETA 0 min
+jev-1.14 wos: 200 paid calls, 0 cache hits, $0.0258 spent (cap $2.5543) | all-time API spend $2.4583
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== screen wos openai-decisions (budget left $2.528)
+[iter] openai-decisions wos dev: 10/200 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions wos dev: 20/200 scored, 0.24s/query, ETA 1 min
+[refusal] dev query 839: refused question 'intent': {'type': 'refusal', 'name': 'intent'}
+[iter] openai-decisions wos dev: 30/200 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions wos dev: 40/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions wos dev: 50/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions wos dev: 60/200 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions wos dev: 70/200 scored, 0.23s/query, ETA 1 min
+[iter] openai-decisions wos dev: 80/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 90/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 100/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 110/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 120/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 130/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 140/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 150/200 scored, 0.23s/query, ETA 0 min
+[refusal] dev query 5370: refused question 'intent': {'type': 'refusal', 'name': 'intent'}
+[iter] openai-decisions wos dev: 160/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 170/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 180/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 190/200 scored, 0.23s/query, ETA 0 min
+[iter] openai-decisions wos dev: 200/200 scored, 0.23s/query, ETA 0 min
+openai-decisions wos: 200 paid calls, 0 cache hits, $0.0320 spent (cap $2.5284) | all-time API spend $2.4903
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== screen wos gemini-decision-1 (budget left $2.496)
+[iter] gemini-decision-1 wos dev: 10/200 scored, 0.30s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 20/200 scored, 0.30s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 30/200 scored, 0.29s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 40/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 50/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 60/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 70/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 80/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 90/200 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 wos dev: 100/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 110/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 120/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 130/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 140/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 150/200 scored, 0.28s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 160/200 scored, 0.28s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 170/200 scored, 0.28s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 180/200 scored, 0.28s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 190/200 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 wos dev: 200/200 scored, 0.28s/query, ETA 0 min
+gemini-decision-1 wos: 200 paid calls, 0 cache hits, $0.0371 spent (cap $2.4965) | all-time API spend $2.5273
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+pilot spend so far $0.5406 of $3.00

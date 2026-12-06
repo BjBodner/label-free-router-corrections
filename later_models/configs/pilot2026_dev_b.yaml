@@ -1,0 +1,25 @@
+# Exploratory: 2026 open embedders on CLINC150 *dev* (validation) split, same protocol as the
+# reproduced pilot (bare names, bank of 5,000 train utterances). Test is never encoded or scored.
+# Part b: encoders whose embeddings came from the Colab CPU workers (EmbeddingGemma-2, F2LLM-v2-1.7B).
+# Identical protocol and seeds to pilot2026_dev, so rows are directly comparable. BGE-large is the anchor to the Phase 0 reproduction. NNN and Sinkhorn join as exploratory rows.
+name: pilot2026_dev_b
+eval_part: dev
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150]
+bank_size: 5000
+encoders: [embeddinggemma-2, f2llm-v2-1.7b-d256, f2llm-v2-1.7b]
+option_text: [name]
+K: [8, 32, 75, max]
+subsets_per_K: 30
+hub_top: 10
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  option_prior: {beta: 20}
+  csls: {k: 10}
+  inverted_softmax: {beta: 20}
+  nnn: {k: 16, alpha: 0.75}
+  sinkhorn: {tau: 0.05, iters: 50}

@@ -1,0 +1,241 @@
+{
+ "config": "configs\\pilot.yaml",
+ "config_sha256": "729b5a937e44d2868670c1c58d1b220c20c16ef67379301b81e915f83326b03b",
+ "run_sha256": "5626982917834ca4234e96ce96469358e3ec2270c5480f838555016edb13c316",
+ "encoder_specs": {
+  "bge-large": {
+   "hf": "BAAI/bge-large-en-v1.5",
+   "query_prefix": "Represent this sentence for searching relevant passages: "
+  },
+  "bge-small": {
+   "hf": "BAAI/bge-small-en-v1.5",
+   "query_prefix": "Represent this sentence for searching relevant passages: "
+  }
+ },
+ "git_commit": "e684da929b13e1881ebb40acb94b5deee675c219",
+ "split_sha256": {
+  "clinc150": "cbbbbc8ffaa3282bc9f7a89e81a9ccb60b0374357419a71abaa034058e7f4001"
+ },
+ "embeddings": [
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-01T07:17:15"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-01T06:07:51"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 3000,
+   "dim": 1024,
+   "created": "2026-12-01T07:30:25"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "",
+   "n": 3000,
+   "dim": 1024,
+   "created": "2026-12-01T06:17:11"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "",
+   "n": 1000,
+   "dim": 1024,
+   "created": "2026-12-01T06:34:09"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 1000,
+   "dim": 1024,
+   "created": "2026-12-01T07:33:59"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "option",
+   "prefix": "",
+   "n": 150,
+   "dim": 1024,
+   "created": "2026-12-01T06:34:25"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "option",
+   "prefix": "",
+   "n": 150,
+   "dim": 1024,
+   "created": "2026-12-01T06:44:41"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "option",
+   "prefix": "",
+   "n": 150,
+   "dim": 1024,
+   "created": "2026-12-01T06:45:00"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 4500,
+   "dim": 1024,
+   "created": "2026-12-01T06:58:58"
+  },
+  {
+   "encoder": "bge-large",
+   "hf_id": "BAAI/bge-large-en-v1.5",
+   "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+   "role": "query",
+   "prefix": "",
+   "n": 4500,
+   "dim": 1024,
+   "created": "2026-12-01T06:31:14"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 5000,
+   "dim": 384,
+   "created": "2026-12-01T07:39:07"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "",
+   "n": 5000,
+   "dim": 384,
+   "created": "2026-12-01T06:37:26"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 3000,
+   "dim": 384,
+   "created": "2026-12-01T07:42:33"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "",
+   "n": 3000,
+   "dim": 384,
+   "created": "2026-12-01T06:39:17"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "",
+   "n": 1000,
+   "dim": 384,
+   "created": "2026-12-01T06:42:45"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 1000,
+   "dim": 384,
+   "created": "2026-12-01T07:53:30"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "option",
+   "prefix": "",
+   "n": 150,
+   "dim": 384,
+   "created": "2026-12-01T06:42:46"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "option",
+   "prefix": "",
+   "n": 150,
+   "dim": 384,
+   "created": "2026-12-01T07:46:02"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "Represent this sentence for searching relevant passages: ",
+   "n": 4500,
+   "dim": 384,
+   "created": "2026-12-01T07:51:14"
+  },
+  {
+   "encoder": "bge-small",
+   "hf_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "role": "query",
+   "prefix": "",
+   "n": 4500,
+   "dim": 384,
+   "created": "2026-12-01T06:42:00"
+  }
+ ],
+ "finished": "2026-12-01T07:53:39",
+ "runtime_s": 2087.8,
+ "python": "3.12.10",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "sentence-transformers": "6.3.0"
+ }
+}

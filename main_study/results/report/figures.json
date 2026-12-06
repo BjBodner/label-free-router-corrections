@@ -1,0 +1,92 @@
+[
+ {
+  "file": "figs/figD0_pilot_reproduction.png",
+  "title": "Phase 0: rebuilt harness vs published pilot",
+  "alt": "Scatter of the rebuilt harness's accuracy against the published pilot accuracy for five settings on CLINC150 with BGE-large at K=150; all points lie on the diagonal (within 0.05 points).",
+  "level": "detail"
+ },
+ {
+  "file": "figs/fig1_gain_vs_K.png",
+  "title": "The more options, the more a hub correction helps",
+  "alt": "Line chart, one line per dataset: accuracy gain of the best training-free correction over raw cosine, against the number of options K on a log scale. CLINC150 rises from +0.7 at K=8 to +3.9 points at max K; BANKING77 rises from +0.4 at K=8 to +3.4 points at max K; HWU64 rises from +1.5 at K=8 to +4.8 points at max K; MASSIVE rises from +0.9 at K=8 to +2.0 points at max K.",
+  "level": "high"
+ },
+ {
+  "file": "figs/fig2_concentration.png",
+  "title": "Hub concentration at the full option set",
+  "alt": "Dot plot per dataset at max K: how over-picked the busiest option is, for raw cosine with names, raw cosine with name + definition, and the best overall correction. CLINC150: 3.45 \u2192 2.65 \u2192 1.69; BANKING77: 2.73 \u2192 2.62 \u2192 1.68; HWU64: 3.63 \u2192 3.30 \u2192 2.33; MASSIVE: 5.58 \u2192 5.12 \u2192 5.65.",
+  "level": "high"
+ },
+ {
+  "file": "figs/fig3_correction_leaderboard.png",
+  "title": "Accuracy gain of each correction at the full option set",
+  "alt": "Dot plot of accuracy gain over raw cosine at max K for each correction, mean and per-cell values. Sinkhorn (OT) +2.4; centring + inv. softmax +2.3; centring +2.3; inverted softmax +1.4; option prior +1.1; whitening +1.0; CSLS -0.4 points.",
+  "level": "high"
+ },
+ {
+  "file": "figs/figD1_gain_heatmap.png",
+  "title": "Gain over raw cosine at max K, every encoder \u00d7 dataset",
+  "alt": "Heatmap with a row per encoder and dataset and a column per correction, cells annotated with the accuracy gain over raw cosine at max K, name + definition options. Blue cells beat raw, vermillion cells lose to it.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/figD2_scaling_small_multiples.png",
+  "title": "Accuracy vs K for every encoder and dataset",
+  "alt": "Grid of small line charts, a row per dataset and a column per encoder: accuracy against K for raw cosine (grey) and the best correction (blue). Accuracy falls as K grows; the blue line falls more slowly.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/figD3_option_text.png",
+  "title": "Definitions in the option text help more than any correction; corrections add on top (except on MASSIVE)",
+  "alt": "Four small line charts, one per dataset: accuracy at max K for three option texts (name only, name with a short definition, name with a long definition), for raw cosine and the best correction. Mean over open encoders.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/figD4_encoders.png",
+  "title": "Raw accuracy and correction gain per encoder",
+  "alt": "Scatter, one point per encoder: raw cosine accuracy at max K against the best correction's gain, open encoders as blue circles and closed embedding APIs as vermillion squares. BGE-small 71.4% / +2.1; BGE-large 77.5% / +1.3; E5-large 67.5% / +4.3; GTE-large 73.6% / +2.4; ModernBERT 69.5% / +2.3; OpenAI-3-small 74.9% / +1.2; OpenAI-3-large 77.3% / +1.5; Gemini-emb-2 89.0% / +0.1.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/fig4_tradeoff_clinc.png",
+  "title": "Accuracy vs out-of-scope detection (CLINC150)",
+  "alt": "Scatter of the 8 corrections on CLINC150 at K=150: in-scope accuracy against out-of-scope AUROC, labelled with each correction's hub over-pick ratio. centring 82.7% / 0.936; centring + inv. softmax 84.1% / 0.942; CSLS 81.5% / 0.932; inverted softmax 82.8% / 0.928; option prior 82.0% / 0.923; raw cosine 80.9% / 0.919; Sinkhorn (OT) 84.8% / 0.931; whitening 81.8% / 0.917.",
+  "level": "high"
+ },
+ {
+  "file": "figs/fig5_hub_error_confidence.png",
+  "title": "How confident are hub-attracted errors?",
+  "alt": "Dot plot per dataset: ratio of the median confidence of errors that land on a hub to that of correct answers, one dot per open encoder, with the pre-registered 0.9 threshold. BANKING77 median 0.58; CLINC150 median 0.63; HWU64 median 0.51; MASSIVE median 0.46.",
+  "level": "high"
+ },
+ {
+  "file": "figs/figD5_calibration.png",
+  "title": "Calibration per correction",
+  "alt": "Dot plot of temperature-scaled expected calibration error per correction, one marker per dataset, mean over open encoders, name + definition options.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/figD6_oos_auroc_gain.png",
+  "title": "Out-of-scope detection per correction and encoder",
+  "alt": "Interval plot: change in out-of-scope AUROC relative to raw cosine for each correction, one interval per encoder, CLINC150 at K=150, name + definition options.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/fig6_pool_size.png",
+  "title": "How much unlabelled traffic is enough?",
+  "alt": "Four small line charts, one per dataset: gain over raw cosine of centring, centring + inverted softmax and Sinkhorn against the number of unlabelled past queries (100 to 10,000, log scale). Centring is flat from 100; centring + IS rises until about 1,000; Sinkhorn is flat because it also uses the test batch. Mean over open encoders and draws.",
+  "level": "high"
+ },
+ {
+  "file": "figs/figD7_online_ema.png",
+  "title": "Online (EMA) corrections vs a static bank",
+  "alt": "Two dot plots, stationary and drifting traffic: stream accuracy of each correction with a static bank and with an online EMA bank, against raw cosine (dashed). Mean over open encoders, datasets and stream seeds.",
+  "level": "detail"
+ },
+ {
+  "file": "figs/figD8_cold_start.png",
+  "title": "Cold start: options added with no past traffic",
+  "alt": "Two dot plots per correction: recall on 10 newly added options and their pick share relative to their true share, with full traffic (grey) and with no traffic for the new options (blue), against raw cosine (dashed).",
+  "level": "detail"
+ }
+]

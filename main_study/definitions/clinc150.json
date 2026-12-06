@@ -1,0 +1,607 @@
+{
+ "dataset": "clinc150",
+ "status": "FROZEN 2026-12-01 (prereg-v1): accepted by Benjy as drafted; the planned 10% manual check was waived",
+ "writer": "claude-sonnet-5-5 (Claude Code subagent), 2026-11-30; protocol in definitions/PROTOCOL.md",
+ "definitions": {
+  "accept_reservations": {
+   "short": "The user asks whether a particular restaurant takes advance table bookings from customers.",
+   "long": "The user wants to know if a named restaurant or eatery allows diners to book a table ahead of time. Typical requests ask whether a chain or local place accepts bookings, or where to find booking information for it. The scope covers questions about a venue's booking policy."
+  },
+  "account_blocked": {
+   "short": "The user asks why their bank account has been frozen or placed on hold by the bank.",
+   "long": "The user notices that access to a bank or savings account is restricted and wants to understand the cause. Typical phrasings ask why a hold, freeze or block appears on the account, or whether they did something wrong. The scope covers explanations of restrictions placed on an account by the financial institution."
+  },
+  "alarm": {
+   "short": "The user asks the assistant to set a wake-up or time-based alarm for a specific time.",
+   "long": "The user wants an alarm created to sound at a chosen clock time, often the next morning or later the same day. Requests may name one time or several times at once, and may mention a day. The scope covers setting up alarms that ring at an absolute time of day, such as for waking up or leaving."
+  },
+  "application_status": {
+   "short": "The user asks for progress or the latest news on a pending credit card application.",
+   "long": "The user has applied for a credit card or similar financial product and wants to know where the request stands. Typical phrasings ask whether it has been processed, approved or is still under review, or ask for the latest update. The scope covers checking the state of an application that has already been submitted."
+  },
+  "apr": {
+   "short": "The user asks what annual percentage rate applies to one of their credit cards.",
+   "long": "The user wants to learn the annual percentage rate charged on a specific credit card they hold, usually identified by the issuer or network. Phrasings include asking for the rate on their card or requesting it politely. The scope covers looking up the borrowing cost percentage tied to a card."
+  },
+  "are_you_a_bot": {
+   "short": "The user asks whether the assistant is a real human or an artificial intelligence program.",
+   "long": "The user is curious about the nature of the assistant and wants to know if they are talking to a person, a machine or something alive. Typical phrasings ask if it is real, human, a robot or an AI. The scope covers casual questions about whether the speaker is a genuine person or software."
+  },
+  "balance": {
+   "short": "The user asks how much money is currently in one or more of their bank accounts.",
+   "long": "The user wants to check the funds available in a checking, savings or other bank account, or across all accounts combined. They may ask for the account status, or whether there is enough money for a planned expense. The scope covers reporting current account holdings and amounts on deposit."
+  },
+  "bill_balance": {
+   "short": "The user asks for the total amount they currently owe across their outstanding bills.",
+   "long": "The user wants to know how much money they owe on their household or utility bills, either in total or for particular services. They may ask what the bills add up to or whether any are outstanding and for how much. The scope covers the monetary amount owed on bills."
+  },
+  "bill_due": {
+   "short": "The user asks on what date a particular bill has to be paid.",
+   "long": "The user wants to find out the deadline for paying a specific bill, such as a utility, medical or vehicle bill. Phrasings ask when payment is expected, when the bill falls due or how to learn that date. The scope covers looking up payment deadlines for bills."
+  },
+  "book_flight": {
+   "short": "The user asks the assistant to find or reserve an airline flight between two places on given dates.",
+   "long": "The user wants to search for or book air travel, naming a departure city, a destination, travel dates and sometimes a price ceiling. Requests may be for one-way or round trips and may mention airport codes. The scope covers arranging airline tickets for a planned journey."
+  },
+  "book_hotel": {
+   "short": "The user asks the assistant to reserve a hotel room in a city for certain dates.",
+   "long": "The user wants accommodation booked for a trip, giving a destination, check-in and check-out dates, and often the number of guests or a preferred neighborhood. Phrasings include asking for a room or lodging while visiting a place. The scope covers finding and reserving overnight stays at hotels."
+  },
+  "calculator": {
+   "short": "The user asks the assistant to work out a mathematical or geometric calculation.",
+   "long": "The user wants a numerical answer to an arithmetic or math question, such as roots, areas or products of given dimensions. Typical requests give numbers or room measurements and ask for the result. The scope covers on-the-spot calculations that the assistant can compute like a calculator."
+  },
+  "calendar": {
+   "short": "The user asks what events or plans are scheduled on their calendar for a given day.",
+   "long": "The user wants to look at their calendar to learn what appointments or activities are planned for a particular day or date. Phrasings ask what they have to do on a weekday, or ask to be shown the calendar for a date. The scope covers reading existing calendar entries."
+  },
+  "calendar_update": {
+   "short": "The user asks to add, change or clear an entry on their personal calendar.",
+   "long": "The user wants to modify their calendar by putting a new event on a certain date, such as an appointment or a birthday, or by wiping the plans for a day. Requests name the event and the date. The scope covers creating or removing calendar entries."
+  },
+  "calories": {
+   "short": "The user asks how many calories a particular food or portion contains.",
+   "long": "The user wants to know the energy content of a food item, often a snack, ingredient or single serving. Phrasings ask how many calories something has or what amount is in one piece. The scope covers questions about caloric value of foods, as part of dieting or general curiosity."
+  },
+  "cancel": {
+   "short": "The user tells the assistant to stop or abandon the action it was just performing.",
+   "long": "The user wants the assistant to halt the task currently in progress or to forget the last command given. Typical phrasings say not to continue, to stop that, or apologize and retract the request. The scope covers general-purpose retraction of an ongoing or just-issued instruction."
+  },
+  "cancel_reservation": {
+   "short": "The user asks to cancel a table booking they previously made at a restaurant.",
+   "long": "The user wants an existing dining booking removed, often one for the same evening, naming the restaurant or time. Requests may begin with a greeting and mention when the party was due. The scope covers cancelling restaurant reservations that were already made."
+  },
+  "car_rental": {
+   "short": "The user asks the assistant to arrange a rental vehicle in a city for certain dates.",
+   "long": "The user wants to hire a car for a trip, specifying a pickup location, the dates of use and sometimes a preferred make or type of vehicle. Phrasings include asking for help to rent or get a vehicle for a few days. The scope covers booking rental cars."
+  },
+  "card_declined": {
+   "short": "The user asks why their payment card was refused when they tried to buy something.",
+   "long": "The user attempted a purchase at a store and the payment card was rejected, and now wants to understand what went wrong. They may mention the retailer, the item or the day it happened. The scope covers explanations for failed or refused card payments at the point of sale."
+  },
+  "carry_on": {
+   "short": "The user asks about airline rules for what and how many items can be taken into the cabin.",
+   "long": "The user wants to know the cabin baggage policy of an airline or for flying in general, such as the allowed number of bags or prohibited items. Phrasings name an airline or ask about limits per passenger. The scope covers questions on hand luggage allowances and restrictions."
+  },
+  "change_accent": {
+   "short": "The user asks the assistant to switch to a different speaking voice or accent.",
+   "long": "The user wants the assistant to alter how it sounds when talking, for example by choosing a male voice or a regional accent. Requests may ask whether such a change is possible or tell the assistant to go ahead. The scope covers selecting the voice style and accent used for spoken replies."
+  },
+  "change_ai_name": {
+   "short": "The user asks to give the assistant a new name or nickname.",
+   "long": "The user wants to rename the assistant, choosing a name they would rather call it by. Phrasings ask for permission to use a particular name or simply tell the assistant that its name is now something else. The scope covers setting the name by which the assistant itself is addressed."
+  },
+  "change_language": {
+   "short": "The user asks the assistant to respond in a different spoken or written language.",
+   "long": "The user wants the assistant to switch the language it uses for its replies, naming a target language such as German or English. They may express a preference for one language over another or ask generally to switch. The scope covers changing the assistant's response language settings."
+  },
+  "change_speed": {
+   "short": "The user asks the assistant to talk faster or slower than it currently does.",
+   "long": "The user wants to adjust the pace of the assistant's speech, asking for a quicker or slower rate. Some requests mention voice settings in general. The scope covers changing how rapidly the assistant speaks its answers aloud. Such requests usually come from someone who finds the spoken answers hard to follow or too slow."
+  },
+  "change_user_name": {
+   "short": "The user tells the assistant what name or title it should use when addressing them.",
+   "long": "The user wants the assistant to refer to them by a particular name, nickname or title. Phrasings include stating their name outright or asking to be called something specific. The scope covers setting or updating the name by which the assistant addresses the user."
+  },
+  "change_volume": {
+   "short": "The user asks the assistant to raise, lower or set its speaker volume.",
+   "long": "The user wants the loudness of the assistant's audio output adjusted, either to a stated level or by turning it up or down. Typical phrasings give a number for the volume or say the sound should be louder. The scope covers controlling speaker volume on the device."
+  },
+  "confirm_reservation": {
+   "short": "The user asks the assistant to verify that a restaurant booking exists for a given date and time.",
+   "long": "The user wants to check whether they already hold a table booking at a restaurant on a specific day and hour. They may ask the assistant to confirm it or ask if one is on file. The scope covers verifying the existence and details of an existing reservation."
+  },
+  "cook_time": {
+   "short": "The user asks how long a particular food needs to be cooked.",
+   "long": "The user wants to know the time required to cook a meat, dish or other food item, often while preparing a meal. Phrasings ask how long something takes to cook or how long to leave it in the oven. The scope covers cooking durations for foods."
+  },
+  "credit_limit": {
+   "short": "The user asks what spending limit applies to one of their credit cards.",
+   "long": "The user wants to find the maximum amount they may charge on a particular credit card, usually named by issuer or brand. Phrasings ask how much they are allowed to spend or how high the limit is. The scope covers looking up the existing credit ceiling on a card."
+  },
+  "credit_limit_change": {
+   "short": "The user asks to raise the spending limit on one of their credit cards.",
+   "long": "The user wants the credit ceiling on a card increased, sometimes naming a target amount. They may ask whether an increase is possible or how to obtain a larger limit from their issuer. The scope covers requests to change the allowed borrowing amount on an account."
+  },
+  "credit_score": {
+   "short": "The user asks what their credit rating is or how to find it out.",
+   "long": "The user wants to learn their current credit score or rating, or to find out how they can obtain it. Phrasings ask for the number or for the way to check it. The scope covers looking up a personal creditworthiness score."
+  },
+  "current_location": {
+   "short": "The user asks how to determine where they are right now.",
+   "long": "The user wants help discovering their present geographic position, asking how they can find out their location at this moment. Phrasings ask what steps to take to locate themselves. The scope covers questions about identifying the user's own current whereabouts."
+  },
+  "damaged_card": {
+   "short": "The user reports that their payment card is physically damaged and asks for a replacement.",
+   "long": "The user has a bank or credit card that is chipped, scratched or otherwise harmed and wants to deal with it. Requests ask for a replacement or how to report the damage. The scope covers physical damage to a card and getting it replaced."
+  },
+  "date": {
+   "short": "The user asks the assistant to state the current date or work out a date.",
+   "long": "The user wants to know what day it is today, or the calendar date that falls a given number of days in the future. Typical phrasings ask politely for the date. The scope covers reporting today's date and simple date calculations."
+  },
+  "definition": {
+   "short": "The user asks for the meaning of a word.",
+   "long": "The user wants a dictionary-style explanation of a word they have encountered. Phrasings ask what a word means or request its definition, with the word named directly. The scope covers explaining the meaning of individual vocabulary words. Such requests usually come from someone reading or listening who stumbled on an unfamiliar term and wants a quick explanation."
+  },
+  "direct_deposit": {
+   "short": "The user asks how to set up or use direct deposit for a paycheck.",
+   "long": "The user wants to arrange for pay or a check to be sent electronically into a bank account. Phrasings ask what is needed to start it or how to deposit a check this way. The scope covers enrolling in and understanding electronic payment deposits."
+  },
+  "directions": {
+   "short": "The user asks how to reach a nearby place or where the closest one of a kind is.",
+   "long": "The user wants navigation help to a destination, such as a coffee shop, store or service provider, or asks where the nearest one is. Requests often mention a city or ask for the way to somewhere close. The scope covers route guidance and finding nearby locations."
+  },
+  "distance": {
+   "short": "The user asks how long a trip to a destination will take.",
+   "long": "The user wants to know the travel time or distance involved in getting to a place, whether by driving, riding a bus or other means. Requests name a destination such as a restaurant, park or building. The scope covers estimating journey duration to a location."
+  },
+  "do_you_have_pets": {
+   "short": "The user asks the assistant about animals it owns or keeps.",
+   "long": "The user is making small talk and wants to hear about any pets the assistant has. Phrasings ask how old its animals are or invite a story about the creatures it owns. The scope covers casual personal questions about the assistant's pets."
+  },
+  "exchange_rate": {
+   "short": "The user asks how much of one currency they would get for another.",
+   "long": "The user wants to convert money between two currencies, asking how much foreign money a given amount buys or what the rate between two currencies is. Requests name currencies such as pesos, lira, pounds or yen. The scope covers currency conversion and rate lookups."
+  },
+  "expiration_date": {
+   "short": "The user asks when one of their payment cards expires.",
+   "long": "The user wants to learn the expiry month or date of a particular bank or credit card, usually identified by the issuer. Phrasings ask on what date the card stops being valid. The scope covers looking up the end of validity of a card."
+  },
+  "find_phone": {
+   "short": "The user asks the assistant to help locate their misplaced mobile phone.",
+   "long": "The user cannot find their cell phone and wants the assistant to help track it down, perhaps by ringing it or showing where it is. Typical phrasings say the phone is missing and ask for assistance. The scope covers locating a misplaced personal phone."
+  },
+  "flight_status": {
+   "short": "The user asks for the current status or any updates on a particular airline flight.",
+   "long": "The user wants to know whether a flight is on time, delayed or changed, often giving the airline or a flight number. Phrasings ask for an update on their trip in the air. The scope covers checking the real-time status of a scheduled flight."
+  },
+  "flip_coin": {
+   "short": "The user asks the assistant to toss a coin and report the outcome.",
+   "long": "The user wants a random heads or tails result, usually to settle a choice or just for fun. Phrasings ask for a coin to be flipped or simply call out the two sides. The scope covers simulating a coin toss."
+  },
+  "food_last": {
+   "short": "The user asks how long a food stays good or safe to eat when stored.",
+   "long": "The user wants to know the shelf life of a food, whether in the freezer, fridge or on the counter, and whether leftovers are still safe to consume. Requests name a food and a storage method or a day it was prepared. The scope covers food storage duration and spoilage."
+  },
+  "freeze_account": {
+   "short": "The user asks the bank to freeze or put a stop on their account.",
+   "long": "The user wants their bank account locked so that no activity can take place, perhaps because of security worries. Phrasings state that the account should be frozen or stopped. The scope covers requests to block access to the user's own account."
+  },
+  "fun_fact": {
+   "short": "The user asks the assistant to share an interesting piece of trivia about a topic.",
+   "long": "The user wants to be entertained or informed with a surprising or curious fact, often on a named subject such as an animal, a historical subject or an industry. Phrasings ask for trivia or the most interesting thing the assistant knows. The scope covers sharing fun facts."
+  },
+  "gas": {
+   "short": "The user asks how much fuel remains in their vehicle's tank.",
+   "long": "The user wants to know the current fuel level in their car, either as a percentage or as a general amount left. Phrasings ask what is in the tank or how much is remaining. The scope covers checking the fuel gauge reading of the user's own vehicle."
+  },
+  "gas_type": {
+   "short": "The user asks which kind of fuel their car should use.",
+   "long": "The user wants to know what grade or type of fuel suits their vehicle, including whether it needs a high octane option. Phrasings ask if it matters what they fill up with or ask for the fuel type directly. The scope covers recommended fuel for the user's car."
+  },
+  "goodbye": {
+   "short": "The user says farewell and signals the end of the conversation.",
+   "long": "The user wants to close the conversation politely, saying they will be back or will talk later. Phrasings include casual sign-offs and playful parting phrases, sometimes addressed to the assistant by name. The scope covers parting greetings used when leaving an interaction."
+  },
+  "greeting": {
+   "short": "The user opens the conversation with a friendly hello or asks how the assistant is doing.",
+   "long": "The user begins a chat with casual social talk, saying hi or asking how things are going and what is new. Phrasings are informal and warm. The scope covers opening pleasantries and small talk aimed at the assistant's wellbeing. Such openings often come at the very start of an interaction and expect a friendly, conversational reply in return."
+  },
+  "how_busy": {
+   "short": "The user asks how crowded a restaurant will be at a certain hour.",
+   "long": "The user wants to estimate how many people will be at a restaurant or how long the wait could be at a particular time. Requests name an eatery and an hour. The scope covers predicting crowd levels and queue times at dining venues."
+  },
+  "how_old_are_you": {
+   "short": "The user asks about the assistant's age or how long it has existed.",
+   "long": "The user is curious about when the assistant was born or created and how long it has been running. Phrasings ask for its age or whether it is older than the user. The scope covers casual questions about the assistant's age."
+  },
+  "improve_credit_score": {
+   "short": "The user asks how to raise or protect their credit score.",
+   "long": "The user wants advice on building up their credit rating or keeping it from dropping, and sometimes asks whether an action will harm it. Phrasings ask how to improve or ensure their score does not fall. The scope covers guidance on influencing a personal credit score."
+  },
+  "income": {
+   "short": "The user asks what they earn, such as their salary or expected pay.",
+   "long": "The user wants to hear the amount of money they make from work, such as their wage or what will arrive in the next pay. Phrasings ask for their salary or earnings figure. The scope covers looking up personal income amounts."
+  },
+  "ingredient_substitution": {
+   "short": "The user asks whether one ingredient can be replaced by another in cooking.",
+   "long": "The user is preparing a dish and wants to know if a different ingredient can stand in for one they lack, such as dairy alternatives or baking staples. Phrasings ask if they can swap or substitute items. The scope covers replacement options for recipe ingredients."
+  },
+  "ingredients_list": {
+   "short": "The user asks which ingredients are needed to make or are contained in a dish or food.",
+   "long": "The user wants to know what items go into a particular food or what to gather to cook a meal. Phrasings ask what ingredients a dish contains or what is needed for a quick preparation. The scope covers listing components of foods and dishes."
+  },
+  "insurance": {
+   "short": "The user asks about the details or coverage of their current insurance plan.",
+   "long": "The user wants to learn what kind of insurance plan they have and what benefits it provides, often for health coverage. Phrasings ask about covered services or which plan they are enrolled in. The scope covers information about an existing policy."
+  },
+  "insurance_change": {
+   "short": "The user asks to switch to or sign up for a new insurance policy.",
+   "long": "The user wants to change their coverage, take out a new policy or move to a different provider, naming the type such as vehicle, health or long-term care. Phrasings say they want a new plan. The scope covers acquiring or changing insurance coverage."
+  },
+  "interest_rate": {
+   "short": "The user asks what interest rate applies to one of their accounts.",
+   "long": "The user wants to know the percentage of interest they pay or earn on an account, sometimes naming a bank and the type such as a deposit certificate or checking. Phrasings ask for the rate being applied. The scope covers account interest lookups."
+  },
+  "international_fees": {
+   "short": "The user asks whether using their bank card abroad or at foreign machines carries extra charges.",
+   "long": "The user wants to know about fees that apply when using a debit or credit card in another country or at a cash machine away from home. Requests name a bank, a card and a destination. The scope covers surcharges on overseas or out-of-network card use."
+  },
+  "international_visa": {
+   "short": "The user asks whether they need an entry permit to visit a foreign country.",
+   "long": "The user is planning travel abroad and wants to know if a visa or entry document is required for a destination. Phrasings name a country or territory and ask whether they must apply beforehand. The scope covers entry requirements for international travel."
+  },
+  "jump_start": {
+   "short": "The user asks how to revive a car that will not start because of a dead battery.",
+   "long": "The user has a flat battery and needs instructions or help to get the vehicle running again. Phrasings ask what to do about a dead battery or ask for directions to assistance. The scope covers handling a car that needs a boost."
+  },
+  "last_maintenance": {
+   "short": "The user asks when their car was last serviced or repaired.",
+   "long": "The user wants to recall the date of the most recent time their vehicle was taken for service or fixed. Phrasings ask how long ago the car was at the shop. The scope covers looking up past maintenance history of the user's car."
+  },
+  "lost_luggage": {
+   "short": "The user reports missing baggage from a flight and asks for help finding it.",
+   "long": "The user's bags did not arrive after air travel and they want the assistant to help locate them. They typically mention the airline, the flight number and the departure city. The scope covers tracking down checked bags that have gone astray."
+  },
+  "make_call": {
+   "short": "The user asks the assistant to phone a person or business.",
+   "long": "The user wants a phone call placed to a contact, using a name, a role or a mobile number from their contacts. Phrasings are short commands telling the assistant to dial someone. The scope covers initiating voice calls on the user's behalf."
+  },
+  "maybe": {
+   "short": "The user expresses uncertainty and cannot give a definite answer.",
+   "long": "The user answers a question without committing, saying they are unsure or that it could go either way. Phrasings convey doubt or indecision. The scope covers non-committal replies that are neither agreement nor refusal. Such replies often follow a question the user cannot or does not want to settle yet, and expect the assistant to accept the ambiguity."
+  },
+  "meal_suggestion": {
+   "short": "The user asks the assistant to recommend something to cook or eat for a meal.",
+   "long": "The user wants ideas for what to prepare, often for dinner, sometimes from a particular cuisine. Phrasings ask for a suggestion of food or a dish from a country. The scope covers recommending meals to make. Such requests usually come from someone undecided about what to eat who wants a creative idea."
+  },
+  "meaning_of_life": {
+   "short": "The user asks the assistant for its view on the purpose of life.",
+   "long": "The user poses a philosophical question about why we exist and what life is about. Phrasings ask whether life has meaning or invite the assistant to sum it up. The scope covers existential musings put to the assistant. Such questions are usually asked out of curiosity or for fun, and the user expects a thoughtful or witty reflection."
+  },
+  "measurement_conversion": {
+   "short": "The user asks how to convert a quantity from one unit of measure to another.",
+   "long": "The user wants to translate a measurement between units, such as lengths, weights or cooking quantities. Phrasings ask for the conversion or an easy way to change one unit into another. The scope covers unit conversion questions. Such requests often arise while cooking, building or traveling, when the user needs equivalent amounts in a more familiar unit."
+  },
+  "meeting_schedule": {
+   "short": "The user asks what meetings they have planned for a given time or day.",
+   "long": "The user wants to check their scheduled meetings, sometimes with a specific person or within a time window. Phrasings ask when a meeting is happening or what is planned today. The scope covers looking up upcoming work meetings. Such requests usually come from a busy worker planning the day who wants to know commitments with colleagues."
+  },
+  "min_payment": {
+   "short": "The user asks for the smallest amount they must pay on their credit card bill.",
+   "long": "The user wants to know the minimum sum due on a card statement to stay in good standing. Phrasings ask for the lowest payment required or to look it up. The scope covers retrieving the minimum amount owed on a credit account."
+  },
+  "mpg": {
+   "short": "The user asks about their vehicle's fuel efficiency.",
+   "long": "The user wants to know the gas mileage their car gets, sometimes on the highway or on average. Phrasings ask for miles per gallon or the kind of mileage achieved. The scope covers fuel economy figures for the user's vehicle."
+  },
+  "new_card": {
+   "short": "The user asks for help applying for or choosing a new credit card.",
+   "long": "The user wants to get an additional credit card, either by applying for a named brand or by seeking guidance on which one to take. Phrasings ask for help to obtain a card. The scope covers starting the process of acquiring a new card."
+  },
+  "next_holiday": {
+   "short": "The user asks when the next day off work or public holiday occurs.",
+   "long": "The user wants to know the date of the coming holiday or how long until the next day away from work. Phrasings ask when it is or how far off it is. The scope covers finding upcoming holidays and days off."
+  },
+  "next_song": {
+   "short": "The user asks the assistant to skip to the following track being played.",
+   "long": "The user is listening to music and wants playback to advance to the next track in the queue or playlist. Phrasings are brief commands to play the following piece. The scope covers skipping forward during audio playback. Such commands are typically given hands-free while music is already playing, perhaps because the current piece is unwanted."
+  },
+  "no": {
+   "short": "The user answers negatively, declining or denying what was asked.",
+   "long": "The user gives a negative reply to a question, rejecting a suggestion or saying something is not true. Phrasings may be a flat refusal or a longer statement of disagreement. The scope covers responses that express denial or refusal. Such replies usually answer a yes or no question or an offer, and the user wants the assistant to treat it as a clear refusal."
+  },
+  "nutrition_info": {
+   "short": "The user asks about the nutritional content or healthiness of a food.",
+   "long": "The user wants to learn the nutritional profile of a food, such as its vitamins, fats and general health value. Phrasings ask how healthy something is or for nutritional details of a named food. The scope covers nutrition facts about foods."
+  },
+  "oil_change_how": {
+   "short": "The user asks for instructions on how to change the engine oil in their car.",
+   "long": "The user wants step-by-step guidance for replacing motor oil themselves. Phrasings ask to be shown the procedure or to learn the steps. The scope covers do-it-yourself instructions for an oil change. Such requests usually come from a car owner who wants to handle routine upkeep personally and needs practical, ordered guidance."
+  },
+  "oil_change_when": {
+   "short": "The user asks when their car is due for its next oil change.",
+   "long": "The user wants to know the date or timing for the next engine oil replacement on their vehicle. Phrasings ask when it will be needed or what date they should do it. The scope covers scheduling the interval for oil servicing."
+  },
+  "order": {
+   "short": "The user asks the assistant to purchase or reorder household goods for them.",
+   "long": "The user wants items bought, often products they have run out of or those on a saved list. Phrasings ask to order more of something or to reorder a product. The scope covers placing purchase orders for goods. Such requests usually come from a user who is short of something at home and wants the purchase placed without shopping themselves."
+  },
+  "order_checks": {
+   "short": "The user asks to get a new supply of paper checks for a bank account.",
+   "long": "The user has run out of checks or needs more, and wants a checkbook ordered from their bank. Requests may name the bank or the account type. The scope covers ordering paper checks for a deposit account. Such requests usually arise when a customer is running low and wants the bank to mail a fresh batch to their address."
+  },
+  "order_status": {
+   "short": "The user asks where a purchased item is or whether it has shipped.",
+   "long": "The user wants to track an online purchase or package, learning if it has been dispatched and where it currently is. Phrasings ask to track a parcel. The scope covers delivery tracking for orders. Such requests usually come from someone waiting on a delivery who wants to know whether it has left the seller and when it will arrive."
+  },
+  "pay_bill": {
+   "short": "The user asks the assistant to pay a bill or explain how to pay one.",
+   "long": "The user wants to settle an outstanding bill, such as for insurance or utilities, or learn how it can be done. Phrasings ask if it is possible to pay or tell the assistant to pay it. The scope covers making bill payments."
+  },
+  "payday": {
+   "short": "The user asks when their next paycheck will arrive.",
+   "long": "The user wants to know the date or time that their wages will be paid next. Phrasings ask when the pay is coming or will be here. The scope covers the timing of upcoming salary payments. Such requests usually come from an employee who wants to plan spending around the date their wages land in the bank."
+  },
+  "pin_change": {
+   "short": "The user asks to set, change or retrieve the PIN for one of their cards.",
+   "long": "The user wants to alter the personal identification number on a bank or credit card, sometimes giving the new digits and the account. Some ask to be told their current number. The scope covers managing card PIN codes. Such requests usually concern card security, whether choosing a fresh code or recovering one the user has forgotten."
+  },
+  "play_music": {
+   "short": "The user asks the assistant to start playing songs, a playlist or an artist's music.",
+   "long": "The user wants audio played, naming an artist, a particular song or simply a saved playlist. Phrasings are short commands to start the music. The scope covers beginning music playback. Such commands usually come from a user who wants entertainment right away, either by artist, song title or a saved collection."
+  },
+  "plug_type": {
+   "short": "The user asks what electrical outlet or adapter is needed in a foreign country.",
+   "long": "The user is traveling and wants to know the socket style used abroad and whether a converter is required for their devices. Phrasings name a country and ask about outlets. The scope covers electrical plug compatibility for travel. Such questions usually come from travelers packing chargers and appliances who want to avoid arriving with devices that cannot be plugged in."
+  },
+  "pto_balance": {
+   "short": "The user asks how much paid time off they have accumulated or remaining.",
+   "long": "The user wants to know their available vacation hours or days at work. Phrasings ask how many days they have left or how many hours have built up. The scope covers checking the remaining paid leave balance. Such questions usually come from an employee planning a break who wants to know how much leave is still available to take."
+  },
+  "pto_request": {
+   "short": "The user asks to submit or learn how to submit a request for paid time off.",
+   "long": "The user wants to request leave from work for specific dates, or asks what the process is. Phrasings ask to put in a request for certain days. The scope covers filing vacation or leave requests. Such requests usually come from an employee who wants to take leave and either wants the assistant to file it or explain the steps."
+  },
+  "pto_request_status": {
+   "short": "The user asks whether their submitted leave request has been approved.",
+   "long": "The user has already asked for time off and wants to know the outcome, whether the employer authorized it or replied. Phrasings ask if their vacation was approved yet. The scope covers the state of a pending leave request. Such questions usually come after a request has gone to a manager, and the user is waiting to hear whether it was granted."
+  },
+  "pto_used": {
+   "short": "The user asks how many vacation or paid days off they have already taken.",
+   "long": "The user wants a count of the leave they have used so far, in days or hours. Phrasings ask what number of days off they have taken up to now. The scope covers reporting consumed time off. Such questions usually come from an employee tracking how much of their yearly leave allowance has already been consumed."
+  },
+  "recipe": {
+   "short": "The user asks for cooking instructions to make a specific dish.",
+   "long": "The user wants a recipe with directions to prepare a named dish, such as a pie or a casserole. Phrasings ask for a recipe or for instructions on making something. The scope covers providing recipes. Such requests usually come from someone planning to cook who wants the method, and sometimes the quantities, for a specific food."
+  },
+  "redeem_rewards": {
+   "short": "The user asks how to cash in or use rewards earned on a card or account.",
+   "long": "The user wants to know the way to spend or redeem the points or benefits they have accumulated with a bank or credit card. Phrasings name the issuer and ask how to use the reward. The scope covers redemption of rewards."
+  },
+  "reminder": {
+   "short": "The user asks what is on their saved list of reminders.",
+   "long": "The user wants to hear or check the items they have asked to be reminded about, or whether a particular item has been recorded. Phrasings ask to list or look at the reminders. The scope covers reading existing reminders. Such requests usually come from a user who wants to review what they have previously asked the assistant to keep track of."
+  },
+  "reminder_update": {
+   "short": "The user asks the assistant to create a new reminder for them.",
+   "long": "The user wants something added to be reminded of later, such as a task or action, sometimes without a specific time. Phrasings tell the assistant to remind them or set one. The scope covers adding reminders. Such requests usually come from someone who does not want to forget an errand and wants the assistant to note it for later."
+  },
+  "repeat": {
+   "short": "The user asks the assistant to say its last response again.",
+   "long": "The user did not hear or understand what the assistant just said and wants it said once more. Phrasings ask for a repetition or restatement. The scope covers requests to repeat the previous spoken answer. Such requests usually follow a noisy moment or a distraction, and the user expects the previous reply to be given again unchanged."
+  },
+  "replacement_card_duration": {
+   "short": "The user asks how long it will take to receive a replacement card.",
+   "long": "The user needs a new bank or credit card, perhaps after theft, and wants to know the delivery time. Phrasings ask when it will arrive or how soon it will be mailed. The scope covers the waiting period for a reissued card."
+  },
+  "report_fraud": {
+   "short": "The user reports suspicious or unauthorized use of their card and wants it flagged.",
+   "long": "The user suspects that someone has misused their payment card or account and wants the bank notified. Phrasings mention fraudulent activity or ask to send in details. The scope covers reporting fraud on accounts and cards. Such requests usually come from a worried customer who spotted odd charges and wants the issuer to investigate and protect them."
+  },
+  "report_lost_card": {
+   "short": "The user reports that their payment card has been lost or stolen.",
+   "long": "The user cannot find a card or says it was taken, and wants to know how to report it so it can be cancelled. Phrasings name the issuer and ask where to report. The scope covers lost or stolen card reports."
+  },
+  "reset_settings": {
+   "short": "The user asks the assistant to return to its original factory settings.",
+   "long": "The user wants the assistant or device wiped of custom configuration and restored to defaults. Phrasings ask for a hard reset or to revert to the original state. The scope covers restoring default settings. Such requests usually come from a user who wants a clean slate after changing many preferences or experiencing problems."
+  },
+  "restaurant_reservation": {
+   "short": "The user asks the assistant to book a table at a restaurant.",
+   "long": "The user wants a dining reservation made, usually specifying the restaurant, the party size, the time and sometimes the name. Phrasings ask to reserve or book for tonight. The scope covers creating new restaurant bookings. Such requests usually come from someone planning a meal out who wants the assistant to secure the spot rather than phoning themselves."
+  },
+  "restaurant_reviews": {
+   "short": "The user asks how well rated or liked a restaurant or dish is.",
+   "long": "The user wants to know public opinion about a restaurant, including ratings and comments on particular dishes. Phrasings ask whether a place has good reviews or to look up scores. The scope covers restaurant ratings and feedback. Such requests usually come from a diner deciding where to eat who wants opinions and star ratings before committing."
+  },
+  "restaurant_suggestion": {
+   "short": "The user asks the assistant to recommend places to eat nearby or in a city.",
+   "long": "The user wants suggestions of restaurants of a certain cuisine, either around them or in a named city. Phrasings ask for good places or whether one of a type exists nearby. The scope covers recommending dining venues. Such requests usually come from someone hungry or visiting who wants options matching a cuisine and location without naming one in advance."
+  },
+  "rewards_balance": {
+   "short": "The user asks how many reward points they have earned or have left.",
+   "long": "The user wants to know the points total on a credit card or loyalty card, sometimes whether it is enough for something. Phrasings name the issuer and ask about remaining points. The scope covers checking rewards point totals. Such questions usually come from a cardholder deciding whether they have collected enough points to claim a prize or discount."
+  },
+  "roll_dice": {
+   "short": "The user asks the assistant to roll a die or dice and report the result.",
+   "long": "The user wants a random number from simulated dice, sometimes with a stated number of sides. Phrasings ask to roll a die or ask what result they would get. The scope covers simulated dice rolls for games or decisions. Such commands usually come during games or when making a random choice, and the user expects a single random outcome in reply."
+  },
+  "rollover_401k": {
+   "short": "The user asks how to move their retirement savings plan to a new account.",
+   "long": "The user has changed jobs or needs to transfer a retirement plan and wants to know how to roll it over. Phrasings ask to have the plan moved or mention being newly hired. The scope covers retirement account rollovers. Such requests usually come from workers changing employers who want to keep their retirement money invested without penalty."
+  },
+  "routing": {
+   "short": "The user asks for the routing number of their bank account.",
+   "long": "The user wants the bank identification number used for electronic transfers, naming the bank or account. Phrasings ask for the routing digits. The scope covers retrieving a bank's routing information. Such requests usually come from someone filling in a form for direct payments or transfers that asks for the bank's nine-digit code."
+  },
+  "schedule_maintenance": {
+   "short": "The user asks the assistant to arrange servicing or a mechanic for their vehicle.",
+   "long": "The user has a vehicle problem such as a warning light and wants to book service or find a repair professional. Phrasings ask to set up maintenance or locate someone to look at the car. The scope covers arranging vehicle repairs."
+  },
+  "schedule_meeting": {
+   "short": "The user asks the assistant to set up a meeting with a person at a time.",
+   "long": "The user wants a meeting arranged with a colleague or in a particular room, giving a time or day. Phrasings ask to schedule or put in a meeting. The scope covers creating new meeting appointments. Such requests usually come from a professional who wants the assistant to find a slot and reserve a space or invite a colleague."
+  },
+  "share_location": {
+   "short": "The user asks the assistant to send their current position to someone.",
+   "long": "The user wants friends, family or emergency services to learn where they are, using GPS. Phrasings tell the assistant to let named people know their whereabouts. The scope covers sending the user's location to others. Such requests usually come from someone meeting people or in need of help who wants others to see exactly where they are."
+  },
+  "shopping_list": {
+   "short": "The user asks what items are on their shopping list.",
+   "long": "The user wants to hear or check the contents of their saved list of things to buy. Phrasings ask what is on it or to look up what it contains. The scope covers reading the existing shopping list. Such requests usually come from a user in or heading to a store who wants to recall what they planned to buy."
+  },
+  "shopping_list_update": {
+   "short": "The user asks to add or remove items on their shopping list.",
+   "long": "The user wants to modify their list of things to buy, putting new products on it or taking some off. Phrasings name the items to add or delete. The scope covers editing the shopping list. Such requests usually come from a user who just noticed they need or no longer need something and wants the list kept current."
+  },
+  "smart_home": {
+   "short": "The user asks the assistant to control connected devices around the house.",
+   "long": "The user wants appliances or fixtures operated by voice, such as locking doors, switching on a television or turning on fans. Phrasings are brief commands naming a device and an action. The scope covers home automation control. Such commands usually come from a user at home who wants lights, locks, televisions or fans operated hands-free by voice."
+  },
+  "spelling": {
+   "short": "The user asks how a word is spelled.",
+   "long": "The user wants the correct letters of a word, naming a word they are unsure how to write. Phrasings ask for help spelling or for the spelling of a term. The scope covers spelling assistance. Such requests usually come from someone writing who is unsure of the correct letters and wants the assistant to spell it out."
+  },
+  "spending_history": {
+   "short": "The user asks how much money they spent on a category during a period.",
+   "long": "The user wants a total of their expenses on something, such as food or fuel, over a stated time span like a week or a month. Phrasings ask how much they spent. The scope covers summaries of past spending. Such requests usually come from a user reviewing their budget who wants a total for a spending category over a chosen period."
+  },
+  "sync_device": {
+   "short": "The user asks to disconnect or unlink their phone from the assistant.",
+   "long": "The user wants a mobile device removed from synchronization with the assistant. Phrasings ask to unsync or desync the current phone. The scope covers managing device pairing and syncing. Such requests usually come from a user changing phones or privacy settings who wants a device no longer linked to the assistant."
+  },
+  "taxes": {
+   "short": "The user asks how much they owe in taxes.",
+   "long": "The user wants to know the amount of tax they must pay, sometimes at federal or state level. Phrasings ask what they owe or what their tax bill will be. The scope covers estimating personal tax liability. Such requests usually come from a user preparing for filing season who wants an estimate of what they owe the government."
+  },
+  "tell_joke": {
+   "short": "The user asks the assistant to say something funny.",
+   "long": "The user wants to be amused with a joke, sometimes on a particular theme. Phrasings ask for a joke or something that will make them laugh. The scope covers telling humorous material. Such requests usually come from a user in a playful mood who wants a short, lighthearted line or story to laugh at."
+  },
+  "text": {
+   "short": "The user asks the assistant to send a text message to someone.",
+   "long": "The user wants a written message sent to a contact, often giving the recipient and the content. Phrasings tell the assistant to message or text a person. The scope covers composing and sending text messages. Such requests usually come from a user who is busy or driving and wants a short written message delivered to a contact by voice command."
+  },
+  "thank_you": {
+   "short": "The user thanks the assistant or expresses satisfaction with its help.",
+   "long": "The user wants to show appreciation after receiving help, saying thanks or praising the answer or kindness. Phrasings are brief and polite. The scope covers expressions of gratitude directed at the assistant. Such remarks usually follow a completed task or helpful answer and need only a polite acknowledgment from the assistant."
+  },
+  "time": {
+   "short": "The user asks what time it is now, possibly in a particular timezone.",
+   "long": "The user wants the current clock time, either where they are or in a named timezone. Phrasings ask politely for the time. The scope covers telling the current time. Such requests usually come from a user glancing for the hour, sometimes wanting the time in another region of the world."
+  },
+  "timer": {
+   "short": "The user asks the assistant to start a countdown timer for a set duration.",
+   "long": "The user wants a countdown set for a number of minutes, often for cooking or an activity. Phrasings give a length of time or the purpose. The scope covers starting countdown timers. Such requests usually come from a user cooking or doing a timed task who wants an alert when the stated duration has passed."
+  },
+  "timezone": {
+   "short": "The user asks which timezone a city or country belongs to.",
+   "long": "The user wants to know the time zone that applies to a place, or whether a city falls inside a certain zone. Phrasings name a city or country. The scope covers timezone lookups for locations. Such requests usually come from a user coordinating calls or travel who needs to know which zone governs a particular location."
+  },
+  "tire_change": {
+   "short": "The user asks when their car tires should next be replaced.",
+   "long": "The user wants to know the timing for putting new tires on the vehicle, sometimes giving when they last replaced them. Phrasings ask when the tires need changing. The scope covers tire replacement schedules. Such requests usually come from a driver planning upkeep who wants to know when wear or mileage means new tires are due."
+  },
+  "tire_pressure": {
+   "short": "The user asks what air pressure their car tires currently have.",
+   "long": "The user wants to check the inflation level of the vehicle's tires, including whether it is low. Phrasings ask how much pressure is present. The scope covers reading tire inflation status. Such requests usually come from a driver worried about a flat or poor handling who wants to know whether the tires need air."
+  },
+  "todo_list": {
+   "short": "The user asks what tasks are on their to-do list.",
+   "long": "The user wants to hear the items on their task list or check whether a specific task is recorded. Phrasings ask to read the list or whether something is on it. The scope covers reading the existing task list. Such requests usually come from a user planning their day who wants to hear the chores and tasks they have previously recorded."
+  },
+  "todo_list_update": {
+   "short": "The user asks to add, remove or clear tasks on their to-do list.",
+   "long": "The user wants to edit their task list, deleting an item or emptying the whole list. Phrasings name the task to take off or ask for a clear list. The scope covers changing the task list. Such requests usually come from a user who has finished or dropped a chore and wants it cleared from their recorded tasks."
+  },
+  "traffic": {
+   "short": "The user asks about road congestion on a route or near a place.",
+   "long": "The user wants to know the traffic conditions on a road or on the way to a destination. Phrasings ask how heavy traffic is on a street or toward a venue. The scope covers current traffic reports. Such requests usually come from a driver deciding when to leave or which route to take who wants to know about delays."
+  },
+  "transactions": {
+   "short": "The user asks to see recent purchases or activity on their card or account.",
+   "long": "The user wants a list of the latest transactions on a card, or to view a statement. Phrasings ask what their recent charges are. The scope covers reviewing recent transaction records. Such requests usually come from a user checking for charges they recognize or want to review, covering recent purchases and payments."
+  },
+  "transfer": {
+   "short": "The user asks to move money from one account to another.",
+   "long": "The user wants funds sent between their accounts, such as from one bank to another or from checking to savings, with a stated amount. Phrasings tell the assistant to send or transfer. The scope covers moving money between accounts. Such requests usually come from a banking customer who wants a stated sum moved between their own accounts or to another bank."
+  },
+  "translate": {
+   "short": "The user asks how to say a word or phrase in another language.",
+   "long": "The user wants a phrase rendered in a foreign language, naming the target language and the words. Phrasings ask for a translation or the word for something. The scope covers translating between languages. Such requests usually come from a traveler or learner who wants a phrase or single word expressed in a different language."
+  },
+  "travel_alert": {
+   "short": "The user asks whether there are warnings or safety concerns for traveling to a country.",
+   "long": "The user is planning a trip and wants to know of alerts, advisories or safety problems at the destination. Phrasings name a country and ask if it is safe. The scope covers travel safety advisories. Such questions usually come from a traveler preparing a trip who wants to know about warnings, unrest, health risks or other hazards."
+  },
+  "travel_notification": {
+   "short": "The user asks to tell their bank about upcoming travel plans.",
+   "long": "The user wants their bank informed that they will be abroad so that card use is not blocked, naming the destination. Phrasings ask to let the bank know. The scope covers notifying the bank of trips. Such requests usually come from a cardholder who fears that overseas purchases may be flagged and wants the bank to expect them."
+  },
+  "travel_suggestion": {
+   "short": "The user asks for ideas of things to see or do at a destination.",
+   "long": "The user wants recommendations for activities, attractions or places to visit, in a city or for a kind of scenery. Phrasings ask what to do somewhere. The scope covers tourism suggestions. Such requests usually come from a tourist or planner who wants sightseeing ideas without having chosen specific attractions in advance."
+  },
+  "uber": {
+   "short": "The user asks the assistant to book a ride-hailing car to a destination.",
+   "long": "The user wants a rideshare vehicle requested, sometimes for a group of a certain size, going to a named place such as an airport. Phrasings ask to get a ride. The scope covers ordering rides. Such requests usually come from a user who needs transport and wants the assistant to arrange a driver to pick them up."
+  },
+  "update_playlist": {
+   "short": "The user asks to add the current song to one of their playlists.",
+   "long": "The user wants the song they are hearing saved into a named playlist, such as a genre or event collection. Phrasings say to add this song to a list. The scope covers adding tracks to playlists. Such requests usually come from a listener who likes the track currently playing and wants to keep it in a personal collection."
+  },
+  "user_name": {
+   "short": "The user asks what name the assistant uses for them.",
+   "long": "The user wants to know whether the assistant knows their name and what it calls them. Phrasings ask what they are referred to as. The scope covers questions about how the assistant addresses the user. Such questions usually come from a user testing whether the assistant remembers who they are and how it addresses them."
+  },
+  "vaccines": {
+   "short": "The user asks which immunizations are advised before traveling abroad.",
+   "long": "The user is planning a trip and wants to know which shots are recommended or required for a destination. Phrasings name a region and ask how many are needed. The scope covers travel vaccination advice. Such questions usually come from a traveler preparing for a trip who wants to know about recommended or required immunizations."
+  },
+  "w2": {
+   "short": "The user asks where to find their annual wage and tax statement from an employer.",
+   "long": "The user needs the tax form issued by their employer for filing returns and wants to know where to locate or obtain it. Phrasings ask where to go for the document. The scope covers finding the employer-issued wage form. Such questions usually come during tax season, when the user needs the employer-issued document and wants to know where to obtain it."
+  },
+  "weather": {
+   "short": "The user asks about the weather forecast or temperature for a place or time.",
+   "long": "The user wants to know the expected conditions, such as how cold it will be tomorrow or the forecast in a named city. Phrasings ask how the weather is. The scope covers weather reports. Such requests usually come from a user planning clothing or activities who wants conditions for the present moment, tomorrow or another city."
+  },
+  "what_are_your_hobbies": {
+   "short": "The user asks the assistant what it does for fun.",
+   "long": "The user makes small talk about the interests and free-time activities of the assistant. Phrasings ask what it likes to do for enjoyment. The scope covers casual questions about the assistant's pastimes. Such questions usually come from a user who is curious or chatting casually and expects a friendly, personable answer."
+  },
+  "what_can_i_ask_you": {
+   "short": "The user asks what topics or tasks the assistant can help with.",
+   "long": "The user wants to learn the range of the assistant's abilities and what kinds of questions it can answer. Phrasings ask what it can be asked about. The scope covers questions about assistant capabilities. Such questions usually come from a new user who is unsure of the assistant's features and wants examples of what it can do."
+  },
+  "what_is_your_name": {
+   "short": "The user asks what the assistant is called.",
+   "long": "The user wants to know the name of the assistant or what it prefers to be addressed by. Phrasings ask for its name. The scope covers questions about the assistant's own name. Such questions usually come from a user who is getting acquainted with the assistant and expects a simple, direct answer."
+  },
+  "what_song": {
+   "short": "The user asks for the title of the song currently playing.",
+   "long": "The user is listening to music and wants to identify the track, asking for its name. Phrasings ask what this song is. The scope covers naming the current audio track. Such requests usually come from a listener who likes the music playing and wants to know the title, and sometimes the artist."
+  },
+  "where_are_you_from": {
+   "short": "The user asks where the assistant was born or grew up.",
+   "long": "The user makes small talk about the origin of the assistant, asking for a city or place it comes from, or where it lived as a child. The scope covers casual questions about the assistant's hometown and background. Such questions are usually asked playfully, and the user expects the assistant to answer as if it had a personal background."
+  },
+  "whisper_mode": {
+   "short": "The user asks the assistant to speak in a quiet whispering voice.",
+   "long": "The user wants the assistant to lower its voice to a whisper, perhaps to avoid disturbing others. Phrasings ask to whisper or switch to that voice mode. The scope covers enabling quiet whisper speech. Such requests usually come from a user in a quiet setting, such as a bedroom or library, who wants discreet replies."
+  },
+  "who_do_you_work_for": {
+   "short": "The user asks who employs the assistant or whom it answers to.",
+   "long": "The user makes conversation about the assistant's boss or employer, asking whom it works for or whether it works for the user. The scope covers questions about who the assistant serves. Such questions are usually asked out of curiosity, and the user expects an answer about the assistant's employer or purpose."
+  },
+  "who_made_you": {
+   "short": "The user asks who created or built the assistant.",
+   "long": "The user wants to know the person or team behind the assistant's creation. Phrasings ask who made it or developed this AI. The scope covers questions about the assistant's creators. Such questions are usually asked out of curiosity about the assistant's origins, and the user expects a mention of its developers."
+  },
+  "yes": {
+   "short": "The user answers affirmatively, confirming or agreeing with what was asked.",
+   "long": "The user gives a positive reply to a question, agreeing or confirming something is true. Phrasings may be a simple affirmative or a longer statement of agreement. The scope covers responses that express confirmation. Such replies usually answer a yes or no question or an offer, and the user wants the assistant to treat it as clear agreement."
+  }
+ }
+}

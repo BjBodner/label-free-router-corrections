@@ -1,0 +1,88 @@
+clinc150 gemini-decision-1: raw 94.0
+clinc150 jev-1.14: raw 92.0
+clinc150 kev-0.8b: raw 65.7
+clinc150 openai-decisions: raw 91.3
+clinc150 openjev-1.7b: raw 72.3
+clinc150 or-clef-flash: raw 99.2
+clinc150 or-d1-ultra: raw 95.3
+clinc150 or-drex-v2: raw 94.5
+clinc150 or-kev-4b: raw 82.3
+clinc150 or-ms-decision-1: raw 97.5
+clinc150 pplx-decider: raw 97.5
+clinc150 pplx-decider-flash: raw 97.5
+banking77 gemini-decision-1: raw 79.3
+banking77 jev-1.14: raw 78.0
+banking77 openai-decisions: raw 75.7
+banking77 or-clef-flash: raw 95.8
+banking77 or-d1-ultra: raw 84.7
+banking77 or-drex-v2: raw 78.7
+banking77 or-kev-4b: raw 81.8
+banking77 or-ms-decision-1: raw 87.5
+banking77 pplx-decider: raw 90.7
+banking77 pplx-decider-flash: raw 88.3
+hwu64 gemini-decision-1: raw 89.5
+hwu64 jev-1.14: raw 82.2
+hwu64 openai-decisions: raw 80.1
+hwu64 or-clef-flash: raw 90.5
+hwu64 or-d1-ultra: raw 87.0
+hwu64 or-drex-v2: raw 84.0
+hwu64 or-kev-4b: raw 76.2
+hwu64 or-ms-decision-1: raw 93.8
+hwu64 pplx-decider: raw 97.8
+hwu64 pplx-decider-flash: raw 94.7
+massive_en gemini-decision-1: raw 86.2
+massive_en jev-1.14: raw 83.0
+massive_en openai-decisions: raw 79.4
+massive_en or-clef-flash: raw 89.8
+massive_en or-d1-ultra: raw 86.0
+massive_en or-drex-v2: raw 80.8
+massive_en or-kev-4b: raw 73.8
+massive_en or-ms-decision-1: raw 89.0
+massive_en pplx-decider: raw 93.8
+massive_en pplx-decider-flash: raw 90.8
+                        mean_gain  helps  hurts  pairs  holm_up
+method                                                         
+dual_softmax+prior           0.63      8      4     42        3
+knn_smooth+prior             0.45      6      6     42        2
+dual_softmax                 0.22      6      6     42        2
+csls+prior                   0.19      6      4     42        3
+dis+prior                    0.13      3     10     42        1
+nicdm                        0.10      3      1     42        1
+inverted_softmax+prior       0.08      3     10     42        2
+knn_smooth                  -0.08      2     11     42        1
+raw+prior                   -0.09      1      3     42        0
+softmax_prior+prior         -0.10      4     11     42        2
+csls                        -0.31      6      8     42        2
+csls_k100                   -0.54      4      8     42        1
+option_prior+prior          -0.74      3      4     42        1
+knn_smooth_raw              -0.76      0     11     42        0
+dis                         -0.79      3     19     42        1
+softmax_prior               -0.84      2     18     42        1
+inverted_softmax            -0.91      3     18     42        1
+is_sinkhorn_mix+prior       -1.12      3     13     42        2
+option_prior                -1.27      3      9     42        1
+ot_unbalanced+prior         -1.54      2     18     42        2
+mutual_proximity            -1.63      3     21     42        2
+mutual_proximity_gauss      -2.70      2     16     42        1
+is_sinkhorn_mix             -2.93      2     25     42        1
+sinkhorn+prior              -3.70      2     30     42        2
+ot_unbalanced               -3.90      1     27     42        1
+em_prior+prior              -5.38      0     13     42        0
+sinkhorn                    -6.66      1     36     42        1
+em_prior                   -13.95      0     40     42        0
+
+prior-aware vs its uniform partner, by dataset: mean change (points) | CI above 0 / below 0
+dataset                     clinc150    banking77        hwu64   massive_en
+method                                                                     
+csls+prior                +0.0 | 0/0   +0.1 | 0/0   +0.0 | 0/0   +2.0 | 8/0
+dis+prior                 +0.0 | 0/0   +0.2 | 0/0   +0.0 | 0/1  +3.6 | 10/0
+dual_softmax+prior        +0.0 | 0/0   +0.2 | 1/0   +0.0 | 0/0   +1.6 | 3/0
+em_prior+prior          +12.5 | 10/0  +5.2 | 10/0  +8.7 | 10/0  +7.1 | 10/0
+inverted_softmax+prior    +0.0 | 0/0   +0.2 | 0/0   -0.0 | 0/0  +4.0 | 10/0
+is_sinkhorn_mix+prior     +0.0 | 0/0   +0.3 | 0/0   +0.2 | 0/0   +7.1 | 9/0
+knn_smooth+prior          +0.0 | 0/0   +0.3 | 1/1   -0.2 | 0/0   +2.1 | 7/0
+option_prior+prior        +0.0 | 0/0   +0.3 | 1/0   -0.0 | 0/0   +1.9 | 4/0
+ot_unbalanced+prior       +0.0 | 0/0   +0.6 | 1/0   +0.2 | 0/0  +9.1 | 10/0
+raw+prior                 +0.0 | 0/0   +0.0 | 1/0   -0.2 | 0/1   -0.2 | 0/2
+sinkhorn+prior            +0.0 | 0/0   +0.7 | 0/0   +0.7 | 1/0  +11.0 | 9/0
+softmax_prior+prior       +0.0 | 0/0   +0.1 | 1/0   +0.0 | 0/0  +3.0 | 10/0

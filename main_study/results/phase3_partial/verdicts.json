@@ -1,0 +1,213 @@
+{
+ "H7b_ema_drift": {
+  "rule": "drift stream: EMA accuracy >= static-bank accuracy - 0.5 pt and > raw, for the same correction on >= 3 of 4 datasets; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "option_prior": 2,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": null,
+  "status": "INCOMPLETE GRID: missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ },
+ "H7b_ema_drift_excluding_bge-large_clinc150": {
+  "rule": "drift stream: EMA accuracy >= static-bank accuracy - 0.5 pt and > raw, for the same correction on >= 3 of 4 datasets; supported if a majority of open encoders pass",
+  "per_encoder": {
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "option_prior": 2,
+     "inverted_softmax": 0,
+     "centring": 3,
+     "centring_inverted_softmax": 0
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": null,
+  "status": "INCOMPLETE GRID: missing [('bge-large', 'banking77'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ },
+ "coldstart_summary": [
+  {
+   "correction": "centring",
+   "variant": "cold",
+   "new_recall": 0.9119,
+   "new_precision": 0.8674,
+   "old_accuracy": 0.8863,
+   "new_pick_share": 0.1238,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring",
+   "variant": "warm",
+   "new_recall": 0.9109,
+   "new_precision": 0.8773,
+   "old_accuracy": 0.8885,
+   "new_pick_share": 0.1221,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring_inverted_softmax",
+   "variant": "cold",
+   "new_recall": 0.9365,
+   "new_precision": 0.7983,
+   "old_accuracy": 0.8755,
+   "new_pick_share": 0.1398,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "centring_inverted_softmax",
+   "variant": "warm",
+   "new_recall": 0.9122,
+   "new_precision": 0.8762,
+   "old_accuracy": 0.885,
+   "new_pick_share": 0.1225,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "csls",
+   "variant": "cold",
+   "new_recall": 0.9458,
+   "new_precision": 0.7171,
+   "old_accuracy": 0.8534,
+   "new_pick_share": 0.1547,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "csls",
+   "variant": "warm",
+   "new_recall": 0.8811,
+   "new_precision": 0.8848,
+   "old_accuracy": 0.8743,
+   "new_pick_share": 0.1172,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "inverted_softmax",
+   "variant": "cold",
+   "new_recall": 0.9361,
+   "new_precision": 0.7774,
+   "old_accuracy": 0.8678,
+   "new_pick_share": 0.1435,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "inverted_softmax",
+   "variant": "warm",
+   "new_recall": 0.9114,
+   "new_precision": 0.8744,
+   "old_accuracy": 0.8799,
+   "new_pick_share": 0.1227,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "option_prior",
+   "variant": "cold",
+   "new_recall": 0.9085,
+   "new_precision": 0.861,
+   "old_accuracy": 0.8798,
+   "new_pick_share": 0.1241,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "option_prior",
+   "variant": "warm",
+   "new_recall": 0.9061,
+   "new_precision": 0.869,
+   "old_accuracy": 0.8809,
+   "new_pick_share": 0.1225,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "raw",
+   "variant": "warm",
+   "new_recall": 0.9027,
+   "new_precision": 0.8828,
+   "old_accuracy": 0.8883,
+   "new_pick_share": 0.1197,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "sinkhorn",
+   "variant": "cold",
+   "new_recall": 0.9336,
+   "new_precision": 0.7825,
+   "old_accuracy": 0.8659,
+   "new_pick_share": 0.1429,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "sinkhorn",
+   "variant": "warm",
+   "new_recall": 0.9089,
+   "new_precision": 0.8665,
+   "old_accuracy": 0.878,
+   "new_pick_share": 0.1239,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "whitening",
+   "variant": "cold",
+   "new_recall": 0.9149,
+   "new_precision": 0.8344,
+   "old_accuracy": 0.8695,
+   "new_pick_share": 0.1296,
+   "new_true_share": 0.1171
+  },
+  {
+   "correction": "whitening",
+   "variant": "warm",
+   "new_recall": 0.9009,
+   "new_precision": 0.8641,
+   "old_accuracy": 0.8741,
+   "new_pick_share": 0.1226,
+   "new_true_share": 0.1171
+  }
+ ],
+ "H7a_pool": {
+  "rule": "the same non-transductive correction has max mean gain over pools <= 1,000 >= 0.8 x its gain at the largest pool (gain > 0) on >= 3 of 4 datasets; supported if a majority of open encoders pass (Sinkhorn reported, not eligible)",
+  "per_encoder": {
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "centring": 3,
+     "centring_inverted_softmax": 1,
+     "csls": 1,
+     "inverted_softmax": 0,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 1
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": null,
+  "status": "INCOMPLETE GRID: missing [('bge-large', 'banking77'), ('bge-large', 'clinc150'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ },
+ "H7a_pool_excluding_bge-large_clinc150": {
+  "rule": "the same non-transductive correction has max mean gain over pools <= 1,000 >= 0.8 x its gain at the largest pool (gain > 0) on >= 3 of 4 datasets; supported if a majority of open encoders pass (Sinkhorn reported, not eligible)",
+  "per_encoder": {
+   "gemini": {
+    "datasets_passing_by_correction": {
+     "centring": 3,
+     "centring_inverted_softmax": 1,
+     "csls": 1,
+     "inverted_softmax": 0,
+     "option_prior": 2,
+     "sinkhorn": 3,
+     "whitening": 1
+    },
+    "pass": true
+   }
+  },
+  "n_required": 5,
+  "supported": null,
+  "status": "INCOMPLETE GRID: missing [('bge-large', 'banking77'), ('bge-large', 'hwu64'), ('bge-large', 'massive_en'), ('bge-small', 'banking77'), ('bge-small', 'clinc150'), ('bge-small', 'hwu64'), ('bge-small', 'massive_en'), ('e5-large', 'banking77'), ('e5-large', 'clinc150'), ('e5-large', 'hwu64'), ('e5-large', 'massive_en'), ('gte-large', 'banking77'), ('gte-large', 'clinc150'), ('gte-large', 'hwu64'), ('gte-large', 'massive_en'), ('modernbert', 'banking77'), ('modernbert', 'clinc150'), ('modernbert', 'hwu64'), ('modernbert', 'massive_en')]"
+ }
+}

@@ -1,0 +1,8 @@
+x_knn_smooth banking77 4/5 K [8, 16, 32, 64, 77] mean gain pts [1.65, 3.03, 3.99, 4.9, 5.29]
+x_knn_smooth clinc150 5/5 K [8, 16, 32, 64, 150] mean gain pts [1.35, 2.08, 3.34, 4.02, 4.73]
+x_knn_smooth hwu64 5/5 K [8, 16, 32, 64] mean gain pts [3.78, 6.0, 7.74, 8.77]
+x_knn_smooth massive_en 3/5 K [8, 16, 32, 60] mean gain pts [4.43, 4.62, 4.47, 4.75]
+x_proto_refine banking77 5/5 K [8, 16, 32, 64, 77] mean gain pts [-0.3, 0.48, 1.4, 2.26, 2.59]
+x_proto_refine clinc150 5/5 K [8, 16, 32, 64, 150] mean gain pts [0.89, 1.52, 2.77, 3.95, 5.75]
+x_proto_refine hwu64 5/5 K [8, 16, 32, 64] mean gain pts [3.0, 5.66, 7.61, 9.5]
+x_proto_refine massive_en 0/5 K [8, 16, 32, 60] mean gain pts [3.08, 2.07, 0.98, 0.63]

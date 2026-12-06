@@ -1,0 +1,1 @@
+Seven heatmaps in the same layout, now showing each correction's accuracy gain over raw cosine in points for each target (row) and bank source (column); the bold diagonal is the in-domain gain. Blue = the correction helps, vermillion = it hurts.

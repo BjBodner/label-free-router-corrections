@@ -1,0 +1,238 @@
+
+=== bank ledgar jev-1.14 (budget left $2.938)
+[iter] jev-1.14 ledgar bank: 10/300 scored, 0.19s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 20/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 30/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 40/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 50/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 60/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 70/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 80/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 90/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 100/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 110/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 120/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 130/300 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar bank: 140/300 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 150/300 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 160/300 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 170/300 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 180/300 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 190/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 200/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 210/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 220/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 230/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 240/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 250/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 260/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 270/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 280/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 290/300 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar bank: 300/300 scored, 0.17s/query, ETA 0 min
+jev-1.14 ledgar: 300 paid calls, 0 cache hits, $0.0269 spent (cap $2.9381) | all-time API spend $2.0755
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== bank ledgar openai-decisions (budget left $2.911)
+[iter] openai-decisions ledgar bank: 10/300 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 20/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 30/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 40/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 50/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 60/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 70/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 80/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 90/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 100/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 110/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 120/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 130/300 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 140/300 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 150/300 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 160/300 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 170/300 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar bank: 180/300 scored, 0.25s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 190/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 200/300 scored, 0.25s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 210/300 scored, 0.25s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 220/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 230/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 240/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 250/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 260/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 270/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 280/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 290/300 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar bank: 300/300 scored, 0.24s/query, ETA 0 min
+openai-decisions ledgar: 300 paid calls, 0 cache hits, $0.0317 spent (cap $2.9112) | all-time API spend $2.1072
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== bank ledgar gemini-decision-1 (budget left $2.880)
+[iter] gemini-decision-1 ledgar bank: 10/300 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 20/300 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 30/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 40/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 50/300 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 60/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 70/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 80/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 90/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 100/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 110/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 120/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 130/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 140/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 150/300 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 160/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 170/300 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 180/300 scored, 0.26s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar bank: 190/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 200/300 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 210/300 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 220/300 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 230/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 240/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 250/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 260/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 270/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 280/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 290/300 scored, 0.26s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar bank: 300/300 scored, 0.26s/query, ETA 0 min
+gemini-decision-1 ledgar: 300 paid calls, 0 cache hits, $0.0364 spent (cap $2.8795) | all-time API spend $2.1436
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+pilot spend so far $0.1569 of $3.00
+
+=== extend ledgar jev-1.14 (budget left $2.843)
+[iter] jev-1.14 ledgar dev: 210/600 scored, 0.19s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 220/600 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 230/600 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 240/600 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 250/600 scored, 0.18s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 260/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 270/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 280/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 290/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 300/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 310/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 320/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 330/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 340/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 350/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 360/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 370/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 380/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 390/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 400/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 410/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 420/600 scored, 0.17s/query, ETA 1 min
+[iter] jev-1.14 ledgar dev: 430/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 440/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 450/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 460/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 470/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 480/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 490/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 500/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 510/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 520/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 530/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 540/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 550/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 560/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 570/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 580/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 590/600 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar dev: 600/600 scored, 0.17s/query, ETA 0 min
+jev-1.14 ledgar: 400 paid calls, 0 cache hits, $0.0357 spent (cap $2.8431) | all-time API spend $2.1793
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}
+
+=== extend ledgar openai-decisions (budget left $2.807)
+[iter] openai-decisions ledgar dev: 210/600 scored, 0.28s/query, ETA 2 min
+[iter] openai-decisions ledgar dev: 220/600 scored, 0.26s/query, ETA 2 min
+[iter] openai-decisions ledgar dev: 230/600 scored, 0.25s/query, ETA 2 min
+[iter] openai-decisions ledgar dev: 240/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 250/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 260/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 270/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 280/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 290/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 300/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 310/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 320/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 330/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 340/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 350/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 360/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 370/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 380/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 390/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 400/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 410/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 420/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 430/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 440/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 450/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 460/600 scored, 0.25s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 470/600 scored, 0.24s/query, ETA 1 min
+[iter] openai-decisions ledgar dev: 480/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 490/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 500/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 510/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 520/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 530/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 540/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 550/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 560/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 570/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 580/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 590/600 scored, 0.24s/query, ETA 0 min
+[iter] openai-decisions ledgar dev: 600/600 scored, 0.24s/query, ETA 0 min
+openai-decisions ledgar: 400 paid calls, 0 cache hits, $0.0418 spent (cap $2.8075) | all-time API spend $2.2211
+{"model": "openai-decisions", "revision": "gpt-6-luna", "T": 1.0}
+
+=== extend ledgar gemini-decision-1 (budget left $2.766)
+[iter] gemini-decision-1 ledgar dev: 210/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 220/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 230/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 240/600 scored, 0.30s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 250/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 260/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 270/600 scored, 0.29s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 280/600 scored, 0.28s/query, ETA 2 min
+[iter] gemini-decision-1 ledgar dev: 290/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 300/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 310/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 320/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 330/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 340/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 350/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 360/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 370/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 380/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 390/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 400/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 410/600 scored, 0.28s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 420/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 430/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 440/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 450/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 460/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 470/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 480/600 scored, 0.27s/query, ETA 1 min
+[iter] gemini-decision-1 ledgar dev: 490/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 500/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 510/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 520/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 530/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 540/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 550/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 560/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 570/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 580/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 590/600 scored, 0.27s/query, ETA 0 min
+[iter] gemini-decision-1 ledgar dev: 600/600 scored, 0.27s/query, ETA 0 min
+gemini-decision-1 ledgar: 400 paid calls, 0 cache hits, $0.0481 spent (cap $2.7657) | all-time API spend $2.2692
+{"model": "gemini-decision-1", "revision": "gemini-decision-1", "T": 1.0}
+
+pilot spend so far $0.2825 of $3.00

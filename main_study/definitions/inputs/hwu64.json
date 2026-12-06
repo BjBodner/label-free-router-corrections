@@ -1,0 +1,518 @@
+{
+ "dataset": "hwu64",
+ "source": "3 training utterances per intent, seed 20261130; never test data",
+ "intents": {
+  "alarm_query": {
+   "rendered_name": "alarm query",
+   "train_examples": [
+    "review set alarms",
+    "what time is my wakeup alarm set for",
+    "do i have any alarms set for today"
+   ]
+  },
+  "alarm_remove": {
+   "rendered_name": "alarm remove",
+   "train_examples": [
+    "turn off the alarm",
+    "remove the alarm for tomorrow",
+    "remove my earliest alarm for tomorrow"
+   ]
+  },
+  "alarm_set": {
+   "rendered_name": "alarm set",
+   "train_examples": [
+    "set an alarm for ten o'clock tomorrow morning",
+    "set alarm for twelve weeks from today at eight am",
+    "schedule an alarm to wake me up after three hours"
+   ]
+  },
+  "audio_volume_down": {
+   "rendered_name": "audio volume down",
+   "train_examples": [
+    "lower the volume of the speakers",
+    "lower the speakers",
+    "cut down the volume"
+   ]
+  },
+  "audio_volume_mute": {
+   "rendered_name": "audio volume mute",
+   "train_examples": [
+    "set volume to zero",
+    "please stop for a bit",
+    "volume control"
+   ]
+  },
+  "audio_volume_up": {
+   "rendered_name": "audio volume up",
+   "train_examples": [
+    "can you turn it up a little",
+    "i need to hear the volume of the current music",
+    "turn up media volume"
+   ]
+  },
+  "calendar_query": {
+   "rendered_name": "calendar query",
+   "train_examples": [
+    "what is happening this weekend",
+    "show me my meetings this friday",
+    "do i have any thing going on at five"
+   ]
+  },
+  "calendar_remove": {
+   "rendered_name": "calendar remove",
+   "train_examples": [
+    "i need to cancel my rsvp for dinner this evening can you remove it on my calendar as well",
+    "can you delete the doctors appointment i had tuesday",
+    "destroy all events"
+   ]
+  },
+  "calendar_set": {
+   "rendered_name": "calendar set",
+   "train_examples": [
+    "add practice to calendar on feb four at king's park at two pm",
+    "set reminder for tennis game with peter on sunday at four pm",
+    "remind me of my appointment on the fifteenth"
+   ]
+  },
+  "cooking_recipe": {
+   "rendered_name": "cooking recipe",
+   "train_examples": [
+    "use google to show me how to cook",
+    "how to make cheesecake",
+    "how many teaspoons are in a cup"
+   ]
+  },
+  "datetime_convert": {
+   "rendered_name": "datetime convert",
+   "train_examples": [
+    "convert current time from ist to est",
+    "eight am in manila is what in new york",
+    "convert usa time in to indian time"
+   ]
+  },
+  "datetime_query": {
+   "rendered_name": "datetime query",
+   "train_examples": [
+    "what day is easter",
+    "date in new york",
+    "just let me know the current date today"
+   ]
+  },
+  "email_addcontact": {
+   "rendered_name": "email addcontact",
+   "train_examples": [
+    "add this email to my contacts",
+    "can you add a new email to my contacts",
+    "save this email in contact"
+   ]
+  },
+  "email_query": {
+   "rendered_name": "email query",
+   "train_examples": [
+    "do i have any mail",
+    "what were the first number of email subjects i got today",
+    "which new emails were received"
+   ]
+  },
+  "email_querycontact": {
+   "rendered_name": "email querycontact",
+   "train_examples": [
+    "what's john's home phone number",
+    "can you please give me john's email",
+    "who is the most frequently called person in my phone book"
+   ]
+  },
+  "email_sendemail": {
+   "rendered_name": "email sendemail",
+   "train_examples": [
+    "draft an email to kailey about work later",
+    "reach by mail to my family",
+    "compose a new email but i got a new address this time brandon at example dot com"
+   ]
+  },
+  "general_affirm": {
+   "rendered_name": "general affirm",
+   "train_examples": [
+    "it was wonderful.",
+    "yeap you've got my instructions correcly.",
+    "yeap fantastic response."
+   ]
+  },
+  "general_commandstop": {
+   "rendered_name": "general commandstop",
+   "train_examples": [
+    "that is all, just cancel it.",
+    "shut up.",
+    "please shut down."
+   ]
+  },
+  "general_confirm": {
+   "rendered_name": "general confirm",
+   "train_examples": [
+    "check and confirm last thing said please.",
+    "can you please confirm detail.",
+    "please can you check and confirm last thing i said."
+   ]
+  },
+  "general_dontcare": {
+   "rendered_name": "general dontcare",
+   "train_examples": [
+    "any one would be okay, olly.",
+    "any one will be fine.",
+    "it does not matter with me, olly."
+   ]
+  },
+  "general_explain": {
+   "rendered_name": "general explain",
+   "train_examples": [
+    "please elaborate once again to me.",
+    "will you rephrase me on what you've just said again please.",
+    "would you again rephrase me on your words please."
+   ]
+  },
+  "general_joke": {
+   "rendered_name": "general joke",
+   "train_examples": [
+    "tell a joke",
+    "send a giggle my way",
+    "i need a naughty joke not to naughty though"
+   ]
+  },
+  "general_negate": {
+   "rendered_name": "general negate",
+   "train_examples": [
+    "shit, i didn't ask for this.",
+    "please modify the wrong command.",
+    "i think you made some mistake, please check it."
+   ]
+  },
+  "general_praise": {
+   "rendered_name": "general praise",
+   "train_examples": [
+    "that's useful, musch appreciated, olly.",
+    "you did good job, thanks.",
+    "ah that is great one."
+   ]
+  },
+  "general_quirky": {
+   "rendered_name": "general quirky",
+   "train_examples": [
+    "are you human",
+    "what am i doing today",
+    "show me what i can do with fitness"
+   ]
+  },
+  "general_repeat": {
+   "rendered_name": "general repeat",
+   "train_examples": [
+    "i would like to hear your last the procedure said again.",
+    "tell me that one more time please.",
+    "say again."
+   ]
+  },
+  "iot_cleaning": {
+   "rendered_name": "iot cleaning",
+   "train_examples": [
+    "vacuum the living room in ten minutes",
+    "can you turn on the vacuum cleaner",
+    "switch on the vacuum cleaner"
+   ]
+  },
+  "iot_coffee": {
+   "rendered_name": "iot coffee",
+   "train_examples": [
+    "i want coffee",
+    "can you set my coffee machine to make me coffee at four pm time",
+    "i need a cup of coffee"
+   ]
+  },
+  "iot_hue_lightchange": {
+   "rendered_name": "iot hue lightchange",
+   "train_examples": [
+    "change the color of the lights in my house from white to yellow",
+    "please change the light to green",
+    "i would like the house lights to be pink"
+   ]
+  },
+  "iot_hue_lightdim": {
+   "rendered_name": "iot hue lightdim",
+   "train_examples": [
+    "dim lights in living room",
+    "show me the dim colour",
+    "can you turn down the lights by twenty percent"
+   ]
+  },
+  "iot_hue_lightoff": {
+   "rendered_name": "iot hue lightoff",
+   "train_examples": [
+    "turn off living room lights",
+    "close the light",
+    "no lights"
+   ]
+  },
+  "iot_hue_lighton": {
+   "rendered_name": "iot hue lighton",
+   "train_examples": [
+    "turn corner light on",
+    "please turn on my balcony lights",
+    "lights out"
+   ]
+  },
+  "iot_hue_lightup": {
+   "rendered_name": "iot hue lightup",
+   "train_examples": [
+    "pull up lights control",
+    "a little brighter thanks",
+    "turn up the lights in the living room"
+   ]
+  },
+  "iot_wemo_off": {
+   "rendered_name": "iot wemo off",
+   "train_examples": [
+    "off the plug",
+    "disable smart socket",
+    "disable my okug"
+   ]
+  },
+  "iot_wemo_on": {
+   "rendered_name": "iot wemo on",
+   "train_examples": [
+    "on mobile charger plug",
+    "turn on the wemo plug socket to plug in my dongle",
+    "turn on the wemo plug"
+   ]
+  },
+  "lists_createoradd": {
+   "rendered_name": "lists createoradd",
+   "train_examples": [
+    "prepare a new list",
+    "start a new shopping list",
+    "create appointment to list"
+   ]
+  },
+  "lists_query": {
+   "rendered_name": "lists query",
+   "train_examples": [
+    "what groups are listed in my contacts",
+    "what are listed",
+    "show me what lists are available"
+   ]
+  },
+  "lists_remove": {
+   "rendered_name": "lists remove",
+   "train_examples": [
+    "please remove sporty event from list",
+    "delete bread from shopping list",
+    "delete item four"
+   ]
+  },
+  "music_likeness": {
+   "rendered_name": "music likeness",
+   "train_examples": [
+    "my all time favorite song is something like this from chainsmokers",
+    "my favorite singer is shakira",
+    "rate five"
+   ]
+  },
+  "music_query": {
+   "rendered_name": "music query",
+   "train_examples": [
+    "what kind of music do you think i like",
+    "who sings this song",
+    "whats the name of the current song"
+   ]
+  },
+  "music_settings": {
+   "rendered_name": "music settings",
+   "train_examples": [
+    "put the current song on repeat",
+    "shuffle song",
+    "stop repeating this song"
+   ]
+  },
+  "news_query": {
+   "rendered_name": "news query",
+   "train_examples": [
+    "open news about bp oil",
+    "what's the news in politics on cnn",
+    "get news from bbc"
+   ]
+  },
+  "play_audiobook": {
+   "rendered_name": "play audiobook",
+   "train_examples": [
+    "continue with my audiobook please",
+    "resume harry potter book five",
+    "play this audiobook"
+   ]
+  },
+  "play_game": {
+   "rendered_name": "play game",
+   "train_examples": [
+    "start up bejeweled",
+    "can you find animal crossing",
+    "let's roll the dice"
+   ]
+  },
+  "play_music": {
+   "rendered_name": "play music",
+   "train_examples": [
+    "i want to listen arijit singh song once again",
+    "play country music",
+    "play my motivational playlist"
+   ]
+  },
+  "play_podcasts": {
+   "rendered_name": "play podcasts",
+   "train_examples": [
+    "i would like to listen to this mornings mike and mike podcast",
+    "plays the podcast from the beginning",
+    "go to the third episode of this podcast"
+   ]
+  },
+  "play_radio": {
+   "rendered_name": "play radio",
+   "train_examples": [
+    "i'd like to listen to my favorite morning show in the car on the way to work please",
+    "go to radio",
+    "eight hundred and eighty nine fm please"
+   ]
+  },
+  "qa_currency": {
+   "rendered_name": "qa currency",
+   "train_examples": [
+    "exchange u. s. d. to g. b. p.",
+    "what is the us dollar equivalent of one euro",
+    "currency exchange"
+   ]
+  },
+  "qa_definition": {
+   "rendered_name": "qa definition",
+   "train_examples": [
+    "how does merriam webster define ultra",
+    "look up the definition to ambulance",
+    "what is laptop"
+   ]
+  },
+  "qa_factoid": {
+   "rendered_name": "qa factoid",
+   "train_examples": [
+    "is it true the gym is seven miles away",
+    "birth date for movie star keanu reeves",
+    "what is the highest mountain in the world"
+   ]
+  },
+  "qa_maths": {
+   "rendered_name": "qa maths",
+   "train_examples": [
+    "how do i subtract four from two",
+    "what is the square of 4",
+    "how many times does fifty go into one million"
+   ]
+  },
+  "qa_stock": {
+   "rendered_name": "qa stock",
+   "train_examples": [
+    "what are the current stock prices for google",
+    "what's the price of ge right now",
+    "refer the stock price of hdfc"
+   ]
+  },
+  "recommendation_events": {
+   "rendered_name": "recommendation events",
+   "train_examples": [
+    "what can i do for fun under dollars around me",
+    "can you tell me what kind of show can i go tonight in miami",
+    "which book fair events are taking place next week in washington dc"
+   ]
+  },
+  "recommendation_locations": {
+   "rendered_name": "recommendation locations",
+   "train_examples": [
+    "find tacos near my home",
+    "i wish to go for cheap shopping is there any dollars shop nearby",
+    "find a shop that sells beer"
+   ]
+  },
+  "recommendation_movies": {
+   "rendered_name": "recommendation movies",
+   "train_examples": [
+    "what are the current movies playing in me area",
+    "can you tell me what movie has the best reviews",
+    "what movie theatres are in stephenville"
+   ]
+  },
+  "social_post": {
+   "rendered_name": "social post",
+   "train_examples": [
+    "tweet a complaint to amazon about late shipment",
+    "i need to submit a complaint",
+    "tweet a complaint to apple about my iphone seven"
+   ]
+  },
+  "social_query": {
+   "rendered_name": "social query",
+   "train_examples": [
+    "what did jeff post on the yard sale page",
+    "is there anything exciting on twitter today",
+    "please tell me latest video going viral on twitter for topic narendra modi"
+   ]
+  },
+  "takeaway_order": {
+   "rendered_name": "takeaway order",
+   "train_examples": [
+    "can i order takeaway from spanish place",
+    "it's time for junk food",
+    "place an order for two pizzas from dominoes"
+   ]
+  },
+  "takeaway_query": {
+   "rendered_name": "takeaway query",
+   "train_examples": [
+    "will they deliver to me",
+    "can i order olive garden to go",
+    "is mr pizza on skip the dishes"
+   ]
+  },
+  "transport_query": {
+   "rendered_name": "transport query",
+   "train_examples": [
+    "whats the travel time from here to dallas by train",
+    "when is the next train to b street",
+    "price of train ticket from delhi to mumbai"
+   ]
+  },
+  "transport_taxi": {
+   "rendered_name": "transport taxi",
+   "train_examples": [
+    "i need a taxi to pick me up at the house and take me downtown",
+    "i need a ride in an hour",
+    "can you call a taxi"
+   ]
+  },
+  "transport_ticket": {
+   "rendered_name": "transport ticket",
+   "train_examples": [
+    "get train ticket",
+    "could you make a train ticket for me",
+    "book me a train ride covering five destinations to see in new york"
+   ]
+  },
+  "transport_traffic": {
+   "rendered_name": "transport traffic",
+   "train_examples": [
+    "what about the new york city traffic",
+    "what is current traffic in ohio",
+    "is there is a high traffic"
+   ]
+  },
+  "weather_query": {
+   "rendered_name": "weather query",
+   "train_examples": [
+    "what is the weather update for tuesday",
+    "has the weather changed for wednesday at all",
+    "is it raining now"
+   ]
+  }
+ }
+}

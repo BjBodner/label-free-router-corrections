@@ -1,0 +1,820 @@
+{
+ "config": "configs\\dev2026_topic.yaml",
+ "config_sha256": "3859f26c48df80a331a13d9dada165a3cec7a92c0cf5448ffd80db217e49592f",
+ "run_sha256": "47a4e6a4602ca718ee6a64e4a3fc8028f2deecc949f03388a273a865475c71bc",
+ "encoder_specs": {
+  "embeddinggemma-2": {
+   "dtype": "float32",
+   "hf": "google/embeddinggemma-2",
+   "option_prefix": "title: none | text: ",
+   "query_prefix": "task: search result | query: ",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e"
+  },
+  "f2llm-v2-0.6b": {
+   "hf": "codefuse-ai/F2LLM-v2-0.6B",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf"
+  },
+  "f2llm-v2-1.7b": {
+   "hf": "codefuse-ai/F2LLM-v2-1.7B",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83"
+  },
+  "f2llm-v2-160m": {
+   "hf": "codefuse-ai/F2LLM-v2-160M",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f"
+  },
+  "f2llm-v2-330m": {
+   "hf": "codefuse-ai/F2LLM-v2-330M",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15"
+  },
+  "f2llm-v2-4b": {
+   "hf": "codefuse-ai/F2LLM-v2-4B",
+   "min_ram_gb": 24,
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427"
+  },
+  "f2llm-v2-80m": {
+   "hf": "codefuse-ai/F2LLM-v2-80M",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a"
+  },
+  "granite-r2-311m": {
+   "hf": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "option_prefix": "",
+   "query_prefix": "",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e"
+  },
+  "harrier-0.6b": {
+   "hf": "microsoft/harrier-oss-v1-0.6b",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee"
+  },
+  "qwen3-embed-0.6b": {
+   "hf": "Qwen/Qwen3-Embedding-0.6B",
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+  },
+  "qwen3-embed-4b": {
+   "gpu": true,
+   "hf": "Qwen/Qwen3-Embedding-4B",
+   "min_ram_gb": 24,
+   "option_prefix": "",
+   "query_prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b"
+  }
+ },
+ "git_commit": "2a7d517e422fd7a9b1aed8c2ed49cb4001df737b",
+ "split_sha256": {
+  "wos": "504c667548630a94587f3ed3876cf784813b5d7aadd40a2f3f716c7315978de7",
+  "ledgar": "7abf9df42f1ddd9098d88a54b33ee2af79e24dfeb7cd2026c4187e6e0d9c0afc"
+ },
+ "embeddings": [
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "query",
+   "prefix": "task: search result | query: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 768,
+   "created": "2026-12-04T20:23:58"
+  },
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "query",
+   "prefix": "task: search result | query: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 768,
+   "created": "2026-12-04T20:27:26"
+  },
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "option",
+   "prefix": "title: none | text: ",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 768,
+   "created": "2026-12-04T20:27:26"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:19:14"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 1024,
+   "created": "2026-12-04T20:27:21"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 1024,
+   "created": "2026-12-04T20:27:21"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2048,
+   "created": "2026-12-04T20:12:26"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 2048,
+   "created": "2026-12-04T20:15:50"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 2048,
+   "created": "2026-12-04T20:15:50"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 640,
+   "created": "2026-12-04T20:11:14"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 640,
+   "created": "2026-12-04T20:12:53"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 640,
+   "created": "2026-12-04T20:12:53"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 896,
+   "created": "2026-12-04T20:12:55"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 896,
+   "created": "2026-12-04T20:16:57"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 896,
+   "created": "2026-12-04T20:16:57"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2560,
+   "created": "2026-12-04T20:16:00"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 2560,
+   "created": "2026-12-04T20:24:27"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 2560,
+   "created": "2026-12-04T20:24:27"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 320,
+   "created": "2026-12-04T20:10:55"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 320,
+   "created": "2026-12-04T20:12:09"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 320,
+   "created": "2026-12-04T20:12:09"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "query",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 768,
+   "created": "2026-12-04T20:11:43"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "query",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 768,
+   "created": "2026-12-04T20:13:49"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 768,
+   "created": "2026-12-04T20:13:50"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:21:53"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 1024,
+   "created": "2026-12-04T20:29:57"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 1024,
+   "created": "2026-12-04T20:29:57"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:20:18"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 1024,
+   "created": "2026-12-04T20:28:14"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 1024,
+   "created": "2026-12-04T20:28:14"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2560,
+   "created": "2026-12-04T20:15:55"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 7048,
+   "dim": 2560,
+   "created": "2026-12-04T20:24:21"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 142,
+   "dim": 2560,
+   "created": "2026-12-04T20:24:21"
+  },
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "query",
+   "prefix": "task: search result | query: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 768,
+   "created": "2026-12-04T20:28:43"
+  },
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "query",
+   "prefix": "task: search result | query: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 768,
+   "created": "2026-12-04T20:30:54"
+  },
+  {
+   "encoder": "embeddinggemma-2",
+   "hf_id": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "role": "option",
+   "prefix": "title: none | text: ",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 768,
+   "created": "2026-12-04T20:30:54"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:30:20"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 1024,
+   "created": "2026-12-04T20:35:53"
+  },
+  {
+   "encoder": "f2llm-v2-0.6b",
+   "hf_id": "codefuse-ai/F2LLM-v2-0.6B",
+   "revision": "8786315a8711c242ee03ec67c74dd9ad0a61e2cf",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 1024,
+   "created": "2026-12-04T20:35:53"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2048,
+   "created": "2026-12-04T20:17:13"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 2048,
+   "created": "2026-12-04T20:19:38"
+  },
+  {
+   "encoder": "f2llm-v2-1.7b",
+   "hf_id": "codefuse-ai/F2LLM-v2-1.7B",
+   "revision": "c5650fe0573b810008b5fbf79f51ff9bfa1f2e83",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 2048,
+   "created": "2026-12-04T20:19:38"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 640,
+   "created": "2026-12-04T20:13:34"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 640,
+   "created": "2026-12-04T20:14:42"
+  },
+  {
+   "encoder": "f2llm-v2-160m",
+   "hf_id": "codefuse-ai/F2LLM-v2-160M",
+   "revision": "4ffe22c31406fc321b65a05b15563d38275ee51f",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 640,
+   "created": "2026-12-04T20:14:42"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 896,
+   "created": "2026-12-04T20:18:35"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 896,
+   "created": "2026-12-04T20:21:19"
+  },
+  {
+   "encoder": "f2llm-v2-330m",
+   "hf_id": "codefuse-ai/F2LLM-v2-330M",
+   "revision": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 896,
+   "created": "2026-12-04T20:21:19"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2560,
+   "created": "2026-12-04T20:27:37"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 2560,
+   "created": "2026-12-04T20:33:32"
+  },
+  {
+   "encoder": "f2llm-v2-4b",
+   "hf_id": "codefuse-ai/F2LLM-v2-4B",
+   "revision": "3e5652543fb453386a9bba24d82702da4f3a0427",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 2560,
+   "created": "2026-12-04T20:33:32"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 320,
+   "created": "2026-12-04T20:12:41"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 320,
+   "created": "2026-12-04T20:13:31"
+  },
+  {
+   "encoder": "f2llm-v2-80m",
+   "hf_id": "codefuse-ai/F2LLM-v2-80M",
+   "revision": "ad88d7a126711f1490cd4bad645dc9d3acc2af6a",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 320,
+   "created": "2026-12-04T20:13:31"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "query",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 768,
+   "created": "2026-12-04T20:14:44"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "query",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 768,
+   "created": "2026-12-04T20:16:04"
+  },
+  {
+   "encoder": "granite-r2-311m",
+   "hf_id": "ibm-granite/granite-embedding-311m-multilingual-r2",
+   "revision": "44399559930365213510b1ee2eb15ded83374f0e",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 768,
+   "created": "2026-12-04T20:16:05"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:33:00"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery: ",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 1024,
+   "created": "2026-12-04T20:38:31"
+  },
+  {
+   "encoder": "harrier-0.6b",
+   "hf_id": "microsoft/harrier-oss-v1-0.6b",
+   "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 1024,
+   "created": "2026-12-04T20:38:32"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 1024,
+   "created": "2026-12-04T20:31:07"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 1024,
+   "created": "2026-12-04T20:36:31"
+  },
+  {
+   "encoder": "qwen3-embed-0.6b",
+   "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 1024,
+   "created": "2026-12-04T20:36:31"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 5000,
+   "dim": 2560,
+   "created": "2026-12-04T20:27:36"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "query",
+   "prefix": "Instruct: Given a user request to an assistant, retrieve the intent that it expresses\nQuery:",
+   "dtype": "torch.float32",
+   "n": 10000,
+   "dim": 2560,
+   "created": "2026-12-04T20:33:31"
+  },
+  {
+   "encoder": "qwen3-embed-4b",
+   "hf_id": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "role": "option",
+   "prefix": "",
+   "dtype": "torch.float32",
+   "n": 100,
+   "dim": 2560,
+   "created": "2026-12-04T20:33:31"
+  }
+ ],
+ "finished": "2026-12-04T16:34:10",
+ "runtime_s": 2569.4,
+ "python": "3.12.10",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "sentence-transformers": "6.3.0"
+ }
+}

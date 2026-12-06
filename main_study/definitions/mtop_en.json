@@ -1,0 +1,459 @@
+{
+ "dataset": "mtop_en",
+ "status": "EXPLORATORY extension; frozen 2026-12-01 before any run on mtop_en (research_notes/extension/DESIGN.md section 8)",
+ "writer": "claude-sonnet-5-5 (Claude Code subagent), 2026-12-01; protocol in definitions/PROTOCOL.md (same writer instructions); input definitions/inputs/mtop_en.json (train utterances only); post-edits logged in definitions/PROTOCOL_EXTENSION.md",
+ "definitions": {
+  "ADD_TIME_TIMER": {
+   "short": "The user asks the assistant to extend a running or named timer by an extra amount of time.",
+   "long": "The user wants a countdown timer that is already set to be lengthened. Typical requests give an amount of seconds, minutes, or hours to add, and sometimes name the timer, such as one used for cooking or resting. The scope covers increasing the remaining duration of an existing timer by a stated amount."
+  },
+  "ADD_TO_PLAYLIST_MUSIC": {
+   "short": "The user asks the assistant to put the song that is playing into one of their saved music playlists.",
+   "long": "The user wants the current song saved into a playlist in a music app. Typical requests mention the playlist by name, possibly with the streaming service, while a track is playing. The scope covers appending a track to an existing playlist the user already owns."
+  },
+  "ANSWER_CALL": {
+   "short": "The user asks the assistant to accept an incoming phone call, possibly from a named person.",
+   "long": "The user wants an incoming phone or video call to be picked up on the device. Typical requests come while the phone is ringing or ask that calls from certain contacts be accepted automatically, sometimes with urgency. The scope covers accepting a ringing call, either now or for callers the user names."
+  },
+  "CANCEL_CALL": {
+   "short": "The user asks the assistant to abort a call that is being placed before it connects.",
+   "long": "The user wants an outgoing call that has just been started to be called off. Typical requests come right after a wrong contact or number was dialed, and the user wants the attempt dropped. The scope covers calling off a call attempt that has not yet been answered by the other party."
+  },
+  "CANCEL_MESSAGE": {
+   "short": "The user asks the assistant to stop a text or video message from being sent to a recipient.",
+   "long": "The user wants a message that is being composed or is about to go out to be abandoned. Typical requests come after dictating a message, when the user changes their mind or names the person who should not get it. The scope covers discarding or halting an outgoing message of any type, such as text or video."
+  },
+  "CREATE_ALARM": {
+   "short": "The user asks the assistant to set a new alarm for a given clock time, delay, or recurring schedule.",
+   "long": "The user wants a new alarm that rings at a chosen moment. Typical requests give a time of day, a number of minutes from now, or a repeating pattern such as certain weekdays over a period of weeks or months. The scope covers creating one-time or recurring alarms with the timing the user provides."
+  },
+  "CREATE_CALL": {
+   "short": "The user asks the assistant to place a phone or video call to a named person, relative, or group.",
+   "long": "The user wants a call started to a contact. Typical requests name the person directly or describe them through a relationship, such as a family member of a contact, or ask to ring a group. The scope covers dialing a contact or group through the default or named calling service."
+  },
+  "CREATE_PLAYLIST_MUSIC": {
+   "short": "The user asks the assistant to make a new playlist or radio station, usually with a chosen name or artist.",
+   "long": "The user wants a fresh collection of songs to be set up in a music app. Typical requests supply a title for the playlist or name an artist to build it around. The scope covers starting a new playlist or station, optionally with a name or theme, before songs are added. A request may be as short as naming an artist for the new list."
+  },
+  "CREATE_REMINDER": {
+   "short": "The user asks the assistant to create a reminder about something at a particular date, time, or duration.",
+   "long": "The user wants to be reminded later about an appointment, task, or event. Typical requests say what to remember and when, such as a calendar date, a time tomorrow, or a short countdown. The scope covers adding a new reminder with its subject and timing as given by the user."
+  },
+  "CREATE_TIMER": {
+   "short": "The user asks the assistant to start a new countdown timer of a specified length.",
+   "long": "The user wants a timer started so that a signal sounds when the set time has passed. Typical requests state a number of seconds, minutes, or hours, or simply ask to begin timing right away. The scope covers creating and starting a fresh timer with a length the user gives."
+  },
+  "DELETE_ALARM": {
+   "short": "The user asks the assistant to delete one or more existing alarms from the device.",
+   "long": "The user wants alarms that are already set to be removed. Typical requests refer to an alarm by its day, name, or preset status, or ask to clear every alarm at once. The scope covers deleting a single alarm or all alarms so they are no longer stored."
+  },
+  "DELETE_PLAYLIST_MUSIC": {
+   "short": "The user asks the assistant to delete a saved music playlist, often identified by its name or artist.",
+   "long": "The user wants a playlist the user owns to be erased from the music library. Typical requests name the list directly, call it old, or mention the artist it is built around. The scope covers permanently dropping an entire playlist along with its contents."
+  },
+  "DELETE_REMINDER": {
+   "short": "The user asks the assistant to delete or switch off one or more existing reminders.",
+   "long": "The user wants reminders that were set earlier to be taken away. Typical requests describe the reminder by its subject or by the period it falls in, or ask to clear everything for a week. The scope covers removing a particular reminder or a whole group of reminders."
+  },
+  "DELETE_TIMER": {
+   "short": "The user asks the assistant to cancel or delete a running or saved timer, or all timers.",
+   "long": "The user wants timers that exist on the device to be cleared. Typical requests name a timer, such as one for eggs, or ask to wipe every timer at once. The scope covers cancelling one named timer or all timers together."
+  },
+  "DISLIKE_MUSIC": {
+   "short": "The user asks the assistant to register a negative rating for the song that is currently playing.",
+   "long": "The user wants to give the current track a thumbs down. Typical requests tell the assistant to mark the music with disapproval while listening. The scope covers recording dislike feedback for a song so the service can learn the user's taste."
+  },
+  "DISPREFER": {
+   "short": "The user states that they do not want or do not care for certain kinds of events or activities.",
+   "long": "The user wants to tell the assistant about topics or event types they dislike. Typical requests describe a category, such as a sport or an interest, they would rather avoid. The scope covers saving negative preferences about categories, so that future event suggestions can avoid them."
+  },
+  "END_CALL": {
+   "short": "The user asks the assistant to finish the call in progress and hang up.",
+   "long": "The user wants the current phone or video call to be terminated. Typical requests ask to hang up quickly, for example to avoid extra charges, or simply say to end the conversation. The scope covers disconnecting an active call that has already been connected."
+  },
+  "FAST_FORWARD_MUSIC": {
+   "short": "The user asks the assistant to move ahead within the song that is currently playing.",
+   "long": "The user wants the song that is playing to jump ahead. Typical requests ask to fast forward the current track, or to skip to a spot partway through it, such as around the halfway point. The scope covers moving the playback position later within the same track, while the song keeps playing from the new place."
+  },
+  "FOLLOW_MUSIC": {
+   "short": "The user asks the assistant to follow a musician or music account on their streaming service.",
+   "long": "The user wants to subscribe to an artist's updates. Typical requests give the name of an artist, band, or profile to be followed. The scope covers following a named music artist or profile within a music app. Users usually say this when they enjoy a performer and want new releases from that act to show up in their library."
+  },
+  "GET_AGE": {
+   "short": "The user asks the assistant how old a named person is.",
+   "long": "The user wants to learn the age of someone they know or have heard of. Typical requests ask how old a person is, or check whether the person has reached a particular age. The scope covers answering questions about a person's age or how young they are."
+  },
+  "GET_AIRQUALITY": {
+   "short": "The user asks the assistant about air conditions such as pollen, dew point, or other atmospheric quality measures.",
+   "long": "The user wants information on the quality of the air outdoors. Typical requests ask about pollen levels, whether it is a bad allergy day, or related humidity measures for the day. The scope covers reporting air quality and allergen conditions for a place and time."
+  },
+  "GET_ALARM": {
+   "short": "The user asks the assistant to show or tell them the alarms that are currently set.",
+   "long": "The user wants a list of the alarms stored on the device. Typical requests ask to see all alarm times or request them in a casual way. The scope covers looking up existing alarms for viewing only, with no change to any of them."
+  },
+  "GET_ATTENDEE_EVENT": {
+   "short": "The user asks the assistant which friends or contacts are attending, or have responded to, a named event.",
+   "long": "The user wants the guest list of an event, especially the people they know. Typical requests ask who is going to a festival or whether friends have confirmed attendance. The scope covers finding out which contacts are coming to a specific event."
+  },
+  "GET_AVAILABILITY": {
+   "short": "The user asks the assistant which of their contacts are online or available at the moment.",
+   "long": "The user wants to know who among their friends is currently reachable. Typical requests ask whether anyone they know is online or request a list of active contacts. The scope covers reporting the online or availability status of the user's contacts."
+  },
+  "GET_CALL": {
+   "short": "The user asks the assistant to show calls they received or missed, often within a given time period.",
+   "long": "The user wants a record of recent incoming calls. Typical requests ask whether anyone called, or request all calls missed on a certain day. The scope covers looking up the call history, especially missed calls, over a period. People often ask this after being away from the phone, wanting to know whether they missed anything important."
+  },
+  "GET_CALL_CONTACT": {
+   "short": "The user asks the assistant who called them or whom they called during a specific time.",
+   "long": "The user wants the identity of a caller or of the people they phoned. Typical requests ask who rang at a certain hour, who is calling right now, or whom they contacted during the week. The scope covers finding the contact names tied to calls in the history."
+  },
+  "GET_CALL_TIME": {
+   "short": "The user asks the assistant when a particular person last called or video called them.",
+   "long": "The user wants the time of a call from a named contact. Typical requests ask when or at what time a person phoned, including video calls from relatives. The scope covers reporting the date or hour of an earlier call from one contact."
+  },
+  "GET_CATEGORY_EVENT": {
+   "short": "The user asks the assistant what category or type a named event belongs to.",
+   "long": "The user wants to learn the genre or kind of a particular event. Typical requests name an event and ask what sort of event it is. The scope covers reporting the type or category of a named event. People ask this when an event title does not reveal its nature, for instance a festival or show with an unusual name."
+  },
+  "GET_CONTACT": {
+   "short": "The user asks the assistant to find or identify a person in their contacts using some detail about them.",
+   "long": "The user wants to locate a person among their acquaintances. Typical requests ask who lives in a certain city, whether a person has a relative, or how to find a friend from a particular country. The scope covers searching the contacts and personal network by an attribute or relationship."
+  },
+  "GET_CONTACT_METHOD": {
+   "short": "The user asks the assistant for a contact detail of a person, such as a phone number or email address.",
+   "long": "The user wants the means of reaching a named person. Typical requests ask for someone's number, email, or other contact detail. The scope covers retrieving a stored phone number, email address, or similar detail for a contact. The user typically needs the detail in order to reach the person in some other way."
+  },
+  "GET_DATE_TIME_EVENT": {
+   "short": "The user asks the assistant when a specific event starts or what time it takes place.",
+   "long": "The user wants the start time or date of an event. Typical requests name an event or describe a concert in a city and ask for its starting time. The scope covers answering when a named or described event happens."
+  },
+  "GET_DETAILS_NEWS": {
+   "short": "The user asks the assistant for more detailed information about a particular news item or broadcast.",
+   "long": "The user wants a fuller report on a specific story. Typical requests name an incident, ask for details of a television show episode, or request more on a recent news item. The scope covers providing or reading out in-depth information on one identified news story."
+  },
+  "GET_EDUCATION_DEGREE": {
+   "short": "The user asks the assistant what degree a person earned or whether a person completed school or college.",
+   "long": "The user wants information about the academic qualifications of a person. Typical requests ask what degree someone received at a university, or whether they finished their studies. The scope covers reporting the degree or completion of study for a named person."
+  },
+  "GET_EDUCATION_TIME": {
+   "short": "The user asks the assistant when a person began or how long they attended a school or university.",
+   "long": "The user wants the period during which someone studied. Typical requests ask about the start date, the length of attendance, or the years at a named institution. The scope covers giving dates or durations of a person's time in education."
+  },
+  "GET_EMPLOYER": {
+   "short": "The user asks the assistant which company a person works for, or whether they work for a named company.",
+   "long": "The user wants the employer of a person they know or have heard of. Typical requests ask for the company name or confirm whether someone is employed by a particular firm. The scope covers reporting the organization that employs a named person."
+  },
+  "GET_EMPLOYMENT_TIME": {
+   "short": "The user asks the assistant how long, or in which years, a person held a job or office.",
+   "long": "The user wants the duration or years of someone's employment. Typical requests ask how many years a person has worked at a firm or which years they held an office. The scope covers answering questions about the length or period of a person's employment. The person may be a friend, a coworker, or a public figure."
+  },
+  "GET_EVENT": {
+   "short": "The user asks the assistant to find events happening in a place or time, or ones popular with friends.",
+   "long": "The user wants suggestions of things to attend. Typical requests ask what is going on tonight in a city, the top activities in the coming week, or events their friends like. The scope covers searching for events by location, date, or popularity."
+  },
+  "GET_GENDER": {
+   "short": "The user asks the assistant whether a named person is male or female.",
+   "long": "The user wants the gender of someone they mention. Typical requests phrase a question asking if a person is a boy or girl. The scope covers answering simple questions about a person's gender. The question is usually short and mentions only a first name, and the answer is a simple statement about the person."
+  },
+  "GET_GROUP": {
+   "short": "The user asks the assistant which group or community a named person belongs to.",
+   "long": "The user wants to learn about a person's membership in a group. Typical requests name a person and ask which small group, perhaps in a given town, they are part of. The scope covers reporting group membership of a person."
+  },
+  "GET_INFO_CONTACT": {
+   "short": "The user asks the assistant for general information about a person or a contact's relative.",
+   "long": "The user wants a profile or background on someone. Typical requests ask who a well-known person is, or ask for more about a friend's partner or family member. The scope covers retrieving general descriptive information about a named person. The person may be famous or personal, and the user generally wants a brief description or background."
+  },
+  "GET_INFO_RECIPES": {
+   "short": "The user asks the assistant a specific question about a cooking step, timing, or nutrition, while preparing food.",
+   "long": "The user wants an answer about how to carry out or measure part of a recipe. Typical requests ask about the order of steps, how long a dish needs to set, or the nutrient content of an ingredient. The scope covers answering detailed questions about preparing food and its properties."
+  },
+  "GET_JOB": {
+   "short": "The user asks the assistant what a person does for work or what their occupation is.",
+   "long": "The user wants the profession of a named person. Typical requests ask for someone's job, what they do for a living, or whether they hold a certain professional certification. The scope covers reporting the occupation or job title of a person."
+  },
+  "GET_LANGUAGE": {
+   "short": "The user asks the assistant which languages a particular person speaks.",
+   "long": "The user wants the spoken languages of a person. Typical requests name a public figure or acquaintance and ask what tongues they know. The scope covers answering questions about the languages a named person speaks. The person is often a public figure or someone the user knows, and the answer is a list of languages that person can speak."
+  },
+  "GET_LIFE_EVENT": {
+   "short": "The user asks the assistant whether a person has experienced a particular milestone, such as marriage, an award, or graduation.",
+   "long": "The user wants to confirm a major event in someone's life. Typical requests ask if a person is married, has won a prize, or finished a stage of schooling. The scope covers answering yes or no questions about a named person's life milestones."
+  },
+  "GET_LIFE_EVENT_TIME": {
+   "short": "The user asks the assistant in what year a person reached a life milestone such as a promotion.",
+   "long": "The user wants the date of an important event in a person's life. Typical requests ask which year a person graduated, got promoted, or started a career. The scope covers reporting the timing of a milestone in a named person's life. The milestone may be personal or professional, and the answer is a year or date."
+  },
+  "GET_LOCATION": {
+   "short": "The user asks the assistant where a person lives or is currently located.",
+   "long": "The user wants the residence or current place of a named person. Typical requests ask where a friend lives or where someone resides now. The scope covers reporting a person's home or current location. The question is typically short and names a friend or acquaintance, and the answer is a city, region, or address-level place."
+  },
+  "GET_LYRICS_MUSIC": {
+   "short": "The user asks the assistant to show the words of a song, often the one currently playing.",
+   "long": "The user wants the lyrics of a song. Typical requests ask to see the words of the track that is on or of a song they refer to. The scope covers finding and displaying the text of a song's lyrics."
+  },
+  "GET_MAJOR": {
+   "short": "The user asks the assistant what a person studied or specialized in at school or college.",
+   "long": "The user wants the field of study of a named person. Typical requests ask what someone got a degree in, what they went to school for, or what courses they took. The scope covers reporting the subject or major of a person's education."
+  },
+  "GET_MESSAGE": {
+   "short": "The user asks the assistant to find or show messages they received, possibly from a person or through an app.",
+   "long": "The user wants to look at incoming texts. Typical requests ask whether someone has written, or request texts from a contact through a named messaging app. The scope covers retrieving received messages, filtered by sender, date, or application."
+  },
+  "GET_MESSAGE_CONTACT": {
+   "short": "The user asks the assistant who sent them a message, or who messaged them in a certain way.",
+   "long": "The user wants the identity of a sender. Typical requests ask who just texted, who wrote through a given app, or who sent a greeting. The scope covers identifying the sender of messages the user has received. The user may be looking at a notification they do not recognize, and wants to know the name of the person behind it."
+  },
+  "GET_MUTUAL_FRIENDS": {
+   "short": "The user asks the assistant to find friends that they share with another person.",
+   "long": "The user wants the common contacts between the user and someone else. Typical requests name a person and ask for friends known to both, including the plural forms of names. The scope covers listing shared friends between the user and a named person."
+  },
+  "GET_RECIPES": {
+   "short": "The user asks the assistant how to prepare a particular dish or for a recipe.",
+   "long": "The user wants a recipe for a dish. Typical requests ask how to cook or bake something, sometimes with a dietary change such as leaving out an ingredient. The scope covers providing recipes and cooking instructions for a named food."
+  },
+  "GET_REMINDER": {
+   "short": "The user asks the assistant to show or tell them the reminders they have set, by topic or day.",
+   "long": "The user wants a list of the reminders that exist. Typical requests ask for reminders about a subject, such as taxes or health, or for those due today. The scope covers looking up existing reminders, narrowed by category or date. Phrasing varies from a polite request to a terse command."
+  },
+  "GET_REMINDER_AMOUNT": {
+   "short": "The user asks the assistant how many reminders they have, often within a period or involving someone.",
+   "long": "The user wants a count of their reminders. Typical requests ask for the number of reminders next week or those that include a named person. The scope covers reporting how many reminders match a period or participant. The answer is a number, and users often want it to judge how busy a period will be."
+  },
+  "GET_REMINDER_DATE_TIME": {
+   "short": "The user asks the assistant when one of their reminders is due.",
+   "long": "The user wants the date or time of a reminder. Typical requests ask for the time of the next reminder, or when the one for a given appointment or outing will happen. The scope covers reporting the scheduled time of a particular reminder."
+  },
+  "GET_REMINDER_LOCATION": {
+   "short": "The user asks the assistant where the event in one of their reminders takes place.",
+   "long": "The user wants the place linked to a reminder. Typical requests ask for the address of a meeting, where a party is, or where most reminders occur. The scope covers reporting the location attached to one or several reminders. The user often needs this before heading out to an appointment."
+  },
+  "GET_STORIES_NEWS": {
+   "short": "The user asks the assistant to read out news headlines or stories on a topic, place, or day.",
+   "long": "The user wants to hear the latest news. Typical requests ask for the morning headlines, local reports from yesterday, or coverage of a subject such as an election. The scope covers delivering news stories or headlines by topic, region, or time."
+  },
+  "GET_SUNRISE": {
+   "short": "The user asks the assistant what time the sun rises on a given day or place.",
+   "long": "The user wants the time of sunrise. Typical requests ask for tomorrow morning's sunrise or the time at a named location. The scope covers reporting sunrise times for a date and place. People often ask while planning an early outing, a run, or a photograph, and may give a place along with the day."
+  },
+  "GET_SUNSET": {
+   "short": "The user asks the assistant what time the sun sets on a given day.",
+   "long": "The user wants the time of sunset. Typical requests ask when sundown happens today, tomorrow, or on another date. The scope covers reporting sunset times for a date and place. People often ask while planning an evening outing, a walk, or a photograph, and may mention a place together with the day."
+  },
+  "GET_TIMER": {
+   "short": "The user asks the assistant how much time remains on a running timer.",
+   "long": "The user wants the remaining time on an active countdown. Typical requests ask how long is left, for example on the one for the oven, or how long until it goes off. The scope covers reporting the time left on a timer that is currently running."
+  },
+  "GET_TRACK_INFO_MUSIC": {
+   "short": "The user asks the assistant for facts about the song playing, such as its artist, featured performers, or price.",
+   "long": "The user wants information about the current track. Typical requests ask who sings it, who is featured, or what it costs to buy. The scope covers providing details about a song that is playing. These questions arise when a listener likes a track and wants to know more about it without searching elsewhere."
+  },
+  "GET_UNDERGRAD": {
+   "short": "The user asks the assistant which college or university a person attended for their first degree.",
+   "long": "The user wants the undergraduate institution of a person. Typical requests ask where a friend goes to college or which school was their first. The scope covers reporting the college a named person attended. The person is typically a friend, relative, or public figure, and the answer is the name of a college."
+  },
+  "GET_WEATHER": {
+   "short": "The user asks the assistant about weather conditions or forecasts, including rain, temperature, humidity, or climate facts.",
+   "long": "The user wants weather information. Typical requests ask whether rain is expected, how humid it gets, or what the typical rainfall is in a region. The scope covers answering questions about current, forecast, or typical weather for a place and time."
+  },
+  "HELP_REMINDER": {
+   "short": "The user asks the assistant how to perform an operation on their reminders, such as deleting or changing them.",
+   "long": "The user wants instructions on managing reminders. Typical requests ask how they can cancel, delete, or modify a reminder by hand. The scope covers explaining the steps for handling reminders, as a how-to question. The user wants guidance on how to do it, which a spoken explanation can supply."
+  },
+  "HOLD_CALL": {
+   "short": "The user asks the assistant to place the current call on hold, possibly for a stated number of seconds.",
+   "long": "The user wants the call in progress to be paused while it stays connected. Typical requests name the person on the line, mention a video call, or give a short holding period. The scope covers putting an active call on hold without ending it."
+  },
+  "IGNORE_CALL": {
+   "short": "The user asks the assistant to ignore or decline an incoming call, or calls from a named person.",
+   "long": "The user wants an incoming call to be dismissed. Typical requests say they do not want to take the current call or ask to disregard all calls from a contact. The scope covers declining or silencing incoming calls, either one call or those from particular callers."
+  },
+  "IS_TRUE_RECIPES": {
+   "short": "The user asks the assistant a yes or no question about a cooking step or an ingredient in a dish.",
+   "long": "The user wants confirmation about a cooking choice. Typical requests ask whether to boil first, whether to add an ingredient to a sauce, or whether a food contains dairy. The scope covers answering yes or no questions about cooking practice or ingredients. The answer is expected to confirm or reject the idea, with a short reason if useful."
+  },
+  "LIKE_MUSIC": {
+   "short": "The user asks the assistant to mark the song that is playing as liked or as a favorite.",
+   "long": "The user wants to give the current song a positive rating. Typical requests say they like the song, or ask for it to be saved as a favorite. The scope covers recording approval for a track so that it is marked as liked."
+  },
+  "LOOP_MUSIC": {
+   "short": "The user asks the assistant to keep repeating a single song continuously until told to stop.",
+   "long": "The user wants the current track to play continuously. Typical requests ask to keep the last song going, to put it on repeat, or to listen to it again and again. The scope covers turning on repeat for a single track so that it keeps replaying."
+  },
+  "MERGE_CALL": {
+   "short": "The user asks the assistant to combine another call with the call in progress into a conference.",
+   "long": "The user wants two calls to be joined together. Typical requests ask to merge a second call with the one they are on. The scope covers joining separate calls into one multi-party call. This applies when one call is active and another is waiting or on hold, and the user wants everyone to talk together."
+  },
+  "PAUSE_MUSIC": {
+   "short": "The user asks the assistant to pause the music or the current song, sometimes in a named app.",
+   "long": "The user wants playback to be temporarily stopped. Typical requests ask to pause what is playing, perhaps on a particular streaming service. The scope covers pausing audio playback so that it can be continued later. Users say this when interrupted by a conversation or a noise, and expect the track position to be kept until they continue."
+  },
+  "PAUSE_TIMER": {
+   "short": "The user asks the assistant to pause a running timer or stopwatch.",
+   "long": "The user wants a timer that is counting to be suspended. Typical requests ask to suspend the current timer, a stopwatch, or an activity timer. The scope covers pausing a timer without clearing it. Users say this when an interruption happens during cooking, exercise, or another activity, and want the elapsed time to stay as it is."
+  },
+  "PLAY_MEDIA": {
+   "short": "The user asks the assistant to find or play media, such as a performer or video content, by name.",
+   "long": "The user wants to find and watch or listen to something by a named person. Typical requests give an artist or public figure's name, possibly with a type such as covers. The scope covers finding media related to a named performer or subject and playing it."
+  },
+  "PLAY_MUSIC": {
+   "short": "The user asks the assistant to play music, an artist, a genre, an era, or a popular selection.",
+   "long": "The user wants music to be played. Typical requests ask for the most popular songs of a style, the top artist of a past year, or a named genre or period. The scope covers starting music playback chosen by genre, popularity, era, or name."
+  },
+  "PREFER": {
+   "short": "The user states that they like or want certain kinds of events or activities.",
+   "long": "The user wants to tell the assistant about topics they enjoy. Typical requests describe a category of events they favor, such as arts or entertainment. The scope covers saving positive preferences about categories, so future event suggestions can match them."
+  },
+  "PREVIOUS_TRACK_MUSIC": {
+   "short": "The user asks the assistant to go back and play the song that came before the current one.",
+   "long": "The user wants the earlier song to be played again. Typical requests ask to replay or repeat the last track that was heard. The scope covers returning playback to the preceding track in the queue or history. The wording may mention going back once or playing the earlier track again."
+  },
+  "QUESTION_MUSIC": {
+   "short": "The user asks the assistant a factual question about music, such as releases, track lists, or new albums.",
+   "long": "The user wants an answer about music. Typical requests ask which songs are on a chart, when a track came out, or whether an artist has new material. The scope covers answering general questions about songs, artists, and releases. Subjects range from a single band to a whole genre on a streaming service."
+  },
+  "QUESTION_NEWS": {
+   "short": "The user asks the assistant a factual question about current events, announcements, or results in the news.",
+   "long": "The user wants an answer about something that happened recently. Typical requests ask about lottery results, what an official body announced, or whether a celebrity event took place. The scope covers answering specific questions about recent news and public events."
+  },
+  "REMOVE_FROM_PLAYLIST_MUSIC": {
+   "short": "The user asks the assistant to stop playing an artist or song, or to take a track off a playlist.",
+   "long": "The user wants a track or performer to be excluded. Typical requests say never to play a certain singer anymore, or ban the current song. The scope covers excluding songs or artists from future playback or from a playlist. The wording is often a blunt instruction about what should never be heard."
+  },
+  "REPEAT_ALL_MUSIC": {
+   "short": "The user asks the assistant to turn on repeating of the whole music collection or queue.",
+   "long": "The user wants the full list of songs to keep cycling. Typical requests ask to switch the repeat setting for all songs on. The scope covers enabling repeat for the entire set of music being played. The setting applies to everything in the current queue, album, or playlist, so that playback begins again from the first song after the last one ends."
+  },
+  "REPEAT_ALL_OFF_MUSIC": {
+   "short": "The user asks the assistant to turn off repeating of all music so the queue ends normally.",
+   "long": "The user wants the whole-collection repeat setting to be disabled. Typical requests ask to switch that setting off or to stop the music from cycling. The scope covers disabling repeat for the complete queue of songs. After this setting is switched off, playback proceeds normally and stops once the final song of the queue, album, or playlist has finished."
+  },
+  "REPLAY_MUSIC": {
+   "short": "The user asks the assistant to play the current song again from the beginning.",
+   "long": "The user wants the song that is playing to be restarted. Typical requests ask to replay or repeat this track once. The scope covers restarting the current track from the start. Users say this right after hearing a song they enjoyed, and the request applies once to the track that is on now."
+  },
+  "RESTART_TIMER": {
+   "short": "The user asks the assistant to reset or restart a named or current timer to its original length.",
+   "long": "The user wants a timer to be run again from the start. Typical requests ask to reset the timer, or restart one that has a particular name. The scope covers setting a timer back to its starting value and running it again."
+  },
+  "RESUME_CALL": {
+   "short": "The user asks the assistant to return to a call that was on hold.",
+   "long": "The user wants to return to a call that was paused. Typical requests ask to be reconnected with a person, or to go back to the earlier conversation after dealing with something else. The scope covers continuing a call that is on hold, with the other party still waiting."
+  },
+  "RESUME_MUSIC": {
+   "short": "The user asks the assistant to continue playing the music that was paused.",
+   "long": "The user wants playback to carry on from where it stopped. Typical requests ask to resume the track, the song, or the music. The scope covers continuing paused audio from the same position. Users say this after an interruption, and the music should proceed from the same position in the same track or queue."
+  },
+  "RESUME_TIMER": {
+   "short": "The user asks the assistant to continue a timer or stopwatch that was paused.",
+   "long": "The user wants a paused timer to start counting again. Typical requests ask to resume a stopwatch or a named activity timer. The scope covers restarting the count of a timer from its paused value. Users say this after an interruption has ended, and the count should proceed from the time that was remaining."
+  },
+  "REWIND_MUSIC": {
+   "short": "The user asks the assistant to move backward within the song that is playing.",
+   "long": "The user wants playback to go back a little. Typical requests ask to rewind a number of seconds or to rewind the song. The scope covers moving the position earlier inside the current track. The step may be a stated number of seconds or a general move back, and the track keeps playing from the new position."
+  },
+  "SEND_MESSAGE": {
+   "short": "The user asks the assistant to compose and send a message, such as a text or video, to a person.",
+   "long": "The user wants the assistant to compose and deliver a message to someone. Typical requests name the recipient and dictate what to say, such as an invitation, a question, or a decision, or ask to dispatch a clip of themselves. The scope covers sending text and other messages to a named contact."
+  },
+  "SET_AVAILABLE": {
+   "short": "The user asks the assistant to set their status to available, or to display their availability.",
+   "long": "The user wants their status to show that they are free. Typical requests say they are free of commitments, or ask to change the availability setting to online. The scope covers marking the user as available and showing that status."
+  },
+  "SET_DEFAULT_PROVIDER_CALLING": {
+   "short": "The user asks the assistant to make a given app the default service for making calls.",
+   "long": "The user wants a preferred calling app to be selected. Typical requests name an app such as a messenger as the one to use for calls. The scope covers choosing the default provider used when placing calls. Users name an app, and later requests to ring people are expected to go through it without having to mention it again."
+  },
+  "SET_DEFAULT_PROVIDER_MUSIC": {
+   "short": "The user asks the assistant to make a given streaming service the default app for music.",
+   "long": "The user wants a preferred music application to be selected. Typical requests name a streaming service to be used whenever music is requested. The scope covers choosing the default provider used when playing music. Users name a service, and later requests for songs are expected to use it without having to mention it again."
+  },
+  "SET_RSVP_INTERESTED": {
+   "short": "The user asks the assistant to answer an event invitation with interested or maybe.",
+   "long": "The user wants to show that they might attend an event. Typical requests name an event and say they are interested, or set their status to maybe. The scope covers recording a tentative response to a named event. The event is usually named, or means the one just discussed."
+  },
+  "SET_RSVP_NO": {
+   "short": "The user asks the assistant to answer an event invitation by declining.",
+   "long": "The user wants to tell organizers they will not attend. Typical requests name an event and say they will skip it, or reply no. The scope covers recording a negative response to an event invitation. The event is usually named, or referred to as that event when it was just shown, and no further details are needed."
+  },
+  "SET_RSVP_YES": {
+   "short": "The user asks the assistant to answer an event invitation by accepting.",
+   "long": "The user wants to confirm that they will attend an event. Typical requests name an event and say they will be there, or reply yes. The scope covers recording an acceptance of an event invitation. The event is usually named, or referred to as that event when it was just shown, and no further details are needed."
+  },
+  "SET_UNAVAILABLE": {
+   "short": "The user asks the assistant to set their status to unavailable or busy, possibly for a specific person.",
+   "long": "The user wants their status to show that they cannot be reached. Typical requests ask to appear as busy, temporarily or to others. The scope covers marking the user as unavailable and showing that status. The status may last only for a while, or apply to a specific person."
+  },
+  "SHARE_EVENT": {
+   "short": "The user asks the assistant to send an event to another person so they can see it.",
+   "long": "The user wants an event to be passed to a contact. Typical requests name the event, or say this one, and give the recipient. The scope covers sharing a named or current event with a contact. The user normally wants the recipient to see details of the event."
+  },
+  "SILENCE_ALARM": {
+   "short": "The user asks the assistant to stop an alarm that is ringing right now.",
+   "long": "The user wants a sounding alarm to be quieted. Typical requests ask to turn the ringing off, plead for quiet, or say they want no more ringing. The scope covers switching off an alarm that is currently going off. The wording may be a polite request, a command, or a sleepy complaint."
+  },
+  "SKIP_TRACK_MUSIC": {
+   "short": "The user asks the assistant to skip to the next song, or to move across a number of tracks.",
+   "long": "The user wants playback to jump to another song. Typical requests ask to skip the song now or to go back by a given number of tracks. The scope covers moving the player to a different track in the queue."
+  },
+  "SNOOZE_ALARM": {
+   "short": "The user asks the assistant to delay a ringing alarm for a few minutes.",
+   "long": "The user wants a few more minutes before the alarm sounds again. Typical requests ask to nap a little longer or give a number of minutes. The scope covers postponing a ringing alarm briefly so it goes off again later."
+  },
+  "START_SHUFFLE_MUSIC": {
+   "short": "The user asks the assistant to play songs in random order, often by opening a named app and a collection.",
+   "long": "The user wants songs to be played in shuffled order. Typical requests name the streaming service and the album or playlist to be played in random order. The scope covers starting shuffle playback of a chosen collection. The same wording may also ask to begin playing a collection."
+  },
+  "STOP_MUSIC": {
+   "short": "The user asks the assistant to stop the music that is playing and end playback.",
+   "long": "The user wants current music playback ended. Typical requests ask to shut the music off, to make a named streaming app stop, or to cancel the song being played. The scope covers ending playback entirely, so that no track is active afterward, whichever service or source was playing."
+  },
+  "STOP_SHUFFLE_MUSIC": {
+   "short": "The user asks the assistant to turn off shuffle so songs play in their normal order.",
+   "long": "The user wants random ordering to be disabled. Typical requests ask to switch the random order off. The scope covers disabling shuffle mode for the music queue. After it takes effect, albums and playlists proceed song by song in their listed order, as at the start. Requests are brief and mention only the setting."
+  },
+  "SUBTRACT_TIME_TIMER": {
+   "short": "The user asks the assistant to reduce a running or named timer by an amount of time.",
+   "long": "The user wants time to be taken off a timer. Typical requests give a number of minutes to remove, sometimes naming the timer. The scope covers shortening an existing timer by a stated amount. The amount is typically stated in minutes, and the timer may be identified by its label, such as one for reading or cooking."
+  },
+  "SWITCH_CALL": {
+   "short": "The user asks the assistant to leave the current call and take another call, or change between calls.",
+   "long": "The user wants to move from one call to a different one. Typical requests say to drop this call and answer an incoming one, often from a family member. The scope covers changing which call is active, by ending or leaving the present one."
+  },
+  "UNLOOP_MUSIC": {
+   "short": "The user asks the assistant to stop a song from looping.",
+   "long": "The user wants single-track repetition to be disabled. Typical requests say enough with the repetition, or ask to turn it off. The scope covers turning off continuous repetition of the current song. The user has heard the same song repeat enough times, and wants the player to carry on to whatever comes after it."
+  },
+  "UPDATE_ALARM": {
+   "short": "The user asks the assistant to change an existing alarm to a new time.",
+   "long": "The user wants an alarm that is already set to be modified. Typical requests name the alarm or refer to it by its label and give the new time. The scope covers editing the time or details of a stored alarm."
+  },
+  "UPDATE_CALL": {
+   "short": "The user asks the assistant to add people to, or remove people from, a call in progress.",
+   "long": "The user wants the participants of a group call to be changed. Typical requests ask to bring in a relative or take a named person off the call. The scope covers changing who is on a call that is under way."
+  },
+  "UPDATE_METHOD_CALL": {
+   "short": "The user asks the assistant to change the current call between voice and video.",
+   "long": "The user wants the call type to be switched. Typical requests ask to make a voice call into a video call or the other way round. The scope covers changing the medium of an active call. This happens mid-call, when the user decides that seeing the other person, or only hearing them, would be better."
+  },
+  "UPDATE_REMINDER": {
+   "short": "The user asks the assistant to modify an existing reminder, such as making it recurring or adding a person.",
+   "long": "The user wants an existing reminder to be changed. Typical requests ask to update the timing window, make it repeat, or add someone to related reminders. The scope covers editing the general details of a saved reminder. The request may touch any aspect of the reminder other than a single narrow field."
+  },
+  "UPDATE_REMINDER_DATE_TIME": {
+   "short": "The user asks the assistant to move or change the date or time of an existing reminder.",
+   "long": "The user wants an existing reminder to occur at a different date or time. Typical requests identify the reminder by its subject and give a new day, hour, or part of the day, for example moving an event from one weekday to another or splitting it into early and late slots. The scope covers rescheduling a saved reminder only."
+  },
+  "UPDATE_REMINDER_LOCATION": {
+   "short": "The user asks the assistant to change the place attached to an existing reminder.",
+   "long": "The user wants a reminder's location edited. Typical requests ask to switch a dinner or brunch to a new town or to home. The scope covers changing the location stored with a reminder. The reminder is usually identified by its subject or day, and the new place may be a town, a venue, or the user's own residence."
+  },
+  "UPDATE_REMINDER_TODO": {
+   "short": "The user asks the assistant to add an item to a to-do or list-style reminder.",
+   "long": "The user wants something added to a reminder's list. Typical requests name items such as groceries to be included in a shopping reminder. The scope covers adding entries to the items of an existing reminder. The reminder is often a shopping or errand list, and the items to be included are spoken in the same sentence."
+  },
+  "UPDATE_TIMER": {
+   "short": "The user asks the assistant to change the length or setting of an existing timer.",
+   "long": "The user wants a timer adjusted. Typical requests give a new duration for a named timer or ask to halve it. The scope covers modifying the duration of a timer that already exists. The new setting may be an exact length or a relative change, and the timer may be named by the thing it is timing."
+  }
+ }
+}

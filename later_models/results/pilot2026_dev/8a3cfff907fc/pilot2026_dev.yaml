@@ -1,0 +1,27 @@
+# Exploratory: 2026 open embedders on CLINC150 *dev* (validation) split, same protocol as the
+# reproduced pilot (bare names, bank of 5,000 train utterances). Test is never encoded or scored.
+# BGE-large is the anchor to the Phase 0 reproduction. NNN and Sinkhorn join as exploratory rows.
+name: pilot2026_dev
+eval_part: dev
+seed: 20261119
+statistic_seed: 0
+bootstrap: 1000
+datasets: [clinc150]
+bank_size: 5000
+# EmbeddingGemma-2 runs on Colab instead: its sentence-transformers loader needs torchvision (not installed here).
+# Smallest models first so results arrive early on a shared CPU.
+encoders: [bge-large, granite-r2-311m, f2llm-v2-80m-d256, f2llm-v2-160m-d256, f2llm-v2-330m-d256,
+           f2llm-v2-0.6b-d256, f2llm-v2-0.6b, qwen3-embed-0.6b, harrier-0.6b]
+option_text: [name]
+K: [8, 32, 75, max]
+subsets_per_K: 30
+hub_top: 10
+baseline: raw
+corrections:
+  raw: {}
+  centring: {}
+  option_prior: {beta: 20}
+  csls: {k: 10}
+  inverted_softmax: {beta: 20}
+  nnn: {k: 16, alpha: 0.75}
+  sinkhorn: {tau: 0.05, iters: 50}

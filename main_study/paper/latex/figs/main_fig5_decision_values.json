@@ -1,0 +1,404 @@
+{
+  "_alt_text": "Two panels. (a) Dumbbell chart, one row per open decision model up to 4B parameters and dataset (6 datasets, dev split), of accuracy gain over raw: kNN smoothing alone gains 3.9 points on average and adding the label prior raises this to 5.2, up to about 16 points on WoS and LEDGAR; crosses mark EM prior estimation, which falls far below raw in most rows. (b) Forest plot of four test-split contrasts for three API decision models, each with its pre-registered prediction: on WoS, kNN smoothing with the prior beats raw with the prior and CSLS beats raw by about 2 points; on LEDGAR the first contrast lies inside the plus-or-minus 2 point equivalence band and CSLS loses about 6 points, all as predicted.",
+  "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
+  "a": {
+    "clinc150|Jeva-4B": {
+      "raw_acc": 94.53333333333333,
+      "gain_knn": 1.0666666666666629,
+      "gain_knn_prior": 1.0666666666666629,
+      "gain_em": -5.333333333333329,
+      "em_acc": 89.2,
+      "em_all_on_one_option": false
+    },
+    "clinc150|Kev-0.8B v1.0": {
+      "raw_acc": 67.56666666666666,
+      "gain_knn": 9.466666666666669,
+      "gain_knn_prior": 9.466666666666669,
+      "gain_em": -66.4,
+      "em_acc": 1.1666666666666599,
+      "em_all_on_one_option": false
+    },
+    "clinc150|Kev-4B v1.0": {
+      "raw_acc": 80.60000000000001,
+      "gain_knn": 6.933333333333323,
+      "gain_knn_prior": 6.933333333333323,
+      "gain_em": -79.93333333333335,
+      "em_acc": 0.6666666666666601,
+      "em_all_on_one_option": true
+    },
+    "clinc150|OpenJev-1.7B": {
+      "raw_acc": 75.63333333333333,
+      "gain_knn": 1.1666666666666714,
+      "gain_knn_prior": 1.1666666666666714,
+      "gain_em": -5.599999999999994,
+      "em_acc": 70.03333333333333,
+      "em_all_on_one_option": false
+    },
+    "banking77|Jeva-4B": {
+      "raw_acc": 93.89999999999999,
+      "gain_knn": 0.0,
+      "gain_knn_prior": -0.09999999999999432,
+      "gain_em": -1.6999999999999886,
+      "em_acc": 92.2,
+      "em_all_on_one_option": false
+    },
+    "banking77|Kev-0.8B v1.0": {
+      "raw_acc": 82.19999999999999,
+      "gain_knn": 0.9000000000000057,
+      "gain_knn_prior": 0.6000000000000085,
+      "gain_em": -10.499999999999986,
+      "em_acc": 71.7,
+      "em_all_on_one_option": false
+    },
+    "banking77|Kev-4B v1.0": {
+      "raw_acc": 83.8,
+      "gain_knn": 1.0999999999999943,
+      "gain_knn_prior": 1.4000000000000057,
+      "gain_em": -11.599999999999994,
+      "em_acc": 72.2,
+      "em_all_on_one_option": false
+    },
+    "banking77|OpenJev-1.7B": {
+      "raw_acc": 74.1,
+      "gain_knn": 1.1000000000000085,
+      "gain_knn_prior": 1.9000000000000057,
+      "gain_em": -2.799999999999997,
+      "em_acc": 71.3,
+      "em_all_on_one_option": false
+    },
+    "hwu64|Jeva-4B": {
+      "raw_acc": 85.78066914498142,
+      "gain_knn": 2.5092936802973895,
+      "gain_knn_prior": 2.230483271375462,
+      "gain_em": -3.624535315985142,
+      "em_acc": 82.15613382899627,
+      "em_all_on_one_option": false
+    },
+    "hwu64|Kev-0.8B v1.0": {
+      "raw_acc": 63.38289962825279,
+      "gain_knn": 4.832713754646846,
+      "gain_knn_prior": 5.483271375464682,
+      "gain_em": -61.61710037174721,
+      "em_acc": 1.76579925650557,
+      "em_all_on_one_option": true
+    },
+    "hwu64|Kev-4B v1.0": {
+      "raw_acc": 75.09293680297398,
+      "gain_knn": 4.089219330855016,
+      "gain_knn_prior": 4.832713754646846,
+      "gain_em": -73.3271375464684,
+      "em_acc": 1.76579925650557,
+      "em_all_on_one_option": true
+    },
+    "hwu64|OpenJev-1.7B": {
+      "raw_acc": 67.28624535315984,
+      "gain_knn": 1.8587360594795683,
+      "gain_knn_prior": 2.2304832713754763,
+      "gain_em": -0.9293680297397771,
+      "em_acc": 66.35687732342006,
+      "em_all_on_one_option": false
+    },
+    "massive_en|Jeva-4B": {
+      "raw_acc": 87.26020659124447,
+      "gain_knn": -0.8853910477127442,
+      "gain_knn_prior": 0.8362026561731426,
+      "gain_em": 0.19675356615837813,
+      "em_acc": 87.45696015740285,
+      "em_all_on_one_option": false
+    },
+    "massive_en|Kev-0.8B v1.0": {
+      "raw_acc": 63.40383669454008,
+      "gain_knn": 0.8362026561731497,
+      "gain_knn_prior": 4.574520413182491,
+      "gain_em": -33.89080177078209,
+      "em_acc": 29.513034923757992,
+      "em_all_on_one_option": false
+    },
+    "massive_en|Kev-4B v1.0": {
+      "raw_acc": 73.24151500245942,
+      "gain_knn": -1.9183472700442792,
+      "gain_knn_prior": 4.968027545499254,
+      "gain_em": -60.89522872602066,
+      "em_acc": 12.34628627643876,
+      "em_all_on_one_option": false
+    },
+    "massive_en|OpenJev-1.7B": {
+      "raw_acc": 64.48598130841121,
+      "gain_knn": -0.24594195769797977,
+      "gain_knn_prior": 3.639940973930152,
+      "gain_em": -3.6399409739301447,
+      "em_acc": 60.84604033448107,
+      "em_all_on_one_option": false
+    },
+    "wos|Jeva-4B": {
+      "raw_acc": 21.91003263800198,
+      "gain_knn": 11.224634596282108,
+      "gain_knn_prior": 10.387398893146027,
+      "gain_em": -20.70384560806017,
+      "em_acc": 1.20618702994181,
+      "em_all_on_one_option": false
+    },
+    "wos|Kev-0.8B v1.0": {
+      "raw_acc": 42.35845040442741,
+      "gain_knn": 8.287214417482623,
+      "gain_knn_prior": 8.670356179934736,
+      "gain_em": -34.32666382857954,
+      "em_acc": 8.03178657584787,
+      "em_all_on_one_option": false
+    },
+    "wos|Kev-4B v1.0": {
+      "raw_acc": 38.18646232439336,
+      "gain_knn": 13.381580814531006,
+      "gain_knn_prior": 13.353199943238252,
+      "gain_em": -35.8450404427416,
+      "em_acc": 2.34142188165176,
+      "em_all_on_one_option": false
+    },
+    "wos|OpenJev-1.7B": {
+      "raw_acc": 51.85185185185185,
+      "gain_knn": 3.235419327373357,
+      "gain_knn_prior": 4.257130693912302,
+      "gain_em": -20.845749964523907,
+      "em_acc": 31.00610188732794,
+      "em_all_on_one_option": false
+    },
+    "ledgar|Jeva-4B": {
+      "raw_acc": 30.39,
+      "gain_knn": 15.29,
+      "gain_knn_prior": 15.660000000000004,
+      "gain_em": -23.340000000000003,
+      "em_acc": 7.049999999999999,
+      "em_all_on_one_option": false
+    },
+    "ledgar|Kev-0.8B v1.0": {
+      "raw_acc": 55.44,
+      "gain_knn": 5.640000000000001,
+      "gain_knn_prior": 10.129999999999995,
+      "gain_em": -53.94,
+      "em_acc": 1.5,
+      "em_all_on_one_option": false
+    },
+    "ledgar|Kev-4B v1.0": {
+      "raw_acc": 61.650000000000006,
+      "gain_knn": 5.329999999999984,
+      "gain_knn_prior": 8.739999999999995,
+      "gain_em": -60.980000000000004,
+      "em_acc": 0.67,
+      "em_all_on_one_option": false
+    },
+    "ledgar|OpenJev-1.7B": {
+      "raw_acc": 64.32,
+      "gain_knn": -1.539999999999992,
+      "gain_knn_prior": 2.470000000000013,
+      "gain_em": -3.2199999999999918,
+      "em_acc": 61.1,
+      "em_all_on_one_option": false
+    },
+    "_summary": {
+      "n_rows": 24,
+      "mean_gain_knn": 3.902444487291641,
+      "mean_gain_knn_prior": 5.204044262717175,
+      "n_prior_adds": 15,
+      "max_gain_knn_prior": 15.660000000000004,
+      "n_em_below_axis": 13,
+      "n_em_acc_below_5pct": 8,
+      "n_em_all_on_one_option": 3,
+      "mean_gain_sinkhorn": 0.2927585238982635,
+      "mean_gain_sinkhorn_prior": 4.7316659923981215
+    }
+  },
+  "b": [
+    {
+      "ds": "WoS",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "pooled",
+      "diff": 2.203,
+      "lo": 1.202,
+      "hi": 3.138,
+      "clu_lo": 1.068,
+      "clu_hi": 3.27,
+      "supported": true,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "Jev",
+      "diff": 3.1,
+      "lo": 1.0,
+      "hi": 5.0,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "OpenAI",
+      "diff": 0.402,
+      "lo": -0.602,
+      "hi": 1.305,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "Gemini",
+      "diff": 3.1,
+      "lo": 1.5,
+      "hi": 4.7,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "CSLS vs raw",
+      "who": "pooled",
+      "diff": 2.303,
+      "lo": 1.101,
+      "hi": 3.472,
+      "clu_lo": 0.868,
+      "clu_hi": 3.742,
+      "supported": true,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "CSLS vs raw",
+      "who": "Jev",
+      "diff": 1.8,
+      "lo": -1.2,
+      "hi": 4.7,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "CSLS vs raw",
+      "who": "OpenAI",
+      "diff": 1.205,
+      "lo": 0.201,
+      "hi": 2.309,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "WoS",
+      "contrast": "CSLS vs raw",
+      "who": "Gemini",
+      "diff": 3.9,
+      "lo": 2.2,
+      "hi": 5.8,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted > 0"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "pooled",
+      "diff": 0.167,
+      "lo": -0.7,
+      "hi": 1.001,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": true,
+      "pred": "predicted \u00b12"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "Jev",
+      "diff": 0.5,
+      "lo": -1.0,
+      "hi": 2.1,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted \u00b12"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "OpenAI",
+      "diff": 0.5,
+      "lo": -0.5,
+      "hi": 1.502,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted \u00b12"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "kNN vs raw, both + prior",
+      "who": "Gemini",
+      "diff": -0.5,
+      "lo": -2.2,
+      "hi": 1.2,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted \u00b12"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "CSLS vs raw",
+      "who": "pooled",
+      "diff": -5.867,
+      "lo": -7.1,
+      "hi": -4.767,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": true,
+      "pred": "predicted < 0"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "CSLS vs raw",
+      "who": "Jev",
+      "diff": -14.1,
+      "lo": -16.7,
+      "hi": -11.698,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted < 0"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "CSLS vs raw",
+      "who": "OpenAI",
+      "diff": 0.2,
+      "lo": -1.1,
+      "hi": 1.7,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted < 0"
+    },
+    {
+      "ds": "LEDGAR",
+      "contrast": "CSLS vs raw",
+      "who": "Gemini",
+      "diff": -3.7,
+      "lo": -5.4,
+      "hi": -2.0,
+      "clu_lo": NaN,
+      "clu_hi": NaN,
+      "supported": null,
+      "pred": "predicted < 0"
+    }
+  ]
+}

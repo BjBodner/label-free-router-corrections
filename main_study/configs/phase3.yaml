@@ -1,0 +1,13 @@
+# Phase 3: fixes under deployment constraints. Frozen with the pre-registration (git tag prereg-v1).
+run_name: phase3
+datasets: [clinc150, banking77, hwu64, massive_en]
+encoders: [bge-small, bge-large, e5-large, gte-large, modernbert, openai-large, openai-small, gemini]
+option_text: name_def        # primary option text; K = K_max only
+bank_size: 5000              # static bank (online warm start, cold start), as in Phase 1
+bank_seed: 0
+corrections: [centring, whitening, option_prior, csls, inverted_softmax, sinkhorn, centring_inverted_softmax]
+pool_sizes: [100, 300, 1000, 3000, 10000]   # capped at the training pool (BANKING77 9,000; HWU64 8,048)
+pool_seeds: 5
+stream_seeds: 5
+cold_new_options: 10
+cold_seeds: 5

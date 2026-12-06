@@ -1,0 +1,496 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real bge-small raw] done
+[test clinc_real bge-small centring] done
+[test clinc_real bge-small centring_inverted_softmax] done
+[test clinc_real bge-small sinkhorn] done
+[test clinc_real bge-small x_knn_smooth] done
+[test clinc_real bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real bge-small] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real bge-large raw] done
+[test clinc_real bge-large centring] done
+[test clinc_real bge-large centring_inverted_softmax] done
+[test clinc_real bge-large sinkhorn] done
+[test clinc_real bge-large x_knn_smooth] done
+[test clinc_real bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real bge-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real e5-large raw] done
+[test clinc_real e5-large centring] done
+[test clinc_real e5-large centring_inverted_softmax] done
+[test clinc_real e5-large sinkhorn] done
+[test clinc_real e5-large x_knn_smooth] done
+[test clinc_real e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real e5-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real gte-large raw] done
+[test clinc_real gte-large centring] done
+[test clinc_real gte-large centring_inverted_softmax] done
+[test clinc_real gte-large sinkhorn] done
+[test clinc_real gte-large x_knn_smooth] done
+[test clinc_real gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real gte-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real modernbert raw] done
+[test clinc_real modernbert centring] done
+[test clinc_real modernbert centring_inverted_softmax] done
+[test clinc_real modernbert sinkhorn] done
+[test clinc_real modernbert x_knn_smooth] done
+[test clinc_real modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc_real modernbert] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout bge-small raw] done
+[test clinc150_holdout bge-small centring] done
+[test clinc150_holdout bge-small centring_inverted_softmax] done
+[test clinc150_holdout bge-small sinkhorn] done
+[test clinc150_holdout bge-small x_knn_smooth] done
+[test clinc150_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout bge-small] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout bge-large raw] done
+[test clinc150_holdout bge-large centring] done
+[test clinc150_holdout bge-large centring_inverted_softmax] done
+[test clinc150_holdout bge-large sinkhorn] done
+[test clinc150_holdout bge-large x_knn_smooth] done
+[test clinc150_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout bge-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout e5-large raw] done
+[test clinc150_holdout e5-large centring] done
+[test clinc150_holdout e5-large centring_inverted_softmax] done
+[test clinc150_holdout e5-large sinkhorn] done
+[test clinc150_holdout e5-large x_knn_smooth] done
+[test clinc150_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout e5-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout gte-large raw] done
+[test clinc150_holdout gte-large centring] done
+[test clinc150_holdout gte-large centring_inverted_softmax] done
+[test clinc150_holdout gte-large sinkhorn] done
+[test clinc150_holdout gte-large x_knn_smooth] done
+[test clinc150_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout gte-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout modernbert raw] done
+[test clinc150_holdout modernbert centring] done
+[test clinc150_holdout modernbert centring_inverted_softmax] done
+[test clinc150_holdout modernbert sinkhorn] done
+[test clinc150_holdout modernbert x_knn_smooth] done
+[test clinc150_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test clinc150_holdout modernbert] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout bge-small raw] done
+[test banking77_holdout bge-small centring] done
+[test banking77_holdout bge-small centring_inverted_softmax] done
+[test banking77_holdout bge-small sinkhorn] done
+[test banking77_holdout bge-small x_knn_smooth] done
+[test banking77_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout bge-small] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout bge-large raw] done
+[test banking77_holdout bge-large centring] done
+[test banking77_holdout bge-large centring_inverted_softmax] done
+[test banking77_holdout bge-large sinkhorn] done
+[test banking77_holdout bge-large x_knn_smooth] done
+[test banking77_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout bge-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout e5-large raw] done
+[test banking77_holdout e5-large centring] done
+[test banking77_holdout e5-large centring_inverted_softmax] done
+[test banking77_holdout e5-large sinkhorn] done
+[test banking77_holdout e5-large x_knn_smooth] done
+[test banking77_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout e5-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout gte-large raw] done
+[test banking77_holdout gte-large centring] done
+[test banking77_holdout gte-large centring_inverted_softmax] done
+[test banking77_holdout gte-large sinkhorn] done
+[test banking77_holdout gte-large x_knn_smooth] done
+[test banking77_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout gte-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout modernbert raw] done
+[test banking77_holdout modernbert centring] done
+[test banking77_holdout modernbert centring_inverted_softmax] done
+[test banking77_holdout modernbert sinkhorn] done
+[test banking77_holdout modernbert x_knn_smooth] done
+[test banking77_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test banking77_holdout modernbert] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout bge-small raw] done
+[test hwu64_holdout bge-small centring] done
+[test hwu64_holdout bge-small centring_inverted_softmax] done
+[test hwu64_holdout bge-small sinkhorn] done
+[test hwu64_holdout bge-small x_knn_smooth] done
+[test hwu64_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout bge-small] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout bge-large raw] done
+[test hwu64_holdout bge-large centring] done
+[test hwu64_holdout bge-large centring_inverted_softmax] done
+[test hwu64_holdout bge-large sinkhorn] done
+[test hwu64_holdout bge-large x_knn_smooth] done
+[test hwu64_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout bge-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout e5-large raw] done
+[test hwu64_holdout e5-large centring] done
+[test hwu64_holdout e5-large centring_inverted_softmax] done
+[test hwu64_holdout e5-large sinkhorn] done
+[test hwu64_holdout e5-large x_knn_smooth] done
+[test hwu64_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout e5-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout gte-large raw] done
+[test hwu64_holdout gte-large centring] done
+[test hwu64_holdout gte-large centring_inverted_softmax] done
+[test hwu64_holdout gte-large sinkhorn] done
+[test hwu64_holdout gte-large x_knn_smooth] done
+[test hwu64_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout gte-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout modernbert raw] done
+[test hwu64_holdout modernbert centring] done
+[test hwu64_holdout modernbert centring_inverted_softmax] done
+[test hwu64_holdout modernbert sinkhorn] done
+[test hwu64_holdout modernbert x_knn_smooth] done
+[test hwu64_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test hwu64_holdout modernbert] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout bge-small raw] done
+[test massive_en_holdout bge-small centring] done
+[test massive_en_holdout bge-small centring_inverted_softmax] done
+[test massive_en_holdout bge-small sinkhorn] done
+[test massive_en_holdout bge-small x_knn_smooth] done
+[test massive_en_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout bge-small] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout bge-large raw] done
+[test massive_en_holdout bge-large centring] done
+[test massive_en_holdout bge-large centring_inverted_softmax] done
+[test massive_en_holdout bge-large sinkhorn] done
+[test massive_en_holdout bge-large x_knn_smooth] done
+[test massive_en_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout bge-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout e5-large raw] done
+[test massive_en_holdout e5-large centring] done
+[test massive_en_holdout e5-large centring_inverted_softmax] done
+[test massive_en_holdout e5-large sinkhorn] done
+[test massive_en_holdout e5-large x_knn_smooth] done
+[test massive_en_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout e5-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout gte-large raw] done
+[test massive_en_holdout gte-large centring] done
+[test massive_en_holdout gte-large centring_inverted_softmax] done
+[test massive_en_holdout gte-large sinkhorn] done
+[test massive_en_holdout gte-large x_knn_smooth] done
+[test massive_en_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout gte-large] extra done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout modernbert raw] done
+[test massive_en_holdout modernbert centring] done
+[test massive_en_holdout modernbert centring_inverted_softmax] done
+[test massive_en_holdout modernbert sinkhorn] done
+[test massive_en_holdout modernbert x_knn_smooth] done
+[test massive_en_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[test massive_en_holdout modernbert] extra done
+           variant                      base mech pool_src  pool_n  acc_in  oos_auroc  op_oos_recall  op_acc_in  op_joint_acc  disc_oos_recall  disc_false_reject
+ banking77_holdout                  centring   M0        -       0  0.7687     0.8541         0.3290     0.7550        0.6720              NaN                NaN
+ banking77_holdout                  centring   M1        -       0  0.7687     0.7777         0.2300     0.7465        0.6459           0.0047             0.0002
+ banking77_holdout                  centring   M2      gen     100  0.7686     0.7810         0.2333     0.7448        0.6451           0.0037             0.0002
+ banking77_holdout                  centring   M3      gen     100  0.7687     0.5807         0.0777     0.7352        0.6071              NaN                NaN
+ banking77_holdout                  centring  M3p      gen     100  0.7687     0.5793         0.0780     0.7280        0.6014              NaN                NaN
+ banking77_holdout                  centring   M4        -       0  0.7687     0.8649         0.3233     0.7572        0.6727              NaN                NaN
+ banking77_holdout                  centring   M5      gen     100  0.7687     0.7670         0.1393     0.7498        0.6308              NaN                NaN
+ banking77_holdout                  centring   M6        -       0  0.7687     0.7444         0.1157     0.7464        0.6235              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M0        -       0  0.7816     0.8649         0.3233     0.7688        0.6820              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M1        -       0  0.7812     0.7868         0.2373     0.7597        0.6579           0.0173             0.0006
+ banking77_holdout centring_inverted_softmax   M2      gen     100  0.7815     0.7909         0.2527     0.7585        0.6599           0.0190             0.0010
+ banking77_holdout centring_inverted_softmax   M3      gen     100  0.7816     0.5807         0.0777     0.7481        0.6175              NaN                NaN
+ banking77_holdout centring_inverted_softmax  M3p      gen     100  0.7816     0.5793         0.0780     0.7410        0.6119              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M4        -       0  0.7816     0.8649         0.3233     0.7688        0.6820              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M5      gen     100  0.7816     0.7670         0.1393     0.7623        0.6409              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M6        -       0  0.7816     0.7444         0.1157     0.7590        0.6337              NaN                NaN
+ banking77_holdout                       raw   M0        -       0  0.7579     0.7981         0.2143     0.7340        0.6327              NaN                NaN
+ banking77_holdout                       raw   M1        -       0  0.7577     0.7368         0.2053     0.7290        0.6270           0.0010             0.0002
+ banking77_holdout                       raw   M2      gen     100  0.6812     0.7627         0.2280     0.6650        0.5799           0.2617             0.1313
+ banking77_holdout                       raw   M3      gen     100  0.7579     0.5807         0.0777     0.7258        0.5995              NaN                NaN
+ banking77_holdout                       raw  M3p      gen     100  0.7579     0.5793         0.0780     0.7179        0.5932              NaN                NaN
+ banking77_holdout                       raw   M4        -       0  0.7579     0.8649         0.3233     0.7479        0.6652              NaN                NaN
+ banking77_holdout                       raw   M5      gen     100  0.7579     0.7670         0.1393     0.7398        0.6228              NaN                NaN
+ banking77_holdout                       raw   M6        -       0  0.7579     0.7444         0.1157     0.7369        0.6158              NaN                NaN
+ banking77_holdout                  sinkhorn   M0        -       0  0.7857     0.8664         0.3147     0.7760        0.6862              NaN                NaN
+ banking77_holdout                  sinkhorn   M1        -       0  0.7842     0.7777         0.2090     0.7663        0.6577           0.0423             0.0031
+ banking77_holdout                  sinkhorn   M2      gen     100  0.7850     0.8103         0.2480     0.7688        0.6673           0.0347             0.0022
+ banking77_holdout                  sinkhorn   M3      gen     100  0.7857     0.5807         0.0777     0.7525        0.6210              NaN                NaN
+ banking77_holdout                  sinkhorn  M3p      gen     100  0.7857     0.5793         0.0780     0.7452        0.6152              NaN                NaN
+ banking77_holdout                  sinkhorn   M4        -       0  0.7857     0.8649         0.3233     0.7727        0.6851              NaN                NaN
+ banking77_holdout                  sinkhorn   M5      gen     100  0.7857     0.7670         0.1393     0.7665        0.6443              NaN                NaN
+ banking77_holdout                  sinkhorn   M6        -       0  0.7857     0.7444         0.1157     0.7633        0.6371              NaN                NaN
+ banking77_holdout              x_knn_smooth   M0        -       0  0.8063     0.8938         0.4023     0.7927        0.7167              NaN                NaN
+ banking77_holdout              x_knn_smooth   M1        -       0  0.8066     0.8268         0.3240     0.7819        0.6927           0.0100             0.0002
+ banking77_holdout              x_knn_smooth   M2      gen     100  0.8063     0.8301         0.3470     0.7802        0.6958           0.0120             0.0003
+ banking77_holdout              x_knn_smooth   M3      gen     100  0.8063     0.5807         0.0777     0.7702        0.6353              NaN                NaN
+ banking77_holdout              x_knn_smooth  M3p      gen     100  0.8063     0.5793         0.0780     0.7648        0.6310              NaN                NaN
+ banking77_holdout              x_knn_smooth   M4        -       0  0.8063     0.8649         0.3233     0.7879        0.6974              NaN                NaN
+ banking77_holdout              x_knn_smooth   M5      gen     100  0.8063     0.7670         0.1393     0.7824        0.6571              NaN                NaN
+ banking77_holdout              x_knn_smooth   M6        -       0  0.8063     0.7444         0.1157     0.7799        0.6505              NaN                NaN
+ banking77_holdout            x_proto_refine   M0        -       0  0.7790     0.8364         0.3020     0.7649        0.6747              NaN                NaN
+ banking77_holdout            x_proto_refine   M1        -       0  0.7788     0.6908         0.1947     0.7574        0.6478           0.0290             0.0014
+ banking77_holdout            x_proto_refine   M2      gen     100  0.7781     0.6985         0.2130     0.7498        0.6453           0.0343             0.0023
+ banking77_holdout            x_proto_refine   M3      gen     100  0.7790     0.5807         0.0777     0.7477        0.6172              NaN                NaN
+ banking77_holdout            x_proto_refine  M3p      gen     100  0.7790     0.5793         0.0780     0.7386        0.6099              NaN                NaN
+ banking77_holdout            x_proto_refine   M4        -       0  0.7790     0.8649         0.3233     0.7660        0.6797              NaN                NaN
+ banking77_holdout            x_proto_refine   M5      gen     100  0.7790     0.7670         0.1393     0.7615        0.6403              NaN                NaN
+ banking77_holdout            x_proto_refine   M6        -       0  0.7790     0.7444         0.1157     0.7580        0.6329              NaN                NaN
+  clinc150_holdout                  centring   M0        -       0  0.8431     0.8158         0.3229     0.8201        0.7207              NaN                NaN
+  clinc150_holdout                  centring   M1        -       0  0.8434     0.7603         0.2693     0.8164        0.7070           0.0124             0.0003
+  clinc150_holdout                  centring   M2      gen     100  0.8432     0.7657         0.2640     0.8164        0.7059           0.0060             0.0002
+  clinc150_holdout                  centring   M3      gen     100  0.8431     0.4881         0.0544     0.8104        0.6592              NaN                NaN
+  clinc150_holdout                  centring  M3p      gen     100  0.8431     0.4789         0.0538     0.7912        0.6437              NaN                NaN
+  clinc150_holdout                  centring   M4        -       0  0.8431     0.8376         0.3764     0.8234        0.7340              NaN                NaN
+  clinc150_holdout                  centring   M5      gen     100  0.8431     0.6914         0.1229     0.8181        0.6790              NaN                NaN
+  clinc150_holdout                  centring   M6        -       0  0.8431     0.6977         0.1318     0.8195        0.6820              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M0        -       0  0.8566     0.8376         0.3764     0.8322        0.7410              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M1        -       0  0.8564     0.7774         0.2807     0.8282        0.7187           0.0171             0.0016
+  clinc150_holdout centring_inverted_softmax   M2      gen     100  0.8564     0.7825         0.2851     0.8279        0.7194           0.0129             0.0013
+  clinc150_holdout centring_inverted_softmax   M3      gen     100  0.8566     0.4881         0.0544     0.8219        0.6684              NaN                NaN
+  clinc150_holdout centring_inverted_softmax  M3p      gen     100  0.8566     0.4789         0.0538     0.8046        0.6544              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M4        -       0  0.8566     0.8376         0.3764     0.8322        0.7410              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M5      gen     100  0.8566     0.6914         0.1229     0.8274        0.6865              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M6        -       0  0.8566     0.6977         0.1318     0.8285        0.6892              NaN                NaN
+  clinc150_holdout                       raw   M0        -       0  0.8262     0.7574         0.2093     0.8057        0.6864              NaN                NaN
+  clinc150_holdout                       raw   M1        -       0  0.8256     0.7443         0.2322     0.8043        0.6899           0.0180             0.0019
+  clinc150_holdout                       raw   M2      gen     100  0.7021     0.7646         0.2464     0.6977        0.6074           0.4107             0.1872
+  clinc150_holdout                       raw   M3      gen     100  0.8262     0.4881         0.0544     0.7984        0.6496              NaN                NaN
+  clinc150_holdout                       raw  M3p      gen     100  0.8262     0.4789         0.0538     0.7749        0.6307              NaN                NaN
+  clinc150_holdout                       raw   M4        -       0  0.8262     0.8376         0.3764     0.8121        0.7250              NaN                NaN
+  clinc150_holdout                       raw   M5      gen     100  0.8262     0.6914         0.1229     0.8068        0.6700              NaN                NaN
+  clinc150_holdout                       raw   M6        -       0  0.8262     0.6977         0.1318     0.8083        0.6730              NaN                NaN
+  clinc150_holdout                  sinkhorn   M0        -       0  0.8646     0.8519         0.4302     0.8379        0.7564              NaN                NaN
+  clinc150_holdout                  sinkhorn   M1        -       0  0.8639     0.7736         0.2500     0.8389        0.7211           0.0291             0.0028
+  clinc150_holdout                  sinkhorn   M2      gen     100  0.8641     0.7951         0.2880     0.8366        0.7269           0.0167             0.0012
+  clinc150_holdout                  sinkhorn   M3      gen     100  0.8646     0.4881         0.0544     0.8303        0.6751              NaN                NaN
+  clinc150_holdout                  sinkhorn  M3p      gen     100  0.8646     0.4789         0.0538     0.8117        0.6601              NaN                NaN
+  clinc150_holdout                  sinkhorn   M4        -       0  0.8646     0.8376         0.3764     0.8383        0.7459              NaN                NaN
+  clinc150_holdout                  sinkhorn   M5      gen     100  0.8646     0.6914         0.1229     0.8359        0.6933              NaN                NaN
+  clinc150_holdout                  sinkhorn   M6        -       0  0.8646     0.6977         0.1318     0.8368        0.6958              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M0        -       0  0.8749     0.8732         0.4773     0.8467        0.7728              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M1        -       0  0.8747     0.8146         0.3353     0.8423        0.7409           0.0182             0.0004
+  clinc150_holdout              x_knn_smooth   M2      gen     100  0.8747     0.8206         0.3591     0.8408        0.7445           0.0104             0.0002
+  clinc150_holdout              x_knn_smooth   M3      gen     100  0.8749     0.4881         0.0544     0.8388        0.6820              NaN                NaN
+  clinc150_holdout              x_knn_smooth  M3p      gen     100  0.8749     0.4789         0.0538     0.8215        0.6680              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M4        -       0  0.8749     0.8376         0.3764     0.8434        0.7500              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M5      gen     100  0.8749     0.6914         0.1229     0.8437        0.6996              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M6        -       0  0.8749     0.6977         0.1318     0.8451        0.7024              NaN                NaN
+  clinc150_holdout            x_proto_refine   M0        -       0  0.8869     0.8122         0.3293     0.8538        0.7489              NaN                NaN
+  clinc150_holdout            x_proto_refine   M1        -       0  0.8868     0.7107         0.2349     0.8538        0.7300           0.0136             0.0011
+  clinc150_holdout            x_proto_refine   M2      gen     100  0.8868     0.7090         0.2211     0.8521        0.7259           0.0089             0.0009
+  clinc150_holdout            x_proto_refine   M3      gen     100  0.8869     0.4881         0.0544     0.8504        0.6912              NaN                NaN
+  clinc150_holdout            x_proto_refine  M3p      gen     100  0.8869     0.4789         0.0538     0.8335        0.6776              NaN                NaN
+  clinc150_holdout            x_proto_refine   M4        -       0  0.8869     0.8376         0.3764     0.8544        0.7588              NaN                NaN
+  clinc150_holdout            x_proto_refine   M5      gen     100  0.8869     0.6914         0.1229     0.8543        0.7080              NaN                NaN
+  clinc150_holdout            x_proto_refine   M6        -       0  0.8869     0.6977         0.1318     0.8548        0.7102              NaN                NaN
+        clinc_real                  centring   M0        -       0  0.8274     0.9358         0.6776     0.8032        0.7803              NaN                NaN
+        clinc_real                  centring   M1        -       0  0.8273     0.9072         0.5422     0.8022        0.7549           0.0064             0.0004
+        clinc_real                  centring   M2      gen     100  0.8273     0.9115         0.5664     0.8013        0.7586           0.0038             0.0001
+        clinc_real                  centring   M2     real     100  0.8271     0.9161         0.5844     0.8016        0.7621           0.0098             0.0003
+        clinc_real                  centring   M3      gen     100  0.8274     0.9670         0.8232     0.7976        0.8023              NaN                NaN
+        clinc_real                  centring   M3     real     100  0.8274     0.9731         0.8664     0.8008        0.8127              NaN                NaN
+        clinc_real                  centring  M3p      gen     100  0.8274     0.3311         0.0238     0.7794        0.6420              NaN                NaN
+        clinc_real                  centring  M3p     real     100  0.8274     0.3953         0.0410     0.7770        0.6432              NaN                NaN
+        clinc_real                  centring   M4        -       0  0.8274     0.9420         0.7080     0.8066        0.7887              NaN                NaN
+        clinc_real                  centring   M5      gen     100  0.8274     0.9703         0.8494     0.8030        0.8115              NaN                NaN
+        clinc_real                  centring   M5     real     100  0.8274     0.9724         0.8552     0.8051        0.8142              NaN                NaN
+        clinc_real                  centring   M6        -       0  0.8274     0.9622         0.8010     0.8036        0.8031              NaN                NaN
+        clinc_real centring_inverted_softmax   M0        -       0  0.8411     0.9420         0.7080     0.8161        0.7965              NaN                NaN
+        clinc_real centring_inverted_softmax   M1        -       0  0.8407     0.9108         0.5604     0.8136        0.7676           0.0214             0.0012
+        clinc_real centring_inverted_softmax   M2      gen     100  0.8407     0.9149         0.5806     0.8126        0.7704           0.0196             0.0010
+        clinc_real centring_inverted_softmax   M2     real     100  0.8407     0.9197         0.6004     0.8136        0.7748           0.0330             0.0012
+        clinc_real centring_inverted_softmax   M3      gen     100  0.8411     0.9670         0.8232     0.8095        0.8120              NaN                NaN
+        clinc_real centring_inverted_softmax   M3     real     100  0.8411     0.9731         0.8664     0.8127        0.8225              NaN                NaN
+        clinc_real centring_inverted_softmax  M3p      gen     100  0.8411     0.3311         0.0238     0.7928        0.6529              NaN                NaN
+        clinc_real centring_inverted_softmax  M3p     real     100  0.8411     0.3953         0.0410     0.7903        0.6540              NaN                NaN
+        clinc_real centring_inverted_softmax   M4        -       0  0.8411     0.9420         0.7080     0.8161        0.7965              NaN                NaN
+        clinc_real centring_inverted_softmax   M5      gen     100  0.8411     0.9703         0.8494     0.8132        0.8198              NaN                NaN
+        clinc_real centring_inverted_softmax   M5     real     100  0.8411     0.9724         0.8552     0.8160        0.8231              NaN                NaN
+        clinc_real centring_inverted_softmax   M6        -       0  0.8411     0.9622         0.8010     0.8137        0.8114              NaN                NaN
+        clinc_real                       raw   M0        -       0  0.8091     0.9188         0.5848     0.7874        0.7506              NaN                NaN
+        clinc_real                       raw   M1        -       0  0.8083     0.8844         0.4270     0.7881        0.7224           0.0242             0.0025
+        clinc_real                       raw   M2      gen     100  0.6881     0.8984         0.4982     0.6848        0.6508           0.6204             0.1876
+        clinc_real                       raw   M2     real     100  0.6984     0.9057         0.5324     0.6939        0.6645           0.6094             0.1716
+        clinc_real                       raw   M3      gen     100  0.8091     0.9670         0.8232     0.7834        0.7906              NaN                NaN
+        clinc_real                       raw   M3     real     100  0.8091     0.9731         0.8664     0.7872        0.8016              NaN                NaN
+        clinc_real                       raw  M3p      gen     100  0.8091     0.3311         0.0238     0.7620        0.6278              NaN                NaN
+        clinc_real                       raw  M3p     real     100  0.8091     0.3953         0.0410     0.7600        0.6292              NaN                NaN
+        clinc_real                       raw   M4        -       0  0.8091     0.9420         0.7080     0.7932        0.7777              NaN                NaN
+        clinc_real                       raw   M5      gen     100  0.8091     0.9703         0.8494     0.7904        0.8011              NaN                NaN
+        clinc_real                       raw   M5     real     100  0.8091     0.9724         0.8552     0.7922        0.8036              NaN                NaN
+        clinc_real                       raw   M6        -       0  0.8091     0.9622         0.8010     0.7899        0.7919              NaN                NaN
+        clinc_real                  sinkhorn   M0        -       0  0.8481     0.9306         0.6860     0.8233        0.7983              NaN                NaN
+        clinc_real                  sinkhorn   M1        -       0  0.8471     0.8939         0.4558     0.8228        0.7561           0.0384             0.0029
+        clinc_real                  sinkhorn   M2      gen     100  0.8475     0.9083         0.5416     0.8218        0.7708           0.0242             0.0009
+        clinc_real                  sinkhorn   M2     real     100  0.8476     0.9144         0.5610     0.8223        0.7748           0.0396             0.0012
+        clinc_real                  sinkhorn   M3      gen     100  0.8481     0.9670         0.8232     0.8168        0.8179              NaN                NaN
+        clinc_real                  sinkhorn   M3     real     100  0.8481     0.9731         0.8664     0.8200        0.8284              NaN                NaN
+        clinc_real                  sinkhorn  M3p      gen     100  0.8481     0.3311         0.0238     0.7992        0.6582              NaN                NaN
+        clinc_real                  sinkhorn  M3p     real     100  0.8481     0.3953         0.0410     0.7969        0.6595              NaN                NaN
+        clinc_real                  sinkhorn   M4        -       0  0.8481     0.9420         0.7080     0.8222        0.8014              NaN                NaN
+        clinc_real                  sinkhorn   M5      gen     100  0.8481     0.9703         0.8494     0.8207        0.8259              NaN                NaN
+        clinc_real                  sinkhorn   M5     real     100  0.8481     0.9724         0.8552     0.8231        0.8289              NaN                NaN
+        clinc_real                  sinkhorn   M6        -       0  0.8481     0.9622         0.8010     0.8209        0.8173              NaN                NaN
+        clinc_real              x_knn_smooth   M0        -       0  0.8564     0.8707         0.4582     0.8269        0.7599              NaN                NaN
+        clinc_real              x_knn_smooth   M1        -       0  0.8564     0.8464         0.3762     0.8242        0.7427           0.0016             0.0002
+        clinc_real              x_knn_smooth   M2      gen     100  0.8565     0.8524         0.3960     0.8224        0.7449           0.0008             0.0000
+        clinc_real              x_knn_smooth   M2     real     100  0.8564     0.8608         0.4176     0.8241        0.7502           0.0032             0.0001
+        clinc_real              x_knn_smooth   M3      gen     100  0.8564     0.9670         0.8232     0.8258        0.8253              NaN                NaN
+        clinc_real              x_knn_smooth   M3     real     100  0.8564     0.9731         0.8664     0.8292        0.8360              NaN                NaN
+        clinc_real              x_knn_smooth  M3p      gen     100  0.8564     0.3311         0.0238     0.8075        0.6650              NaN                NaN
+        clinc_real              x_knn_smooth  M3p     real     100  0.8564     0.3953         0.0410     0.8037        0.6651              NaN                NaN
+        clinc_real              x_knn_smooth   M4        -       0  0.8564     0.9420         0.7080     0.8266        0.8051              NaN                NaN
+        clinc_real              x_knn_smooth   M5      gen     100  0.8564     0.9703         0.8494     0.8286        0.8324              NaN                NaN
+        clinc_real              x_knn_smooth   M5     real     100  0.8564     0.9724         0.8552     0.8307        0.8351              NaN                NaN
+        clinc_real              x_knn_smooth   M6        -       0  0.8564     0.9622         0.8010     0.8292        0.8241              NaN                NaN
+        clinc_real            x_proto_refine   M0        -       0  0.8666     0.9613         0.8080     0.8360        0.8309              NaN                NaN
+        clinc_real            x_proto_refine   M1        -       0  0.8664     0.9020         0.5236     0.8345        0.7780           0.0200             0.0006
+        clinc_real            x_proto_refine   M2      gen     100  0.8664     0.9036         0.5432     0.8328        0.7802           0.0152             0.0006
+        clinc_real            x_proto_refine   M2     real     100  0.8662     0.9109         0.5842     0.8326        0.7875           0.0338             0.0008
+        clinc_real            x_proto_refine   M3      gen     100  0.8666     0.9670         0.8232     0.8334        0.8316              NaN                NaN
+        clinc_real            x_proto_refine   M3     real     100  0.8666     0.9731         0.8664     0.8368        0.8421              NaN                NaN
+        clinc_real            x_proto_refine  M3p      gen     100  0.8666     0.3311         0.0238     0.8171        0.6728              NaN                NaN
+        clinc_real            x_proto_refine  M3p     real     100  0.8666     0.3953         0.0410     0.8145        0.6739              NaN                NaN
+        clinc_real            x_proto_refine   M4        -       0  0.8666     0.9420         0.7080     0.8357        0.8125              NaN                NaN
+        clinc_real            x_proto_refine   M5      gen     100  0.8666     0.9703         0.8494     0.8357        0.8382              NaN                NaN
+        clinc_real            x_proto_refine   M5     real     100  0.8666     0.9724         0.8552     0.8385        0.8416              NaN                NaN
+        clinc_real            x_proto_refine   M6        -       0  0.8666     0.9622         0.8010     0.8354        0.8292              NaN                NaN
+     hwu64_holdout                  centring   M0        -       0  0.7495     0.6697         0.1005     0.7408        0.6188              NaN                NaN
+     hwu64_holdout                  centring   M1        -       0  0.7472     0.6448         0.0751     0.7309        0.6059           0.0088             0.0069
+     hwu64_holdout                  centring   M2      gen     100  0.7476     0.6526         0.0654     0.7320        0.6050           0.0039             0.0044
+     hwu64_holdout                  centring   M3      gen     100  0.7495     0.4546         0.0146     0.7323        0.5955              NaN                NaN
+     hwu64_holdout                  centring  M3p      gen     100  0.7495     0.4862         0.0341     0.7104        0.5816              NaN                NaN
+     hwu64_holdout                  centring   M4        -       0  0.7495     0.6978         0.1415     0.7387        0.6249              NaN                NaN
+     hwu64_holdout                  centring   M5      gen     100  0.7495     0.6028         0.0215     0.7387        0.6020              NaN                NaN
+     hwu64_holdout                  centring   M6        -       0  0.7495     0.6055         0.0332     0.7403        0.6056              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M0        -       0  0.7520     0.6978         0.1415     0.7396        0.6257              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M1        -       0  0.7476     0.6628         0.0898     0.7336        0.6110           0.0176             0.0119
+     hwu64_holdout centring_inverted_softmax   M2      gen     100  0.7483     0.6719         0.0829     0.7320        0.6084           0.0098             0.0090
+     hwu64_holdout centring_inverted_softmax   M3      gen     100  0.7520     0.4546         0.0146     0.7325        0.5957              NaN                NaN
+     hwu64_holdout centring_inverted_softmax  M3p      gen     100  0.7520     0.4862         0.0341     0.7123        0.5831              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M4        -       0  0.7520     0.6978         0.1415     0.7396        0.6257              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M5      gen     100  0.7520     0.6028         0.0215     0.7385        0.6019              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M6        -       0  0.7520     0.6055         0.0332     0.7405        0.6058              NaN                NaN
+     hwu64_holdout                       raw   M0        -       0  0.7075     0.6191         0.0732     0.6953        0.5768              NaN                NaN
+     hwu64_holdout                       raw   M1        -       0  0.6997     0.6310         0.0820     0.6863        0.5712           0.0273             0.0177
+     hwu64_holdout                       raw   M2      gen     100  0.4785     0.6471         0.0741     0.4785        0.4015           0.5659             0.4138
+     hwu64_holdout                       raw   M3      gen     100  0.7075     0.4546         0.0146     0.6967        0.5667              NaN                NaN
+     hwu64_holdout                       raw  M3p      gen     100  0.7075     0.4862         0.0341     0.6698        0.5487              NaN                NaN
+     hwu64_holdout                       raw   M4        -       0  0.7075     0.6978         0.1415     0.6997        0.5933              NaN                NaN
+     hwu64_holdout                       raw   M5      gen     100  0.7075     0.6028         0.0215     0.7015        0.5719              NaN                NaN
+     hwu64_holdout                       raw   M6        -       0  0.7075     0.6055         0.0332     0.7029        0.5753              NaN                NaN
+     hwu64_holdout                  sinkhorn   M0        -       0  0.7463     0.7228         0.1512     0.7355        0.6242              NaN                NaN
+     hwu64_holdout                  sinkhorn   M1        -       0  0.7410     0.6547         0.0780     0.7290        0.6050           0.0195             0.0158
+     hwu64_holdout                  sinkhorn   M2      gen     100  0.7421     0.6745         0.0868     0.7293        0.6069           0.0127             0.0094
+     hwu64_holdout                  sinkhorn   M3      gen     100  0.7463     0.4546         0.0146     0.7274        0.5916              NaN                NaN
+     hwu64_holdout                  sinkhorn  M3p      gen     100  0.7463     0.4862         0.0341     0.7072        0.5790              NaN                NaN
+     hwu64_holdout                  sinkhorn   M4        -       0  0.7463     0.6978         0.1415     0.7355        0.6223              NaN                NaN
+     hwu64_holdout                  sinkhorn   M5      gen     100  0.7463     0.6028         0.0215     0.7346        0.5987              NaN                NaN
+     hwu64_holdout                  sinkhorn   M6        -       0  0.7463     0.6055         0.0332     0.7364        0.6024              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M0        -       0  0.7959     0.7381         0.1659     0.7842        0.6664              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M1        -       0  0.7940     0.6891         0.1024     0.7768        0.6483           0.0098             0.0071
+     hwu64_holdout              x_knn_smooth   M2      gen     100  0.7952     0.7015         0.1005     0.7763        0.6476           0.0049             0.0034
+     hwu64_holdout              x_knn_smooth   M3      gen     100  0.7959     0.4546         0.0146     0.7734        0.6288              NaN                NaN
+     hwu64_holdout              x_knn_smooth  M3p      gen     100  0.7959     0.4862         0.0341     0.7550        0.6177              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M4        -       0  0.7959     0.6978         0.1415     0.7759        0.6550              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M5      gen     100  0.7959     0.6028         0.0215     0.7775        0.6335              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M6        -       0  0.7959     0.6055         0.0332     0.7805        0.6381              NaN                NaN
+     hwu64_holdout            x_proto_refine   M0        -       0  0.7984     0.6736         0.0644     0.7835        0.6465              NaN                NaN
+     hwu64_holdout            x_proto_refine   M1        -       0  0.7949     0.6242         0.0741     0.7773        0.6433           0.0098             0.0078
+     hwu64_holdout            x_proto_refine   M2      gen     100  0.7949     0.6278         0.0673     0.7741        0.6394           0.0117             0.0062
+     hwu64_holdout            x_proto_refine   M3      gen     100  0.7984     0.4546         0.0146     0.7754        0.6305              NaN                NaN
+     hwu64_holdout            x_proto_refine  M3p      gen     100  0.7984     0.4862         0.0341     0.7580        0.6201              NaN                NaN
+     hwu64_holdout            x_proto_refine   M4        -       0  0.7984     0.6978         0.1415     0.7791        0.6576              NaN                NaN
+     hwu64_holdout            x_proto_refine   M5      gen     100  0.7984     0.6028         0.0215     0.7798        0.6353              NaN                NaN
+     hwu64_holdout            x_proto_refine   M6        -       0  0.7984     0.6055         0.0332     0.7812        0.6387              NaN                NaN
+massive_en_holdout                  centring   M0        -       0  0.6554     0.6468         0.0577     0.6474        0.5217              NaN                NaN
+massive_en_holdout                  centring   M1        -       0  0.6538     0.6408         0.0599     0.6425        0.5183           0.0032             0.0054
+massive_en_holdout                  centring   M2      gen     100  0.6539     0.6483         0.0631     0.6420        0.5186           0.0022             0.0038
+massive_en_holdout                  centring   M3      gen     100  0.6554     0.4356         0.0186     0.6464        0.5126              NaN                NaN
+massive_en_holdout                  centring  M3p      gen     100  0.6554     0.5894         0.0842     0.6189        0.5049              NaN                NaN
+massive_en_holdout                  centring   M4        -       0  0.6554     0.6614         0.0811     0.6467        0.5261              NaN                NaN
+massive_en_holdout                  centring   M5      gen     100  0.6554     0.5541         0.0221     0.6507        0.5167              NaN                NaN
+massive_en_holdout                  centring   M6        -       0  0.6554     0.5321         0.0158     0.6496        0.5145              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M0        -       0  0.6285     0.6614         0.0811     0.6202        0.5052              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M1        -       0  0.6243     0.6499         0.0808     0.6129        0.4995           0.0186             0.0145
+massive_en_holdout centring_inverted_softmax   M2      gen     100  0.6256     0.6589         0.0830     0.6152        0.5017           0.0123             0.0135
+massive_en_holdout centring_inverted_softmax   M3      gen     100  0.6285     0.4356         0.0186     0.6171        0.4895              NaN                NaN
+massive_en_holdout centring_inverted_softmax  M3p      gen     100  0.6285     0.5894         0.0842     0.5926        0.4842              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M4        -       0  0.6285     0.6614         0.0811     0.6202        0.5052              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M5      gen     100  0.6285     0.5541         0.0221     0.6206        0.4930              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M6        -       0  0.6285     0.5321         0.0158     0.6184        0.4899              NaN                NaN
+massive_en_holdout                       raw   M0        -       0  0.6298     0.5650         0.0369     0.6226        0.4978              NaN                NaN
+massive_en_holdout                       raw   M1        -       0  0.6235     0.6382         0.0678     0.6140        0.4976           0.0243             0.0230
+massive_en_holdout                       raw   M2      gen     100  0.4406     0.6503         0.0640     0.4406        0.3603           0.5773             0.4271
+massive_en_holdout                       raw   M3      gen     100  0.6298     0.4356         0.0186     0.6230        0.4941              NaN                NaN
+massive_en_holdout                       raw  M3p      gen     100  0.6298     0.5894         0.0842     0.5942        0.4855              NaN                NaN
+massive_en_holdout                       raw   M4        -       0  0.6298     0.6614         0.0811     0.6213        0.5061              NaN                NaN
+massive_en_holdout                       raw   M5      gen     100  0.6298     0.5541         0.0221     0.6256        0.4970              NaN                NaN
+massive_en_holdout                       raw   M6        -       0  0.6298     0.5321         0.0158     0.6259        0.4958              NaN                NaN
+massive_en_holdout                  sinkhorn   M0        -       0  0.6101     0.6699         0.1003     0.6038        0.4964              NaN                NaN
+massive_en_holdout                  sinkhorn   M1        -       0  0.6056     0.6465         0.0798     0.5971        0.4868           0.0259             0.0202
+massive_en_holdout                  sinkhorn   M2      gen     100  0.6093     0.6612         0.0757     0.6015        0.4894           0.0114             0.0137
+massive_en_holdout                  sinkhorn   M3      gen     100  0.6101     0.4356         0.0186     0.6003        0.4763              NaN                NaN
+massive_en_holdout                  sinkhorn  M3p      gen     100  0.6101     0.5894         0.0842     0.5744        0.4699              NaN                NaN
+massive_en_holdout                  sinkhorn   M4        -       0  0.6101     0.6614         0.0811     0.6050        0.4933              NaN                NaN
+massive_en_holdout                  sinkhorn   M5      gen     100  0.6101     0.5541         0.0221     0.6040        0.4800              NaN                NaN
+massive_en_holdout                  sinkhorn   M6        -       0  0.6101     0.5321         0.0158     0.6019        0.4769              NaN                NaN
+massive_en_holdout              x_knn_smooth   M0        -       0  0.6844     0.6944         0.0981     0.6727        0.5502              NaN                NaN
+massive_en_holdout              x_knn_smooth   M1        -       0  0.6813     0.6803         0.0707     0.6657        0.5389           0.0098             0.0077
+massive_en_holdout              x_knn_smooth   M2      gen     100  0.6820     0.6882         0.0770     0.6684        0.5423           0.0047             0.0059
+massive_en_holdout              x_knn_smooth   M3      gen     100  0.6844     0.4356         0.0186     0.6719        0.5326              NaN                NaN
+massive_en_holdout              x_knn_smooth  M3p      gen     100  0.6844     0.5894         0.0842     0.6479        0.5277              NaN                NaN
+massive_en_holdout              x_knn_smooth   M4        -       0  0.6844     0.6614         0.0811     0.6676        0.5426              NaN                NaN
+massive_en_holdout              x_knn_smooth   M5      gen     100  0.6844     0.5541         0.0221     0.6753        0.5360              NaN                NaN
+massive_en_holdout              x_knn_smooth   M6        -       0  0.6844     0.5321         0.0158     0.6724        0.5324              NaN                NaN
+massive_en_holdout            x_proto_refine   M0        -       0  0.6401     0.6134         0.0817     0.6299        0.5130              NaN                NaN
+massive_en_holdout            x_proto_refine   M1        -       0  0.6349     0.6318         0.0779     0.6199        0.5044           0.0183             0.0130
+massive_en_holdout            x_proto_refine   M2      gen     100  0.6361     0.6360         0.0921     0.6214        0.5085           0.0252             0.0128
+massive_en_holdout            x_proto_refine   M3      gen     100  0.6401     0.4356         0.0186     0.6264        0.4968              NaN                NaN
+massive_en_holdout            x_proto_refine  M3p      gen     100  0.6401     0.5894         0.0842     0.6035        0.4928              NaN                NaN
+massive_en_holdout            x_proto_refine   M4        -       0  0.6401     0.6614         0.0811     0.6255        0.5094              NaN                NaN
+massive_en_holdout            x_proto_refine   M5      gen     100  0.6401     0.5541         0.0221     0.6289        0.4995              NaN                NaN
+massive_en_holdout            x_proto_refine   M6        -       0  0.6401     0.5321         0.0158     0.6256        0.4956              NaN                NaN
+T1 SUPPORTED
+T2 SUPPORTED
+T3 SUPPORTED
+T4 SUPPORTED
+T5 SUPPORTED
+D5_TEST_DONE

@@ -1,0 +1,41 @@
+{
+ "note": "post hoc control, added after E3/E4 results were seen",
+ "e3_raw_plus_prior_gain_pts": {
+  "banking77|s=0.0": {
+   "raw_prior_oracle": 0.0,
+   "raw_prior_est": -10.1
+  },
+  "banking77|s=0.5": {
+   "raw_prior_oracle": -5.6,
+   "raw_prior_est": -9.85
+  },
+  "banking77|s=1.0": {
+   "raw_prior_oracle": -16.41,
+   "raw_prior_est": -16.29
+  },
+  "banking77|s=1.5": {
+   "raw_prior_oracle": 1.25,
+   "raw_prior_est": -0.45
+  },
+  "clinc150|s=0.0": {
+   "raw_prior_oracle": 0.0,
+   "raw_prior_est": -7.02
+  },
+  "clinc150|s=0.5": {
+   "raw_prior_oracle": -5.38,
+   "raw_prior_est": -9.67
+  },
+  "clinc150|s=1.0": {
+   "raw_prior_oracle": -15.66,
+   "raw_prior_est": -13.84
+  },
+  "clinc150|s=1.5": {
+   "raw_prior_oracle": -8.4,
+   "raw_prior_est": -7.93
+  }
+ },
+ "e4_raw_plus_prior_gain_pts": {
+  "NB/NT": 3.96,
+  "NB/CT": -17.88
+ }
+}

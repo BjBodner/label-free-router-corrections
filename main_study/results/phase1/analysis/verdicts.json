@@ -1,0 +1,404 @@
+{
+ "H1_per_encoder": {
+  "bge-large": {
+   "datasets_supporting": 4,
+   "of": 4
+  },
+  "bge-small": {
+   "datasets_supporting": 4,
+   "of": 4
+  },
+  "e5-large": {
+   "datasets_supporting": 4,
+   "of": 4
+  },
+  "gemini": {
+   "datasets_supporting": 3,
+   "of": 4
+  },
+  "gte-large": {
+   "datasets_supporting": 4,
+   "of": 4
+  },
+  "modernbert": {
+   "datasets_supporting": 3,
+   "of": 4
+  },
+  "openai-large": {
+   "datasets_supporting": 4,
+   "of": 4
+  },
+  "openai-small": {
+   "datasets_supporting": 3,
+   "of": 4
+  }
+ },
+ "H1": {
+  "rule": "gap non-decreasing in K (0.3pt tol) and gap(Kmax) > gap(8) on >=3/4 datasets, for a majority of the 5 open encoders",
+  "encoders_passing": [
+   "bge-small",
+   "bge-large",
+   "e5-large",
+   "gte-large",
+   "modernbert"
+  ],
+  "supported": true
+ },
+ "H8": {
+  "rule": "H1 rule (>=3/4 datasets) holds for every one of the 3 Arm A encoders",
+  "per_encoder": {
+   "gemini": true,
+   "openai-large": true,
+   "openai-small": true
+  },
+  "supported": true
+ },
+ "H2": {
+  "rule": "per encoder: conc(name_def) < conc(name) on >=3/4 and conc(name_def) >= 1.5 on >=3/4 (K_max); supported if a majority of the 5 open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "reduced_on": 2,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": false
+   },
+   "bge-small": {
+    "reduced_on": 2,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": false
+   },
+   "e5-large": {
+    "reduced_on": 2,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": false
+   },
+   "gemini": {
+    "reduced_on": 1,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": false
+   },
+   "gte-large": {
+    "reduced_on": 4,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": true
+   },
+   "modernbert": {
+    "reduced_on": 4,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": true
+   },
+   "openai-large": {
+    "reduced_on": 4,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": true
+   },
+   "openai-small": {
+    "reduced_on": 4,
+    "still_ge_1.5_on": 4,
+    "of": 4,
+    "pass": true
+   }
+  },
+  "supported": false
+ },
+ "H3": {
+  "rule": "conc(bge-large) >= conc(bge-small) - 0.1 on >=3/4 datasets (name_def, K_max)",
+  "datasets_supporting": 1,
+  "of": 4,
+  "supported": false
+ },
+ "phase1_gate": {
+  "rule": "best correction gains >= 1.5 pt at K_max on >= 3 of 4 datasets with name_def; GO if a majority of the 5 open encoders pass",
+  "per_encoder": {
+   "bge-large": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0286,
+     "clinc150": 0.0249,
+     "hwu64": 0.0344,
+     "massive_en": 0.0111
+    },
+    "datasets_ge_1.5pt": 3
+   },
+   "bge-small": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0409,
+     "clinc150": 0.0522,
+     "hwu64": 0.0223,
+     "massive_en": 0.0192
+    },
+    "datasets_ge_1.5pt": 4
+   },
+   "e5-large": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0584,
+     "clinc150": 0.0387,
+     "hwu64": 0.0836,
+     "massive_en": 0.0262
+    },
+    "datasets_ge_1.5pt": 4
+   },
+   "gemini": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0081,
+     "clinc150": 0.024,
+     "hwu64": 0.0158,
+     "massive_en": -0.0225
+    },
+    "datasets_ge_1.5pt": 2
+   },
+   "gte-large": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0208,
+     "clinc150": 0.0398,
+     "hwu64": 0.0493,
+     "massive_en": 0.0225
+    },
+    "datasets_ge_1.5pt": 4
+   },
+   "modernbert": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0192,
+     "clinc150": 0.0396,
+     "hwu64": 0.053,
+     "massive_en": 0.0225
+    },
+    "datasets_ge_1.5pt": 4
+   },
+   "openai-large": {
+    "best_gain_by_dataset": {
+     "banking77": 0.025,
+     "clinc150": 0.0418,
+     "hwu64": 0.013,
+     "massive_en": 0.0239
+    },
+    "datasets_ge_1.5pt": 3
+   },
+   "openai-small": {
+    "best_gain_by_dataset": {
+     "banking77": 0.0331,
+     "clinc150": 0.0344,
+     "hwu64": 0.0102,
+     "massive_en": 0.0282
+    },
+    "datasets_ge_1.5pt": 3
+   }
+  },
+  "go_for_encoders": [
+   "bge-large",
+   "bge-small",
+   "e5-large",
+   "gte-large",
+   "modernbert",
+   "openai-large",
+   "openai-small"
+  ],
+  "GO": true
+ },
+ "sensitivity_excluding_bge-large_clinc150": {
+  "H1_per_encoder": {
+   "bge-large": {
+    "datasets_supporting": 3,
+    "of": 3
+   },
+   "bge-small": {
+    "datasets_supporting": 4,
+    "of": 4
+   },
+   "e5-large": {
+    "datasets_supporting": 4,
+    "of": 4
+   },
+   "gemini": {
+    "datasets_supporting": 3,
+    "of": 4
+   },
+   "gte-large": {
+    "datasets_supporting": 4,
+    "of": 4
+   },
+   "modernbert": {
+    "datasets_supporting": 3,
+    "of": 4
+   },
+   "openai-large": {
+    "datasets_supporting": 4,
+    "of": 4
+   },
+   "openai-small": {
+    "datasets_supporting": 3,
+    "of": 4
+   }
+  },
+  "H1": {
+   "rule": "gap non-decreasing in K (0.3pt tol) and gap(Kmax) > gap(8) on >=3/4 datasets, for a majority of the 5 open encoders",
+   "encoders_passing": [
+    "bge-small",
+    "bge-large",
+    "e5-large",
+    "gte-large",
+    "modernbert"
+   ],
+   "supported": true
+  },
+  "H8": {
+   "rule": "H1 rule (>=3/4 datasets) holds for every one of the 3 Arm A encoders",
+   "per_encoder": {
+    "gemini": true,
+    "openai-large": true,
+    "openai-small": true
+   },
+   "supported": true
+  },
+  "H2": {
+   "rule": "per encoder: conc(name_def) < conc(name) on >=3/4 and conc(name_def) >= 1.5 on >=3/4 (K_max); supported if a majority of the 5 open encoders pass",
+   "per_encoder": {
+    "bge-large": {
+     "reduced_on": 1,
+     "still_ge_1.5_on": 3,
+     "of": 3,
+     "pass": false
+    },
+    "bge-small": {
+     "reduced_on": 2,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": false
+    },
+    "e5-large": {
+     "reduced_on": 2,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": false
+    },
+    "gemini": {
+     "reduced_on": 1,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": false
+    },
+    "gte-large": {
+     "reduced_on": 4,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": true
+    },
+    "modernbert": {
+     "reduced_on": 4,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": true
+    },
+    "openai-large": {
+     "reduced_on": 4,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": true
+    },
+    "openai-small": {
+     "reduced_on": 4,
+     "still_ge_1.5_on": 4,
+     "of": 4,
+     "pass": true
+    }
+   },
+   "supported": false
+  },
+  "H3": {
+   "rule": "conc(bge-large) >= conc(bge-small) - 0.1 on >=3/4 datasets (name_def, K_max)",
+   "datasets_supporting": 1,
+   "of": 3,
+   "supported": false
+  },
+  "phase1_gate": {
+   "rule": "best correction gains >= 1.5 pt at K_max on >= 3 of 4 datasets with name_def; GO if a majority of the 5 open encoders pass",
+   "per_encoder": {
+    "bge-large": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0286,
+      "hwu64": 0.0344,
+      "massive_en": 0.0111
+     },
+     "datasets_ge_1.5pt": 2
+    },
+    "bge-small": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0409,
+      "clinc150": 0.0522,
+      "hwu64": 0.0223,
+      "massive_en": 0.0192
+     },
+     "datasets_ge_1.5pt": 4
+    },
+    "e5-large": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0584,
+      "clinc150": 0.0387,
+      "hwu64": 0.0836,
+      "massive_en": 0.0262
+     },
+     "datasets_ge_1.5pt": 4
+    },
+    "gemini": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0081,
+      "clinc150": 0.024,
+      "hwu64": 0.0158,
+      "massive_en": -0.0225
+     },
+     "datasets_ge_1.5pt": 2
+    },
+    "gte-large": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0208,
+      "clinc150": 0.0398,
+      "hwu64": 0.0493,
+      "massive_en": 0.0225
+     },
+     "datasets_ge_1.5pt": 4
+    },
+    "modernbert": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0192,
+      "clinc150": 0.0396,
+      "hwu64": 0.053,
+      "massive_en": 0.0225
+     },
+     "datasets_ge_1.5pt": 4
+    },
+    "openai-large": {
+     "best_gain_by_dataset": {
+      "banking77": 0.025,
+      "clinc150": 0.0418,
+      "hwu64": 0.013,
+      "massive_en": 0.0239
+     },
+     "datasets_ge_1.5pt": 3
+    },
+    "openai-small": {
+     "best_gain_by_dataset": {
+      "banking77": 0.0331,
+      "clinc150": 0.0344,
+      "hwu64": 0.0102,
+      "massive_en": 0.0282
+     },
+     "datasets_ge_1.5pt": 3
+    }
+   },
+   "go_for_encoders": [
+    "bge-small",
+    "e5-large",
+    "gte-large",
+    "modernbert",
+    "openai-large",
+    "openai-small"
+   ],
+   "GO": true
+  }
+ }
+}

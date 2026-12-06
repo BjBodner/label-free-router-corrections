@@ -1,0 +1,486 @@
+{
+ "dataset": "massive_en",
+ "source": "3 training utterances per intent, seed 20261130; never test data",
+ "intents": {
+  "alarm_query": {
+   "rendered_name": "alarm query",
+   "train_examples": [
+    "list all of my upcoming alarms",
+    "please check alarms",
+    "do i have any alarms set"
+   ]
+  },
+  "alarm_remove": {
+   "rendered_name": "alarm remove",
+   "train_examples": [
+    "siri cancel all soccer practice alarms",
+    "this alarm needs to be permanently silenced",
+    "remove my alarm for tomorrow morning"
+   ]
+  },
+  "alarm_set": {
+   "rendered_name": "alarm set",
+   "train_examples": [
+    "set an alarm for eight p. m.",
+    "please set an alarm for tomorrow's meeting at seven am",
+    "set an alarm for tomorrow monday at eight am"
+   ]
+  },
+  "audio_volume_down": {
+   "rendered_name": "audio volume down",
+   "train_examples": [
+    "start the radio now on low volume",
+    "your volume is too high please repeat that lower",
+    "decrease volume"
+   ]
+  },
+  "audio_volume_mute": {
+   "rendered_name": "audio volume mute",
+   "train_examples": [
+    "good night",
+    "ok google mute sound on speakers please",
+    "shut up"
+   ]
+  },
+  "audio_volume_other": {
+   "rendered_name": "audio volume other",
+   "train_examples": [
+    "adjust sound",
+    "volume settings please",
+    "adjust the volume"
+   ]
+  },
+  "audio_volume_up": {
+   "rendered_name": "audio volume up",
+   "train_examples": [
+    "please decrease the volume of this song",
+    "could you please yell the answer out to me",
+    "please increase volume"
+   ]
+  },
+  "calendar_query": {
+   "rendered_name": "calendar query",
+   "train_examples": [
+    "can you inform me about what i have going on this week",
+    "let me know if there is a town meeting monday",
+    "is there any event marked on september twenty two"
+   ]
+  },
+  "calendar_remove": {
+   "rendered_name": "calendar remove",
+   "train_examples": [
+    "is there a way to clear my calendar",
+    "remove all the reminders from the calendar",
+    "clean out my calendar delete everything"
+   ]
+  },
+  "calendar_set": {
+   "rendered_name": "calendar set",
+   "train_examples": [
+    "every wednesday night at five p. m. remind me to meet phil",
+    "set notification before this event",
+    "remind me to go grocery shopping today"
+   ]
+  },
+  "cooking_query": {
+   "rendered_name": "cooking query",
+   "train_examples": [
+    "i need a recipe for chicken thighs for my pressure cooker",
+    "what's the easiest and quickest way to cook a turkey",
+    "what to cook for lunch"
+   ]
+  },
+  "cooking_recipe": {
+   "rendered_name": "cooking recipe",
+   "train_examples": [
+    "what temperature should the oil be for frying french fries",
+    "find the highest rated recipe from foodnetworkcom for a four cheese omelet",
+    "can you tell me how to cook chocolate chip cookies"
+   ]
+  },
+  "datetime_convert": {
+   "rendered_name": "datetime convert",
+   "train_examples": [
+    "what is the nine am c. s. t. to e. s. t.",
+    "it is nine here what time is it in california",
+    "what is time now in japan compared to u. s. a."
+   ]
+  },
+  "datetime_query": {
+   "rendered_name": "datetime query",
+   "train_examples": [
+    "time please",
+    "is the twenty second a tuesday",
+    "what time is it in boston"
+   ]
+  },
+  "email_addcontact": {
+   "rendered_name": "email addcontact",
+   "train_examples": [
+    "add a new email contact to my list",
+    "add email to contacts",
+    "add dan at dancom to my contacts"
+   ]
+  },
+  "email_query": {
+   "rendered_name": "email query",
+   "train_examples": [
+    "have i gotten an email from sean",
+    "run recent email",
+    "did i receive emails from this person"
+   ]
+  },
+  "email_querycontact": {
+   "rendered_name": "email querycontact",
+   "train_examples": [
+    "google i need to call my mom will you check her work number for me",
+    "is bills pager number in my contacts",
+    "where does this friend live"
+   ]
+  },
+  "email_sendemail": {
+   "rendered_name": "email sendemail",
+   "train_examples": [
+    "could you please send back to pawel this answer",
+    "begin email to my husband",
+    "send an email to my sister"
+   ]
+  },
+  "general_greet": {
+   "rendered_name": "general greet",
+   "train_examples": [
+    "how is everything",
+    "hi",
+    "hi olly how are you"
+   ]
+  },
+  "general_joke": {
+   "rendered_name": "general joke",
+   "train_examples": [
+    "provide a joke",
+    "say something funny",
+    "what about this joke"
+   ]
+  },
+  "general_quirky": {
+   "rendered_name": "general quirky",
+   "train_examples": [
+    "decentralized design",
+    "what would africa look like in ten years",
+    "what would be a good romantic dinner"
+   ]
+  },
+  "iot_cleaning": {
+   "rendered_name": "iot cleaning",
+   "train_examples": [
+    "activate robot vacuum cleaner",
+    "activate vacuum",
+    "make my iroomba clean the living room"
+   ]
+  },
+  "iot_coffee": {
+   "rendered_name": "iot coffee",
+   "train_examples": [
+    "please make me a cappuccino",
+    "i would like a cup of coffee",
+    "i want some coffee"
+   ]
+  },
+  "iot_hue_lightchange": {
+   "rendered_name": "iot hue lightchange",
+   "train_examples": [
+    "make the lights blue in here",
+    "i do not like these colors in the house",
+    "white"
+   ]
+  },
+  "iot_hue_lightdim": {
+   "rendered_name": "iot hue lightdim",
+   "train_examples": [
+    "lower the brightness of the lights",
+    "dim the lighting in my living room",
+    "turn down the lights in the living room"
+   ]
+  },
+  "iot_hue_lightoff": {
+   "rendered_name": "iot hue lightoff",
+   "train_examples": [
+    "turn room lights off now",
+    "turn off lights in my room",
+    "turn the lights off in the living room"
+   ]
+  },
+  "iot_hue_lighton": {
+   "rendered_name": "iot hue lighton",
+   "train_examples": [
+    "olly it's too dark i can't even see my hands",
+    "turn all lights on",
+    "it is dark"
+   ]
+  },
+  "iot_hue_lightup": {
+   "rendered_name": "iot hue lightup",
+   "train_examples": [
+    "make lights brightener",
+    "it is too dark in here increase the brightness of the lights",
+    "add light"
+   ]
+  },
+  "iot_wemo_off": {
+   "rendered_name": "iot wemo off",
+   "train_examples": [
+    "i would love the wemo socket to not be active right now",
+    "turn off the smart socket",
+    "can you please turn off the wemo plug socket"
+   ]
+  },
+  "iot_wemo_on": {
+   "rendered_name": "iot wemo on",
+   "train_examples": [
+    "please turn on wemo socket",
+    "turn on the wemo plug socket to plug in my dongle",
+    "turn on the geyser"
+   ]
+  },
+  "lists_createoradd": {
+   "rendered_name": "lists createoradd",
+   "train_examples": [
+    "add appointment in the list",
+    "i want to make a list and this should be automatically saved as a text file with the title list",
+    "add the item to a list"
+   ]
+  },
+  "lists_query": {
+   "rendered_name": "lists query",
+   "train_examples": [
+    "get me to my friends list",
+    "list entry",
+    "what lists do you have on you right now"
+   ]
+  },
+  "lists_remove": {
+   "rendered_name": "lists remove",
+   "train_examples": [
+    "can you delete my shopping list",
+    "delete this list",
+    "remove deposit check from to do list"
+   ]
+  },
+  "music_dislikeness": {
+   "rendered_name": "music dislikeness",
+   "train_examples": [
+    "i do not enjoy this song",
+    "i hate this song please remember that so that i don't hear this song ever again",
+    "this song is too length"
+   ]
+  },
+  "music_likeness": {
+   "rendered_name": "music likeness",
+   "train_examples": [
+    "add opinion",
+    "the music of this song is very melodious and relaxing",
+    "please rate this song five stars please"
+   ]
+  },
+  "music_query": {
+   "rendered_name": "music query",
+   "train_examples": [
+    "who is the song writer",
+    "find me the name of the artist of this music",
+    "what's the name of the current song"
+   ]
+  },
+  "music_settings": {
+   "rendered_name": "music settings",
+   "train_examples": [
+    "olly skip song",
+    "put the last song on repeat",
+    "repeat the last song"
+   ]
+  },
+  "news_query": {
+   "rendered_name": "news query",
+   "train_examples": [
+    "olly what is the most recent update regarding the hurricane katrina",
+    "tell me c. n. n. news for me right now",
+    "open the site bbcnews dot com"
+   ]
+  },
+  "play_audiobook": {
+   "rendered_name": "play audiobook",
+   "train_examples": [
+    "i need a break start it after five minutes",
+    "play a rock",
+    "i want to start war and peace where i left off"
+   ]
+  },
+  "play_game": {
+   "rendered_name": "play game",
+   "train_examples": [
+    "do you want to play a game",
+    "please open go fish game and play it with me",
+    "play for me the game cricket"
+   ]
+  },
+  "play_music": {
+   "rendered_name": "play music",
+   "train_examples": [
+    "play new rihanna song",
+    "start my jazz playlist",
+    "alexa play classic rock"
+   ]
+  },
+  "play_podcasts": {
+   "rendered_name": "play podcasts",
+   "train_examples": [
+    "start the next episode in a podcast",
+    "play next segment",
+    "skip forward"
+   ]
+  },
+  "play_radio": {
+   "rendered_name": "play radio",
+   "train_examples": [
+    "open sirius app and play the classical channel",
+    "play n. p. r. on the car radio",
+    "play my usher radio station"
+   ]
+  },
+  "qa_currency": {
+   "rendered_name": "qa currency",
+   "train_examples": [
+    "how much is the dollar verus the pound",
+    "what's the exchange rate between czk and euro",
+    "is the dollar stronger than the pound"
+   ]
+  },
+  "qa_definition": {
+   "rendered_name": "qa definition",
+   "train_examples": [
+    "define acceleration",
+    "what is the definition of god",
+    "please tell me what a crankshaft is"
+   ]
+  },
+  "qa_factoid": {
+   "rendered_name": "qa factoid",
+   "train_examples": [
+    "where is it hottest on earth",
+    "did prince have children",
+    "how many teeth does ryan reynolds have"
+   ]
+  },
+  "qa_maths": {
+   "rendered_name": "qa maths",
+   "train_examples": [
+    "is one divisible by three",
+    "what is by plus y.",
+    "what is twenty percent of one hundred and fifty"
+   ]
+  },
+  "qa_stock": {
+   "rendered_name": "qa stock",
+   "train_examples": [
+    "what's the change in best buy stick",
+    "less stock price",
+    "what is starbuck's stock worth"
+   ]
+  },
+  "recommendation_events": {
+   "rendered_name": "recommendation events",
+   "train_examples": [
+    "what baseball games are scheduled for this week in tulsa",
+    "what are the events conducted in new york",
+    "show local events near me"
+   ]
+  },
+  "recommendation_locations": {
+   "rendered_name": "recommendation locations",
+   "train_examples": [
+    "hey olly list the local shops for me",
+    "what is the best sports bar with vegetarian options in l. a.",
+    "where can i buy sports equipment near me"
+   ]
+  },
+  "recommendation_movies": {
+   "rendered_name": "recommendation movies",
+   "train_examples": [
+    "olly what movies are playing in columbia",
+    "what's playing in the roosendaal cinema",
+    "what's a new sci fi movie"
+   ]
+  },
+  "social_post": {
+   "rendered_name": "social post",
+   "train_examples": [
+    "please post happy birthday u. s. a. on facebook",
+    "can you put this on facebook",
+    "can you upload my latest selfie in my social media"
+   ]
+  },
+  "social_query": {
+   "rendered_name": "social query",
+   "train_examples": [
+    "hi what kind of pictures you uploaded in pinterest",
+    "how many likes does my status from yesterday have",
+    "check my twitter notification"
+   ]
+  },
+  "takeaway_order": {
+   "rendered_name": "takeaway order",
+   "train_examples": [
+    "i would like to have a sushi can you order me a lunch",
+    "put an order in for two pizzas from dominoes",
+    "order me some chipotle"
+   ]
+  },
+  "takeaway_query": {
+   "rendered_name": "takeaway query",
+   "train_examples": [
+    "what's the exact time we get food delivered once we place an order for food",
+    "can i get takeaway from arby's",
+    "status of my restaurant order"
+   ]
+  },
+  "transport_query": {
+   "rendered_name": "transport query",
+   "train_examples": [
+    "what time does virgin train arrive at manchester",
+    "can you reserve a ticket to grand rapids by train",
+    "at four p. m. how long will be the remaining travel time to the destination"
+   ]
+  },
+  "transport_taxi": {
+   "rendered_name": "transport taxi",
+   "train_examples": [
+    "please reserve an uber right now",
+    "book taxi for now",
+    "could you please book me a taxi going to location"
+   ]
+  },
+  "transport_ticket": {
+   "rendered_name": "transport ticket",
+   "train_examples": [
+    "cheapest flights to kansas city from dallas",
+    "look for train tickets to edinburgh tomorrow",
+    "i need a train ticket"
+   ]
+  },
+  "transport_traffic": {
+   "rendered_name": "transport traffic",
+   "train_examples": [
+    "few traffic roads",
+    "how long will it take me to get to park avenue considering current traffic",
+    "what about the new york city traffic"
+   ]
+  },
+  "weather_query": {
+   "rendered_name": "weather query",
+   "train_examples": [
+    "do i need to carry an umbrella today",
+    "how's the weather going to be this week",
+    "is it still going to be rainy and cold on wednesday"
+   ]
+  }
+ }
+}

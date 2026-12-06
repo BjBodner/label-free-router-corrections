@@ -1,0 +1,25 @@
+# Discovery sidecar (Phase 3, only after the Phase 1 go/no-go passes).
+# Freeze this file (sha256 into docs/preregistration.md) BEFORE the first real run.
+name: hubscore
+seed: 7
+# Discovery partition: dev splits only. CLINC150, MASSIVE, the tool set and the other
+# encoders stay unseen and are used once, for the H10 confirmatory test.
+partition:
+  datasets: [banking77, hwu64]
+  encoders: [bge-small, e5-large-v2]
+N: 200                        # fixed candidate budget; the paper reports N
+total_budget_usd: 5.0         # hard stop
+max_budget_usd_per_call: 0.05
+models:                       # UCB1 prior weights; cheap model first
+  haiku: 1.0
+  sonnet: 0.5
+effort: low
+archive_top: 5
+explore_prob: 0.2
+parent_temp: 0.01
+novelty_max_similarity: 0.97
+memory_every: 10
+eval_timeout_s: 600
+llm_timeout_s: 180
+# Pre-declared selection rule for H10: the final champion (it beat every earlier
+# champion under the two-seed-set noise gate). Ties broken by shorter code.

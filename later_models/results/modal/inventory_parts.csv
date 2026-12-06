@@ -1,0 +1,177 @@
+kind,model,dataset,n_parts,parts
+emb,bge-large,clinc150,8,bank dev dev_oos oos options_name options_spaces options_underscores test
+emb,bge-small,clinc150,9,bank dev dev_oos oos options_name options_name_def_long options_name_def_short options_spaces test
+emb,embeddinggemma-2,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,embeddinggemma-2,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,embeddinggemma-2,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,embeddinggemma-2,ledgar,3,bank dev options_name
+emb,embeddinggemma-2,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,embeddinggemma-2,wos,3,bank dev options_name
+emb,f2llm-v2-0.6b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-0.6b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-0.6b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-0.6b,ledgar,3,bank dev options_name
+emb,f2llm-v2-0.6b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-0.6b,wos,3,bank dev options_name
+emb,f2llm-v2-1.7b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-1.7b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-1.7b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-1.7b,ledgar,3,bank dev options_name
+emb,f2llm-v2-1.7b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-1.7b,wos,3,bank dev options_name
+emb,f2llm-v2-14b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-14b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-14b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-14b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-160m,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-160m,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-160m,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-160m,ledgar,3,bank dev options_name
+emb,f2llm-v2-160m,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-160m,wos,3,bank dev options_name
+emb,f2llm-v2-330m,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-330m,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-330m,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-330m,ledgar,3,bank dev options_name
+emb,f2llm-v2-330m,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-330m,wos,3,bank dev options_name
+emb,f2llm-v2-4b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-4b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-4b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-4b,ledgar,3,bank dev options_name
+emb,f2llm-v2-4b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-4b,wos,3,bank dev options_name
+emb,f2llm-v2-80m,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-80m,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-80m,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-80m,ledgar,3,bank dev options_name
+emb,f2llm-v2-80m,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-80m,wos,3,bank dev options_name
+emb,f2llm-v2-8b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-8b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-8b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,f2llm-v2-8b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,granite-r2-311m,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,granite-r2-311m,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,granite-r2-311m,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,granite-r2-311m,ledgar,3,bank dev options_name
+emb,granite-r2-311m,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,granite-r2-311m,wos,3,bank dev options_name
+emb,harrier-0.6b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,harrier-0.6b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,harrier-0.6b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,harrier-0.6b,ledgar,3,bank dev options_name
+emb,harrier-0.6b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,harrier-0.6b,wos,3,bank dev options_name
+emb,harrier-27b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,harrier-27b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,harrier-27b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,harrier-27b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,octen-8b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,octen-8b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,octen-8b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,octen-8b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-0.6b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-0.6b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-0.6b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-0.6b,ledgar,3,bank dev options_name
+emb,qwen3-embed-0.6b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-0.6b,wos,3,bank dev options_name
+emb,qwen3-embed-4b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-4b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-4b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-4b,ledgar,3,bank dev options_name
+emb,qwen3-embed-4b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-4b,wos,3,bank dev options_name
+emb,qwen3-embed-8b,banking77,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-8b,clinc150,8,bank dev dev_oos oos options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-8b,hwu64,6,bank dev options_name options_name_def_long options_name_def_short test
+emb,qwen3-embed-8b,massive_en,6,bank dev options_name options_name_def_long options_name_def_short test
+decision,gemini-decision-1,banking77,2,bank[name] dev[name]
+decision,gemini-decision-1,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,gemini-decision-1,empathetic,2,bank[name] dev[name]
+decision,gemini-decision-1,hwu64,2,bank[name] dev[name]
+decision,gemini-decision-1,ledgar,3,bank[name] dev[name] test[name]
+decision,gemini-decision-1,massive_am,2,bank[name] dev[name]
+decision,gemini-decision-1,massive_en,2,bank[name] dev[name]
+decision,gemini-decision-1,massive_sw,2,bank[name] dev[name]
+decision,gemini-decision-1,mtop_en,2,bank[name] dev[name]
+decision,gemini-decision-1,wos,3,bank[name] dev[name] test[name]
+decision,jev-1.14,banking77,2,bank[name] dev[name]
+decision,jev-1.14,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,jev-1.14,empathetic,2,bank[name] dev[name]
+decision,jev-1.14,hwu64,2,bank[name] dev[name]
+decision,jev-1.14,ledgar,3,bank[name] dev[name] test[name]
+decision,jev-1.14,massive_am,2,bank[name] dev[name]
+decision,jev-1.14,massive_en,2,bank[name] dev[name]
+decision,jev-1.14,massive_sw,2,bank[name] dev[name]
+decision,jev-1.14,mtop_en,2,bank[name] dev[name]
+decision,jev-1.14,wos,3,bank[name] dev[name] test[name]
+decision,jeva-4b,banking77,2,bank[name] dev[name]
+decision,jeva-4b,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,jeva-4b,hwu64,2,bank[name] dev[name]
+decision,jeva-4b,ledgar,3,bank[name] dev[name] dev[name__instr]
+decision,jeva-4b,massive_en,2,bank[name] dev[name]
+decision,jeva-4b,wos,3,bank[name] dev[name] dev[name__instr]
+decision,kev-0.8b,banking77,2,bank[name] dev[name]
+decision,kev-0.8b,clinc150,6,bank[name] bank[name]x10 dev[name] dev[name]x10 dev_oos[name] dev_oos[name]x10
+decision,kev-0.8b,hwu64,2,bank[name] dev[name]
+decision,kev-0.8b,ledgar,2,bank[name]x4 dev[name]x4
+decision,kev-0.8b,massive_en,2,bank[name] dev[name]
+decision,kev-0.8b,wos,2,bank[name]x3 dev[name]x3
+decision,kev-4b,banking77,2,bank[name] dev[name]
+decision,kev-4b,clinc150,6,bank[name] bank[name]x10 dev[name] dev[name]x10 dev_oos[name] dev_oos[name]x10
+decision,kev-4b,hwu64,2,bank[name] dev[name]
+decision,kev-4b,ledgar,2,bank[name]x4 dev[name]x4
+decision,kev-4b,massive_en,2,bank[name] dev[name]
+decision,kev-4b,wos,2,bank[name]x3 dev[name]x3
+decision,kev-9b,clinc150,3,bank[name]x10 dev[name]x10 dev_oos[name]x10
+decision,openai-decisions,banking77,2,bank[name] dev[name]
+decision,openai-decisions,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,openai-decisions,empathetic,2,bank[name] dev[name]
+decision,openai-decisions,hwu64,2,bank[name] dev[name]
+decision,openai-decisions,ledgar,3,bank[name] dev[name] test[name]
+decision,openai-decisions,massive_am,2,bank[name] dev[name]
+decision,openai-decisions,massive_en,2,bank[name] dev[name]
+decision,openai-decisions,massive_sw,2,bank[name] dev[name]
+decision,openai-decisions,mtop_en,2,bank[name] dev[name]
+decision,openai-decisions,wos,3,bank[name] dev[name] test[name]
+decision,openjev-1.7b,banking77,2,bank[name] dev[name]
+decision,openjev-1.7b,clinc150,6,bank[name] bank[name]x10 dev[name] dev[name]x10 dev_oos[name] dev_oos[name]x10
+decision,openjev-1.7b,hwu64,2,bank[name] dev[name]
+decision,openjev-1.7b,ledgar,2,bank[name]x4 dev[name]x4
+decision,openjev-1.7b,massive_en,2,bank[name] dev[name]
+decision,openjev-1.7b,wos,2,bank[name]x3 dev[name]x3
+decision,or-clef-flash,banking77,2,bank[name] dev[name]
+decision,or-clef-flash,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-clef-flash,hwu64,2,bank[name] dev[name]
+decision,or-clef-flash,massive_en,2,bank[name] dev[name]
+decision,or-clef-flash,wos,2,bank[name] dev[name]
+decision,or-d1-ultra,banking77,2,bank[name] dev[name]
+decision,or-d1-ultra,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-d1-ultra,hwu64,2,bank[name] dev[name]
+decision,or-d1-ultra,massive_en,2,bank[name] dev[name]
+decision,or-d1-ultra,wos,2,bank[name] dev[name]
+decision,or-drex-v2,banking77,2,bank[name] dev[name]
+decision,or-drex-v2,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-drex-v2,hwu64,2,bank[name] dev[name]
+decision,or-drex-v2,massive_en,2,bank[name] dev[name]
+decision,or-drex-v2,wos,2,bank[name] dev[name]
+decision,or-jev-1.14,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-kev-4b,banking77,2,bank[name] dev[name]
+decision,or-kev-4b,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-kev-4b,hwu64,2,bank[name] dev[name]
+decision,or-kev-4b,massive_en,2,bank[name] dev[name]
+decision,or-ms-decision-1,banking77,2,bank[name] dev[name]
+decision,or-ms-decision-1,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,or-ms-decision-1,hwu64,2,bank[name] dev[name]
+decision,or-ms-decision-1,massive_en,2,bank[name] dev[name]
+decision,or-ms-decision-1,wos,2,bank[name] dev[name]
+decision,pplx-decider,banking77,2,bank[name] dev[name]
+decision,pplx-decider,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,pplx-decider,hwu64,2,bank[name] dev[name]
+decision,pplx-decider,massive_en,2,bank[name] dev[name]
+decision,pplx-decider-flash,banking77,2,bank[name] dev[name]
+decision,pplx-decider-flash,clinc150,3,bank[name] dev[name] dev_oos[name]
+decision,pplx-decider-flash,hwu64,2,bank[name] dev[name]
+decision,pplx-decider-flash,massive_en,2,bank[name] dev[name]

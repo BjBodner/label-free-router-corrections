@@ -1,0 +1,405 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 59/199 [00:00<00:00, 579.98it/s]Loading weights:  97%|█████████▋| 194/199 [00:00<00:00, 1023.91it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 981.74it/s] 
+[rehearsal clinc_real bge-small raw] done
+[rehearsal clinc_real bge-small centring] done
+[rehearsal clinc_real bge-small centring_inverted_softmax] done
+[rehearsal clinc_real bge-small sinkhorn] done
+[rehearsal clinc_real bge-small x_knn_smooth] done
+[rehearsal clinc_real bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   3%|▎         | 12/391 [00:00<00:04, 84.87it/s]Loading weights:   5%|▌         | 21/391 [00:00<00:11, 32.82it/s]Loading weights:   7%|▋         | 29/391 [00:00<00:09, 39.45it/s]Loading weights:   9%|▉         | 35/391 [00:00<00:08, 39.66it/s]Loading weights:  10%|█         | 41/391 [00:00<00:07, 43.75it/s]Loading weights:  12%|█▏        | 47/391 [00:01<00:07, 46.78it/s]Loading weights:  14%|█▎        | 53/391 [00:01<00:07, 42.83it/s]Loading weights:  17%|█▋        | 66/391 [00:01<00:05, 59.41it/s]Loading weights:  21%|██        | 83/391 [00:01<00:03, 84.29it/s]Loading weights:  24%|██▍       | 93/391 [00:01<00:03, 79.24it/s]Loading weights:  26%|██▌       | 102/391 [00:01<00:04, 70.20it/s]Loading weights:  29%|██▉       | 113/391 [00:01<00:03, 72.72it/s]Loading weights:  32%|███▏      | 124/391 [00:02<00:03, 78.20it/s]Loading weights:  34%|███▍      | 134/391 [00:02<00:03, 71.93it/s]Loading weights:  38%|███▊      | 147/391 [00:02<00:02, 83.07it/s]Loading weights:  41%|████      | 159/391 [00:02<00:02, 89.05it/s]Loading weights:  45%|████▍     | 174/391 [00:02<00:02, 82.76it/s]Loading weights:  47%|████▋     | 183/391 [00:02<00:02, 76.84it/s]Loading weights:  49%|████▉     | 191/391 [00:02<00:03, 65.30it/s]Loading weights:  51%|█████▏    | 201/391 [00:03<00:02, 71.78it/s]Loading weights:  54%|█████▍    | 213/391 [00:03<00:02, 68.46it/s]Loading weights:  57%|█████▋    | 221/391 [00:03<00:03, 53.72it/s]Loading weights:  59%|█████▉    | 230/391 [00:03<00:02, 57.75it/s]Loading weights:  61%|██████    | 237/391 [00:03<00:03, 43.82it/s]Loading weights:  62%|██████▏   | 243/391 [00:04<00:03, 44.08it/s]Loading weights: 100%|██████████| 391/391 [00:04<00:00, 95.84it/s]
+[rehearsal clinc_real bge-large raw] done
+[rehearsal clinc_real bge-large centring] done
+[rehearsal clinc_real bge-large centring_inverted_softmax] done
+[rehearsal clinc_real bge-large sinkhorn] done
+[rehearsal clinc_real bge-large x_knn_smooth] done
+[rehearsal clinc_real bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|▏         | 9/391 [00:00<00:05, 76.23it/s]Loading weights:   6%|▌         | 23/391 [00:00<00:03, 93.06it/s]Loading weights:   8%|▊         | 33/391 [00:00<00:05, 66.81it/s]Loading weights:  10%|█         | 41/391 [00:00<00:05, 60.59it/s]Loading weights:  12%|█▏        | 48/391 [00:00<00:07, 45.34it/s]Loading weights:  14%|█▍        | 54/391 [00:01<00:08, 39.94it/s]Loading weights:  15%|█▌        | 60/391 [00:01<00:07, 42.65it/s]Loading weights:  17%|█▋        | 68/391 [00:01<00:06, 49.01it/s]Loading weights:  19%|█▉        | 76/391 [00:01<00:06, 49.82it/s]Loading weights:  21%|██▏       | 84/391 [00:01<00:05, 55.15it/s]Loading weights:  27%|██▋       | 104/391 [00:01<00:03, 88.36it/s]Loading weights:  30%|██▉       | 116/391 [00:01<00:03, 83.78it/s]Loading weights:  32%|███▏      | 126/391 [00:01<00:03, 82.96it/s]Loading weights:  35%|███▍      | 136/391 [00:02<00:02, 86.99it/s]Loading weights:  37%|███▋      | 146/391 [00:02<00:04, 57.84it/s]Loading weights:  39%|███▉      | 154/391 [00:02<00:05, 43.26it/s]Loading weights:  41%|████▏     | 162/391 [00:02<00:04, 46.34it/s]Loading weights:  44%|████▍     | 172/391 [00:02<00:04, 52.28it/s]Loading weights:  46%|████▌     | 179/391 [00:03<00:04, 50.64it/s]Loading weights:  47%|████▋     | 185/391 [00:03<00:04, 44.03it/s]Loading weights:  50%|████▉     | 194/391 [00:03<00:03, 49.86it/s]Loading weights:  51%|█████     | 200/391 [00:03<00:03, 50.42it/s]Loading weights:  53%|█████▎    | 207/391 [00:03<00:03, 51.03it/s]Loading weights:  55%|█████▍    | 214/391 [00:03<00:03, 49.93it/s]Loading weights:  57%|█████▋    | 221/391 [00:03<00:03, 53.68it/s]Loading weights:  58%|█████▊    | 227/391 [00:04<00:03, 54.40it/s]Loading weights: 100%|██████████| 391/391 [00:04<00:00, 95.69it/s]
+[rehearsal clinc_real e5-large raw] done
+[rehearsal clinc_real e5-large centring] done
+[rehearsal clinc_real e5-large centring_inverted_softmax] done
+[rehearsal clinc_real e5-large sinkhorn] done
+[rehearsal clinc_real e5-large x_knn_smooth] done
+[rehearsal clinc_real e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|▏         | 8/391 [00:00<00:05, 72.86it/s]Loading weights:   6%|▌         | 23/391 [00:00<00:03, 101.83it/s]Loading weights:  12%|█▏        | 46/391 [00:00<00:02, 154.54it/s]Loading weights:  16%|█▌        | 62/391 [00:00<00:02, 124.50it/s]Loading weights:  21%|██        | 82/391 [00:00<00:02, 145.30it/s]Loading weights:  25%|██▌       | 98/391 [00:00<00:02, 125.28it/s]Loading weights:  30%|███       | 119/391 [00:00<00:01, 141.78it/s]Loading weights:  35%|███▍      | 135/391 [00:01<00:02, 124.98it/s]Loading weights:  38%|███▊      | 149/391 [00:01<00:02, 94.88it/s] Loading weights:  42%|████▏     | 166/391 [00:01<00:02, 110.12it/s]Loading weights:  46%|████▋     | 181/391 [00:01<00:02, 99.63it/s] Loading weights:  50%|████▉     | 194/391 [00:01<00:01, 104.42it/s]Loading weights:  53%|█████▎    | 209/391 [00:01<00:01, 114.60it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 215.65it/s]
+This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[rehearsal clinc_real gte-large raw] done
+[rehearsal clinc_real gte-large centring] done
+[rehearsal clinc_real gte-large centring_inverted_softmax] done
+[rehearsal clinc_real gte-large sinkhorn] done
+[rehearsal clinc_real gte-large x_knn_smooth] done
+[rehearsal clinc_real gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:   4%|▎         | 5/134 [00:00<00:02, 44.32it/s]Loading weights:  13%|█▎        | 18/134 [00:00<00:01, 91.87it/s]Loading weights:  21%|██        | 28/134 [00:00<00:01, 94.27it/s]Loading weights:  33%|███▎      | 44/134 [00:00<00:00, 114.12it/s]Loading weights:  42%|████▏     | 56/134 [00:00<00:01, 66.83it/s] Loading weights:  49%|████▊     | 65/134 [00:00<00:01, 54.88it/s]Loading weights: 100%|██████████| 134/134 [00:01<00:00, 125.38it/s]
+[rehearsal clinc_real modernbert raw] done
+[rehearsal clinc_real modernbert centring] done
+[rehearsal clinc_real modernbert centring_inverted_softmax] done
+[rehearsal clinc_real modernbert sinkhorn] done
+[rehearsal clinc_real modernbert x_knn_smooth] done
+[rehearsal clinc_real modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 48/199 [00:00<00:00, 475.23it/s]Loading weights:  48%|████▊     | 96/199 [00:00<00:00, 407.54it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 829.00it/s]
+[rehearsal clinc150_holdout bge-small raw] done
+[rehearsal clinc150_holdout bge-small centring] done
+[rehearsal clinc150_holdout bge-small centring_inverted_softmax] done
+[rehearsal clinc150_holdout bge-small sinkhorn] done
+[rehearsal clinc150_holdout bge-small x_knn_smooth] done
+[rehearsal clinc150_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   4%|▍         | 16/391 [00:00<00:02, 155.35it/s]Loading weights:   8%|▊         | 32/391 [00:00<00:03, 115.66it/s]Loading weights:  14%|█▎        | 53/391 [00:00<00:03, 111.84it/s]Loading weights:  17%|█▋        | 65/391 [00:00<00:02, 113.54it/s]Loading weights:  20%|█▉        | 77/391 [00:00<00:03, 93.36it/s] Loading weights:  22%|██▏       | 87/391 [00:00<00:03, 86.90it/s]Loading weights:  25%|██▍       | 96/391 [00:01<00:04, 73.26it/s]Loading weights:  27%|██▋       | 104/391 [00:01<00:04, 65.22it/s]Loading weights:  32%|███▏      | 127/391 [00:01<00:03, 84.80it/s]Loading weights:  35%|███▍      | 136/391 [00:01<00:03, 77.60it/s]Loading weights:  37%|███▋      | 144/391 [00:01<00:03, 72.15it/s]Loading weights:  39%|███▉      | 152/391 [00:02<00:05, 45.93it/s]Loading weights:  40%|████      | 158/391 [00:02<00:05, 45.84it/s]Loading weights:  42%|████▏     | 165/391 [00:02<00:04, 46.67it/s]Loading weights:  44%|████▍     | 172/391 [00:02<00:05, 43.16it/s]Loading weights:  46%|████▌     | 178/391 [00:02<00:05, 40.38it/s]Loading weights:  47%|████▋     | 183/391 [00:03<00:06, 31.70it/s]Loading weights:  48%|████▊     | 189/391 [00:03<00:05, 34.13it/s]Loading weights:  50%|█████     | 197/391 [00:03<00:05, 36.80it/s]Loading weights:  51%|█████▏    | 201/391 [00:03<00:05, 34.49it/s]Loading weights:  53%|█████▎    | 207/391 [00:03<00:05, 35.27it/s]Loading weights:  54%|█████▍    | 212/391 [00:03<00:04, 35.83it/s]Loading weights:  55%|█████▌    | 217/391 [00:03<00:04, 38.47it/s]Loading weights:  58%|█████▊    | 225/391 [00:04<00:03, 45.40it/s]Loading weights:  62%|██████▏   | 242/391 [00:04<00:02, 57.83it/s]Loading weights:  64%|██████▍   | 250/391 [00:04<00:02, 52.09it/s]Loading weights:  65%|██████▌   | 256/391 [00:04<00:03, 43.34it/s]Loading weights: 100%|██████████| 391/391 [00:04<00:00, 82.62it/s]
+[rehearsal clinc150_holdout bge-large raw] done
+[rehearsal clinc150_holdout bge-large centring] done
+[rehearsal clinc150_holdout bge-large centring_inverted_softmax] done
+[rehearsal clinc150_holdout bge-large sinkhorn] done
+[rehearsal clinc150_holdout bge-large x_knn_smooth] done
+[rehearsal clinc150_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|          | 4/391 [00:00<00:14, 26.90it/s]Loading weights:   2%|▏         | 9/391 [00:00<00:10, 37.73it/s]Loading weights:   3%|▎         | 13/391 [00:00<00:12, 31.01it/s]Loading weights:   5%|▌         | 20/391 [00:00<00:08, 42.42it/s]Loading weights:   6%|▋         | 25/391 [00:00<00:10, 34.29it/s]Loading weights:   8%|▊         | 30/391 [00:00<00:09, 37.77it/s]Loading weights:   9%|▉         | 35/391 [00:00<00:09, 37.31it/s]Loading weights:  10%|▉         | 39/391 [00:01<00:09, 35.99it/s]Loading weights:  11%|█▏        | 44/391 [00:01<00:10, 33.90it/s]Loading weights:  14%|█▍        | 55/391 [00:01<00:08, 41.67it/s]Loading weights:  15%|█▌        | 60/391 [00:01<00:08, 38.66it/s]Loading weights:  18%|█▊        | 72/391 [00:01<00:06, 52.71it/s]Loading weights:  20%|█▉        | 78/391 [00:01<00:06, 48.56it/s]Loading weights:  22%|██▏       | 86/391 [00:02<00:05, 51.95it/s]Loading weights:  24%|██▎       | 92/391 [00:02<00:06, 48.83it/s]Loading weights:  25%|██▍       | 97/391 [00:02<00:06, 42.10it/s]Loading weights:  26%|██▋       | 103/391 [00:02<00:06, 44.86it/s]Loading weights:  28%|██▊       | 110/391 [00:02<00:05, 49.59it/s]Loading weights:  30%|██▉       | 116/391 [00:02<00:05, 51.18it/s]Loading weights:  33%|███▎      | 129/391 [00:02<00:04, 60.39it/s]Loading weights:  35%|███▌      | 137/391 [00:02<00:03, 64.54it/s]Loading weights:  37%|███▋      | 145/391 [00:03<00:03, 61.52it/s]Loading weights:  39%|███▉      | 152/391 [00:03<00:03, 62.28it/s]Loading weights:  41%|████      | 160/391 [00:03<00:03, 65.97it/s]Loading weights:  43%|████▎     | 168/391 [00:03<00:03, 68.38it/s]Loading weights:  46%|████▌     | 178/391 [00:03<00:03, 64.16it/s]Loading weights:  48%|████▊     | 188/391 [00:03<00:02, 67.89it/s]Loading weights:  97%|█████████▋| 379/391 [00:03<00:00, 499.78it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 102.03it/s]
+[rehearsal clinc150_holdout e5-large raw] done
+[rehearsal clinc150_holdout e5-large centring] done
+[rehearsal clinc150_holdout e5-large centring_inverted_softmax] done
+[rehearsal clinc150_holdout e5-large sinkhorn] done
+[rehearsal clinc150_holdout e5-large x_knn_smooth] done
+[rehearsal clinc150_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|▏         | 6/391 [00:00<00:08, 47.93it/s]Loading weights:   3%|▎         | 12/391 [00:00<00:09, 38.31it/s]Loading weights:   4%|▍         | 16/391 [00:00<00:10, 36.87it/s]Loading weights:  11%|█         | 43/391 [00:00<00:03, 107.49it/s]Loading weights:  15%|█▍        | 58/391 [00:00<00:03, 108.83it/s]Loading weights:  18%|█▊        | 70/391 [00:00<00:03, 93.52it/s] Loading weights:  21%|██        | 81/391 [00:01<00:04, 69.32it/s]Loading weights:  23%|██▎       | 90/391 [00:01<00:04, 62.82it/s]Loading weights:  25%|██▌       | 98/391 [00:01<00:04, 60.40it/s]Loading weights:  27%|██▋       | 106/391 [00:01<00:04, 58.31it/s]Loading weights:  29%|██▉       | 113/391 [00:01<00:05, 51.88it/s]Loading weights:  30%|███       | 119/391 [00:01<00:06, 43.05it/s]Loading weights:  32%|███▏      | 125/391 [00:02<00:06, 44.22it/s]Loading weights:  34%|███▍      | 132/391 [00:02<00:05, 44.94it/s]Loading weights:  36%|███▌      | 141/391 [00:02<00:04, 51.94it/s]Loading weights:  38%|███▊      | 147/391 [00:02<00:05, 44.83it/s]Loading weights:  39%|███▉      | 152/391 [00:02<00:05, 42.42it/s]Loading weights:  41%|████      | 159/391 [00:02<00:05, 43.32it/s]Loading weights:  42%|████▏     | 166/391 [00:02<00:04, 46.85it/s]Loading weights:  44%|████▍     | 173/391 [00:03<00:04, 47.78it/s]Loading weights:  46%|████▌     | 178/391 [00:03<00:04, 46.78it/s]Loading weights:  47%|████▋     | 183/391 [00:03<00:04, 43.20it/s]Loading weights:  51%|█████     | 198/391 [00:03<00:02, 66.65it/s]Loading weights:  54%|█████▎    | 210/391 [00:03<00:02, 76.95it/s]Loading weights:  87%|████████▋ | 341/391 [00:03<00:00, 390.83it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 105.32it/s]
+This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[rehearsal clinc150_holdout gte-large raw] done
+[rehearsal clinc150_holdout gte-large centring] done
+[rehearsal clinc150_holdout gte-large centring_inverted_softmax] done
+[rehearsal clinc150_holdout gte-large sinkhorn] done
+[rehearsal clinc150_holdout gte-large x_knn_smooth] done
+[rehearsal clinc150_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:   7%|▋         | 9/134 [00:00<00:01, 87.81it/s]Loading weights:  13%|█▎        | 18/134 [00:00<00:02, 50.04it/s]Loading weights:  22%|██▏       | 29/134 [00:00<00:01, 67.65it/s]Loading weights:  33%|███▎      | 44/134 [00:00<00:00, 92.75it/s]Loading weights:  41%|████      | 55/134 [00:00<00:00, 93.31it/s]Loading weights:  49%|████▉     | 66/134 [00:00<00:00, 69.02it/s]Loading weights:  56%|█████▌    | 75/134 [00:01<00:00, 66.86it/s]Loading weights: 100%|██████████| 134/134 [00:01<00:00, 124.06it/s]
+[rehearsal clinc150_holdout modernbert raw] done
+[rehearsal clinc150_holdout modernbert centring] done
+[rehearsal clinc150_holdout modernbert centring_inverted_softmax] done
+[rehearsal clinc150_holdout modernbert sinkhorn] done
+[rehearsal clinc150_holdout modernbert x_knn_smooth] done
+[rehearsal clinc150_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2539.72it/s]
+[rehearsal banking77_holdout bge-small raw] done
+[rehearsal banking77_holdout bge-small centring] done
+[rehearsal banking77_holdout bge-small centring_inverted_softmax] done
+[rehearsal banking77_holdout bge-small sinkhorn] done
+[rehearsal banking77_holdout bge-small x_knn_smooth] done
+[rehearsal banking77_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   3%|▎         | 12/391 [00:00<00:03, 99.59it/s]Loading weights:   6%|▌         | 22/391 [00:00<00:09, 40.07it/s]Loading weights:   7%|▋         | 28/391 [00:00<00:08, 41.69it/s]Loading weights:   9%|▊         | 34/391 [00:00<00:08, 43.27it/s]Loading weights:  10%|▉         | 39/391 [00:00<00:08, 41.17it/s]Loading weights:  11%|█▏        | 44/391 [00:01<00:09, 37.73it/s]Loading weights:  13%|█▎        | 49/391 [00:01<00:11, 28.93it/s]Loading weights:  14%|█▎        | 53/391 [00:01<00:10, 30.74it/s]Loading weights:  16%|█▌        | 61/391 [00:01<00:08, 38.06it/s]Loading weights:  17%|█▋        | 67/391 [00:01<00:07, 42.01it/s]Loading weights:  18%|█▊        | 72/391 [00:01<00:08, 37.88it/s]Loading weights:  20%|█▉        | 77/391 [00:02<00:11, 26.23it/s]Loading weights:  21%|██▏       | 84/391 [00:02<00:14, 21.04it/s]Loading weights:  23%|██▎       | 88/391 [00:02<00:14, 20.38it/s]Loading weights:  24%|██▍       | 93/391 [00:02<00:12, 24.40it/s]Loading weights:  25%|██▌       | 98/391 [00:03<00:11, 25.18it/s]Loading weights:  26%|██▋       | 103/391 [00:03<00:10, 28.52it/s]Loading weights:  27%|██▋       | 107/391 [00:03<00:10, 28.28it/s]Loading weights:  28%|██▊       | 111/391 [00:03<00:09, 29.95it/s]Loading weights:  29%|██▉       | 115/391 [00:03<00:09, 28.47it/s]Loading weights:  31%|███       | 122/391 [00:03<00:07, 37.32it/s]Loading weights:  32%|███▏      | 127/391 [00:04<00:11, 22.30it/s]Loading weights:  34%|███▎      | 131/391 [00:04<00:12, 21.31it/s]Loading weights:  36%|███▌      | 141/391 [00:04<00:08, 31.12it/s]Loading weights:  37%|███▋      | 145/391 [00:04<00:08, 30.43it/s]Loading weights:  39%|███▊      | 151/391 [00:05<00:10, 23.95it/s]Loading weights:  40%|████      | 157/391 [00:05<00:07, 29.34it/s]Loading weights:  42%|████▏     | 163/391 [00:05<00:06, 33.89it/s]Loading weights:  45%|████▌     | 176/391 [00:05<00:05, 40.36it/s]Loading weights: 100%|██████████| 391/391 [00:05<00:00, 68.87it/s]
+[rehearsal banking77_holdout bge-large raw] done
+[rehearsal banking77_holdout bge-large centring] done
+[rehearsal banking77_holdout bge-large centring_inverted_softmax] done
+[rehearsal banking77_holdout bge-large sinkhorn] done
+[rehearsal banking77_holdout bge-large x_knn_smooth] done
+[rehearsal banking77_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|▏         | 8/391 [00:00<00:04, 76.72it/s]Loading weights:   4%|▍         | 16/391 [00:00<00:08, 44.83it/s]Loading weights:   7%|▋         | 26/391 [00:00<00:07, 51.69it/s]Loading weights:   9%|▊         | 34/391 [00:00<00:06, 54.03it/s]Loading weights:  10%|█         | 40/391 [00:00<00:06, 55.06it/s]Loading weights:  12%|█▏        | 46/391 [00:00<00:06, 51.98it/s]Loading weights:  14%|█▎        | 53/391 [00:00<00:06, 53.63it/s]Loading weights:  15%|█▌        | 59/391 [00:01<00:06, 53.32it/s]Loading weights:  17%|█▋        | 65/391 [00:01<00:07, 41.61it/s]Loading weights:  19%|█▉        | 76/391 [00:01<00:05, 56.43it/s]Loading weights:  24%|██▍       | 93/391 [00:01<00:03, 83.42it/s]Loading weights:  26%|██▋       | 103/391 [00:01<00:03, 78.68it/s]Loading weights:  29%|██▊       | 112/391 [00:01<00:04, 65.11it/s]Loading weights:  31%|███       | 120/391 [00:02<00:05, 52.80it/s]Loading weights:  32%|███▏      | 127/391 [00:02<00:04, 54.26it/s]Loading weights:  35%|███▍      | 135/391 [00:02<00:04, 52.45it/s]Loading weights:  37%|███▋      | 143/391 [00:02<00:04, 54.19it/s]Loading weights:  38%|███▊      | 149/391 [00:02<00:04, 53.13it/s]Loading weights:  40%|███▉      | 155/391 [00:02<00:04, 54.45it/s]Loading weights:  42%|████▏     | 163/391 [00:02<00:03, 57.69it/s]Loading weights:  43%|████▎     | 169/391 [00:03<00:04, 46.99it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 124.48it/s]
+[rehearsal banking77_holdout e5-large raw] done
+[rehearsal banking77_holdout e5-large centring] done
+[rehearsal banking77_holdout e5-large centring_inverted_softmax] done
+[rehearsal banking77_holdout e5-large sinkhorn] done
+[rehearsal banking77_holdout e5-large x_knn_smooth] done
+[rehearsal banking77_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/391 [00:00<00:03, 102.05it/s]Loading weights:   6%|▋         | 25/391 [00:00<00:03, 121.65it/s]Loading weights:  10%|▉         | 38/391 [00:00<00:02, 123.95it/s]Loading weights:  13%|█▎        | 51/391 [00:00<00:03, 100.55it/s]Loading weights:  19%|█▉        | 76/391 [00:00<00:02, 141.86it/s]Loading weights:  23%|██▎       | 91/391 [00:00<00:02, 119.33it/s]Loading weights:  29%|██▉       | 114/391 [00:00<00:01, 147.17it/s]Loading weights:  34%|███▎      | 131/391 [00:01<00:02, 123.44it/s]Loading weights:  37%|███▋      | 146/391 [00:01<00:01, 129.56it/s]Loading weights:  41%|████      | 161/391 [00:01<00:02, 112.38it/s]Loading weights:  45%|████▍     | 174/391 [00:01<00:02, 83.87it/s] Loading weights:  68%|██████▊   | 267/391 [00:01<00:00, 246.48it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 228.47it/s]
+This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[rehearsal banking77_holdout gte-large raw] done
+[rehearsal banking77_holdout gte-large centring] done
+[rehearsal banking77_holdout gte-large centring_inverted_softmax] done
+[rehearsal banking77_holdout gte-large sinkhorn] done
+[rehearsal banking77_holdout gte-large x_knn_smooth] done
+[rehearsal banking77_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:   6%|▌         | 8/134 [00:00<00:02, 53.81it/s]Loading weights:  13%|█▎        | 17/134 [00:00<00:01, 67.91it/s]Loading weights:  21%|██        | 28/134 [00:00<00:01, 79.37it/s]Loading weights:  31%|███▏      | 42/134 [00:00<00:00, 98.99it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 273.86it/s]
+[rehearsal banking77_holdout modernbert raw] done
+[rehearsal banking77_holdout modernbert centring] done
+[rehearsal banking77_holdout modernbert centring_inverted_softmax] done
+[rehearsal banking77_holdout modernbert sinkhorn] done
+[rehearsal banking77_holdout modernbert x_knn_smooth] done
+[rehearsal banking77_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 496.89it/s]Loading weights:  57%|█████▋    | 113/199 [00:00<00:00, 538.28it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 895.20it/s]
+[rehearsal hwu64_holdout bge-small raw] done
+[rehearsal hwu64_holdout bge-small centring] done
+[rehearsal hwu64_holdout bge-small centring_inverted_softmax] done
+[rehearsal hwu64_holdout bge-small sinkhorn] done
+[rehearsal hwu64_holdout bge-small x_knn_smooth] done
+[rehearsal hwu64_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/391 [00:00<00:04, 93.03it/s]Loading weights:   5%|▌         | 21/391 [00:00<00:06, 59.68it/s]Loading weights:   8%|▊         | 32/391 [00:00<00:04, 71.87it/s]Loading weights:  10%|█         | 40/391 [00:00<00:04, 72.16it/s]Loading weights:  12%|█▏        | 48/391 [00:00<00:05, 67.76it/s]Loading weights:  15%|█▍        | 57/391 [00:00<00:05, 65.50it/s]Loading weights:  16%|█▋        | 64/391 [00:00<00:05, 63.23it/s]Loading weights:  18%|█▊        | 71/391 [00:01<00:05, 57.14it/s]Loading weights:  20%|█▉        | 78/391 [00:01<00:05, 58.93it/s]Loading weights:  22%|██▏       | 87/391 [00:01<00:05, 60.41it/s]Loading weights:  25%|██▍       | 97/391 [00:01<00:04, 69.99it/s]Loading weights:  27%|██▋       | 105/391 [00:01<00:04, 70.91it/s]Loading weights:  29%|██▉       | 113/391 [00:01<00:04, 57.00it/s]Loading weights:  31%|███       | 120/391 [00:01<00:04, 58.56it/s]Loading weights:  33%|███▎      | 128/391 [00:02<00:04, 62.63it/s]Loading weights:  35%|███▍      | 135/391 [00:02<00:04, 62.88it/s]Loading weights:  36%|███▋      | 142/391 [00:02<00:03, 63.52it/s]Loading weights:  38%|███▊      | 149/391 [00:02<00:03, 61.25it/s]Loading weights:  41%|████      | 159/391 [00:02<00:03, 69.72it/s]Loading weights:  43%|████▎     | 169/391 [00:02<00:03, 72.53it/s]Loading weights:  45%|████▌     | 177/391 [00:02<00:03, 63.27it/s]Loading weights: 100%|██████████| 391/391 [00:02<00:00, 140.47it/s]
+[rehearsal hwu64_holdout bge-large raw] done
+[rehearsal hwu64_holdout bge-large centring] done
+[rehearsal hwu64_holdout bge-large centring_inverted_softmax] done
+[rehearsal hwu64_holdout bge-large sinkhorn] done
+[rehearsal hwu64_holdout bge-large x_knn_smooth] done
+[rehearsal hwu64_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   5%|▍         | 19/391 [00:00<00:02, 157.36it/s]Loading weights:   9%|▉         | 35/391 [00:00<00:02, 135.43it/s]Loading weights:  16%|█▌        | 63/391 [00:00<00:01, 173.11it/s]Loading weights:  21%|██        | 81/391 [00:00<00:02, 110.49it/s]Loading weights:  24%|██▍       | 95/391 [00:00<00:03, 87.47it/s] Loading weights:  27%|██▋       | 106/391 [00:01<00:04, 69.45it/s]Loading weights:  29%|██▉       | 115/391 [00:01<00:04, 64.83it/s]Loading weights:  31%|███▏      | 123/391 [00:01<00:04, 63.61it/s]Loading weights:  33%|███▎      | 130/391 [00:01<00:04, 63.03it/s]Loading weights:  35%|███▌      | 138/391 [00:01<00:03, 63.68it/s]Loading weights:  37%|███▋      | 145/391 [00:01<00:03, 62.71it/s]Loading weights:  40%|███▉      | 155/391 [00:01<00:03, 71.09it/s]Loading weights:  42%|████▏     | 165/391 [00:02<00:03, 72.84it/s]Loading weights:  44%|████▍     | 173/391 [00:02<00:03, 71.73it/s]Loading weights:  46%|████▋     | 181/391 [00:02<00:03, 65.54it/s]Loading weights:  48%|████▊     | 188/391 [00:02<00:04, 46.68it/s]Loading weights:  51%|█████     | 200/391 [00:02<00:03, 56.22it/s]Loading weights:  53%|█████▎    | 207/391 [00:03<00:04, 42.28it/s]Loading weights:  55%|█████▌    | 217/391 [00:03<00:03, 50.16it/s]Loading weights:  57%|█████▋    | 224/391 [00:03<00:03, 53.32it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 118.96it/s]
+[rehearsal hwu64_holdout e5-large raw] done
+[rehearsal hwu64_holdout e5-large centring] done
+[rehearsal hwu64_holdout e5-large centring_inverted_softmax] done
+[rehearsal hwu64_holdout e5-large sinkhorn] done
+[rehearsal hwu64_holdout e5-large x_knn_smooth] done
+[rehearsal hwu64_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   2%|▏         | 9/391 [00:00<00:04, 84.13it/s]Loading weights:   6%|▋         | 25/391 [00:00<00:03, 115.75it/s]Loading weights:  11%|█▏        | 44/391 [00:00<00:02, 130.70it/s]Loading weights:  15%|█▍        | 57/391 [00:00<00:02, 112.95it/s]Loading weights:  18%|█▊        | 71/391 [00:00<00:02, 117.77it/s]Loading weights:  21%|██        | 83/391 [00:00<00:03, 97.47it/s] Loading weights:  24%|██▍       | 94/391 [00:00<00:03, 88.36it/s]Loading weights:  29%|██▉       | 114/391 [00:01<00:02, 111.94it/s]Loading weights:  33%|███▎      | 128/391 [00:01<00:02, 118.95it/s]Loading weights:  36%|███▌      | 141/391 [00:01<00:02, 109.51it/s]Loading weights:  41%|████      | 160/391 [00:01<00:01, 127.94it/s]Loading weights:  45%|████▍     | 174/391 [00:01<00:02, 93.65it/s] Loading weights: 100%|██████████| 391/391 [00:01<00:00, 233.32it/s]
+This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[rehearsal hwu64_holdout gte-large raw] done
+[rehearsal hwu64_holdout gte-large centring] done
+[rehearsal hwu64_holdout gte-large centring_inverted_softmax] done
+[rehearsal hwu64_holdout gte-large sinkhorn] done
+[rehearsal hwu64_holdout gte-large x_knn_smooth] done
+[rehearsal hwu64_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:   3%|▎         | 4/134 [00:00<00:03, 39.23it/s]Loading weights:   9%|▉         | 12/134 [00:00<00:02, 56.89it/s]Loading weights:  17%|█▋        | 23/134 [00:00<00:01, 78.71it/s]Loading weights:  26%|██▌       | 35/134 [00:00<00:01, 88.45it/s]Loading weights:  33%|███▎      | 44/134 [00:00<00:01, 73.90it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 197.04it/s]
+[rehearsal hwu64_holdout modernbert raw] done
+[rehearsal hwu64_holdout modernbert centring] done
+[rehearsal hwu64_holdout modernbert centring_inverted_softmax] done
+[rehearsal hwu64_holdout modernbert sinkhorn] done
+[rehearsal hwu64_holdout modernbert x_knn_smooth] done
+[rehearsal hwu64_holdout modernbert x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 41/199 [00:00<00:00, 397.63it/s]Loading weights:  41%|████      | 81/199 [00:00<00:00, 309.30it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 751.46it/s]
+[rehearsal massive_en_holdout bge-small raw] done
+[rehearsal massive_en_holdout bge-small centring] done
+[rehearsal massive_en_holdout bge-small centring_inverted_softmax] done
+[rehearsal massive_en_holdout bge-small sinkhorn] done
+[rehearsal massive_en_holdout bge-small x_knn_smooth] done
+[rehearsal massive_en_holdout bge-small x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   4%|▎         | 14/391 [00:00<00:06, 62.06it/s]Loading weights:   6%|▌         | 22/391 [00:00<00:06, 56.99it/s]Loading weights:   7%|▋         | 28/391 [00:00<00:08, 42.04it/s]Loading weights:   9%|▉         | 35/391 [00:00<00:08, 43.71it/s]Loading weights:  12%|█▏        | 45/391 [00:00<00:06, 53.64it/s]Loading weights:  14%|█▎        | 53/391 [00:01<00:06, 54.29it/s]Loading weights:  20%|█▉        | 78/391 [00:01<00:03, 94.90it/s]Loading weights:  23%|██▎       | 89/391 [00:01<00:03, 89.81it/s]Loading weights:  25%|██▌       | 99/391 [00:01<00:03, 87.61it/s]Loading weights:  29%|██▉       | 113/391 [00:01<00:02, 100.33it/s]Loading weights:  32%|███▏      | 124/391 [00:01<00:04, 55.81it/s] Loading weights:  34%|███▍      | 133/391 [00:02<00:05, 50.98it/s]Loading weights:  36%|███▌      | 140/391 [00:02<00:04, 51.67it/s]Loading weights:  39%|███▉      | 152/391 [00:02<00:04, 55.43it/s]Loading weights:  41%|████      | 159/391 [00:02<00:04, 53.43it/s]Loading weights:  43%|████▎     | 167/391 [00:02<00:04, 51.96it/s]Loading weights:  44%|████▍     | 173/391 [00:02<00:04, 44.93it/s]Loading weights:  46%|████▌     | 178/391 [00:03<00:04, 44.60it/s]Loading weights:  47%|████▋     | 183/391 [00:03<00:04, 43.75it/s]Loading weights:  48%|████▊     | 188/391 [00:03<00:04, 40.92it/s]Loading weights:  49%|████▉     | 193/391 [00:03<00:04, 41.30it/s]Loading weights:  51%|█████     | 199/391 [00:03<00:04, 44.48it/s]Loading weights:  52%|█████▏    | 204/391 [00:03<00:04, 40.09it/s]Loading weights:  53%|█████▎    | 209/391 [00:03<00:05, 32.36it/s]Loading weights:  54%|█████▍    | 213/391 [00:04<00:05, 31.38it/s]Loading weights:  55%|█████▌    | 217/391 [00:04<00:05, 32.92it/s]Loading weights: 100%|██████████| 391/391 [00:04<00:00, 91.97it/s]
+[rehearsal massive_en_holdout bge-large raw] done
+[rehearsal massive_en_holdout bge-large centring] done
+[rehearsal massive_en_holdout bge-large centring_inverted_softmax] done
+[rehearsal massive_en_holdout bge-large sinkhorn] done
+[rehearsal massive_en_holdout bge-large x_knn_smooth] done
+[rehearsal massive_en_holdout bge-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   4%|▍         | 16/391 [00:00<00:02, 134.06it/s]Loading weights:   8%|▊         | 30/391 [00:00<00:03, 90.38it/s] Loading weights:  10%|█         | 40/391 [00:00<00:05, 65.38it/s]Loading weights:  12%|█▏        | 48/391 [00:00<00:05, 63.43it/s]Loading weights:  14%|█▍        | 55/391 [00:00<00:05, 62.85it/s]Loading weights:  16%|█▌        | 62/391 [00:00<00:05, 56.12it/s]Loading weights:  17%|█▋        | 68/391 [00:01<00:05, 55.15it/s]Loading weights:  19%|█▉        | 75/391 [00:01<00:05, 57.56it/s]Loading weights:  21%|██        | 81/391 [00:01<00:05, 52.19it/s]Loading weights:  23%|██▎       | 90/391 [00:01<00:06, 50.10it/s]Loading weights:  25%|██▍       | 97/391 [00:01<00:05, 49.98it/s]Loading weights:  31%|███       | 120/391 [00:01<00:03, 81.27it/s]Loading weights:  36%|███▌      | 140/391 [00:01<00:02, 93.48it/s]Loading weights:  46%|████▌     | 179/391 [00:02<00:02, 85.81it/s]Loading weights:  48%|████▊     | 188/391 [00:02<00:02, 77.86it/s]Loading weights:  50%|█████     | 196/391 [00:03<00:04, 40.48it/s]Loading weights:  52%|█████▏    | 202/391 [00:03<00:05, 37.24it/s]Loading weights:  68%|██████▊   | 264/391 [00:03<00:01, 99.83it/s]Loading weights:  72%|███████▏  | 281/391 [00:04<00:01, 72.98it/s]Loading weights: 100%|██████████| 391/391 [00:04<00:00, 93.54it/s]
+[rehearsal massive_en_holdout e5-large raw] done
+[rehearsal massive_en_holdout e5-large centring] done
+[rehearsal massive_en_holdout e5-large centring_inverted_softmax] done
+[rehearsal massive_en_holdout e5-large sinkhorn] done
+[rehearsal massive_en_holdout e5-large x_knn_smooth] done
+[rehearsal massive_en_holdout e5-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   6%|▌         | 24/391 [00:00<00:01, 202.26it/s]Loading weights:  12%|█▏        | 45/391 [00:00<00:02, 138.17it/s]Loading weights:  16%|█▌        | 62/391 [00:00<00:02, 147.69it/s]Loading weights:  20%|█▉        | 78/391 [00:00<00:02, 137.37it/s]Loading weights:  24%|██▍       | 93/391 [00:00<00:02, 116.62it/s]Loading weights:  29%|██▉       | 113/391 [00:00<00:02, 136.38it/s]Loading weights:  35%|███▌      | 138/391 [00:00<00:01, 166.57it/s]Loading weights:  40%|███▉      | 156/391 [00:01<00:01, 140.00it/s]Loading weights:  44%|████▍     | 172/391 [00:01<00:01, 128.84it/s]Loading weights:  50%|█████     | 197/391 [00:01<00:01, 153.07it/s]Loading weights:  55%|█████▍    | 214/391 [00:01<00:01, 136.70it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 253.88it/s]
+This model was loaded in torch.float16 on CPU. Depending on your CPU, inference may be significantly slower than with torch.float32. Consider comparing inference speeds by loading with `model_kwargs={"dtype": torch.float32}`.
+[rehearsal massive_en_holdout gte-large raw] done
+[rehearsal massive_en_holdout gte-large centring] done
+[rehearsal massive_en_holdout gte-large centring_inverted_softmax] done
+[rehearsal massive_en_holdout gte-large sinkhorn] done
+[rehearsal massive_en_holdout gte-large x_knn_smooth] done
+[rehearsal massive_en_holdout gte-large x_proto_refine] done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights:   4%|▎         | 5/134 [00:00<00:02, 48.94it/s]Loading weights:  10%|▉         | 13/134 [00:00<00:01, 65.62it/s]Loading weights:  15%|█▍        | 20/134 [00:00<00:01, 66.03it/s]Loading weights:  20%|██        | 27/134 [00:00<00:01, 59.75it/s]Loading weights:  25%|██▌       | 34/134 [00:00<00:01, 62.80it/s]Loading weights:  31%|███       | 41/134 [00:00<00:01, 60.97it/s]Loading weights:  36%|███▌      | 48/134 [00:00<00:01, 52.50it/s]Loading weights:  40%|████      | 54/134 [00:00<00:01, 49.77it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 136.05it/s]
+[rehearsal massive_en_holdout modernbert raw] done
+[rehearsal massive_en_holdout modernbert centring] done
+[rehearsal massive_en_holdout modernbert centring_inverted_softmax] done
+[rehearsal massive_en_holdout modernbert sinkhorn] done
+[rehearsal massive_en_holdout modernbert x_knn_smooth] done
+[rehearsal massive_en_holdout modernbert x_proto_refine] done
+           variant                      base mech pool_src  pool_n  acc_in  oos_auroc  op_oos_recall  op_acc_in  op_joint_acc  disc_oos_recall  disc_false_reject
+ banking77_holdout                  centring   M0        -       0  0.7599     0.8400         0.2951     0.7499        0.6566              NaN                NaN
+ banking77_holdout                  centring   M1        -       0  0.7594     0.7718         0.2214     0.7424        0.6355           0.0039             0.0000
+ banking77_holdout                  centring   M2      gen     100  0.7599     0.7663         0.2097     0.7449        0.6351           0.0039             0.0000
+ banking77_holdout                  centring   M3      gen     100  0.7599     0.5598         0.0796     0.7328        0.5988              NaN                NaN
+ banking77_holdout                  centring   M4        -       0  0.7599     0.8507         0.3029     0.7529        0.6606              NaN                NaN
+ banking77_holdout                  centring   M5      gen     100  0.7599     0.7480         0.1243     0.7519        0.6231              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M0        -       0  0.7679     0.8507         0.3029     0.7574        0.6641              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M1        -       0  0.7674     0.7805         0.2408     0.7484        0.6442           0.0252             0.0005
+ banking77_holdout centring_inverted_softmax   M2      gen     100  0.7674     0.7760         0.2369     0.7494        0.6442           0.0214             0.0005
+ banking77_holdout centring_inverted_softmax   M3      gen     100  0.7679     0.5598         0.0796     0.7409        0.6052              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M4        -       0  0.7679     0.8507         0.3029     0.7574        0.6641              NaN                NaN
+ banking77_holdout centring_inverted_softmax   M5      gen     100  0.7679     0.7480         0.1243     0.7594        0.6291              NaN                NaN
+ banking77_holdout                       raw   M0        -       0  0.7524     0.7790         0.1748     0.7298        0.6159              NaN                NaN
+ banking77_holdout                       raw   M1        -       0  0.7519     0.7410         0.2019     0.7253        0.6179           0.0019             0.0005
+ banking77_holdout                       raw   M2      gen     100  0.6742     0.7576         0.2155     0.6607        0.5693           0.2524             0.1363
+ banking77_holdout                       raw   M3      gen     100  0.7524     0.5598         0.0796     0.7233        0.5912              NaN                NaN
+ banking77_holdout                       raw   M4        -       0  0.7524     0.8507         0.3029     0.7449        0.6542              NaN                NaN
+ banking77_holdout                       raw   M5      gen     100  0.7524     0.7480         0.1243     0.7419        0.6151              NaN                NaN
+ banking77_holdout                  sinkhorn   M0        -       0  0.7719     0.8641         0.3068     0.7624        0.6689              NaN                NaN
+ banking77_holdout                  sinkhorn   M1        -       0  0.7714     0.7761         0.2194     0.7514        0.6422           0.0466             0.0020
+ banking77_holdout                  sinkhorn   M2      gen     100  0.7719     0.7994         0.2369     0.7594        0.6522           0.0350             0.0010
+ banking77_holdout                  sinkhorn   M3      gen     100  0.7719     0.5598         0.0796     0.7439        0.6076              NaN                NaN
+ banking77_holdout                  sinkhorn   M4        -       0  0.7719     0.8507         0.3029     0.7604        0.6665              NaN                NaN
+ banking77_holdout                  sinkhorn   M5      gen     100  0.7719     0.7480         0.1243     0.7619        0.6311              NaN                NaN
+ banking77_holdout              x_knn_smooth   M0        -       0  0.7910     0.8857         0.3942     0.7779        0.6992              NaN                NaN
+ banking77_holdout              x_knn_smooth   M1        -       0  0.7915     0.8220         0.3340     0.7669        0.6781           0.0194             0.0000
+ banking77_holdout              x_knn_smooth   M2      gen     100  0.7910     0.8171         0.3437     0.7649        0.6785           0.0117             0.0000
+ banking77_holdout              x_knn_smooth   M3      gen     100  0.7910     0.5598         0.0796     0.7604        0.6207              NaN                NaN
+ banking77_holdout              x_knn_smooth   M4        -       0  0.7910     0.8507         0.3029     0.7729        0.6765              NaN                NaN
+ banking77_holdout              x_knn_smooth   M5      gen     100  0.7910     0.7480         0.1243     0.7759        0.6422              NaN                NaN
+ banking77_holdout            x_proto_refine   M0        -       0  0.7564     0.8113         0.2427     0.7424        0.6398              NaN                NaN
+ banking77_holdout            x_proto_refine   M1        -       0  0.7564     0.6745         0.1845     0.7343        0.6215           0.0427             0.0020
+ banking77_holdout            x_proto_refine   M2      gen     100  0.7564     0.6680         0.1650     0.7363        0.6191           0.0272             0.0005
+ banking77_holdout            x_proto_refine   M3      gen     100  0.7564     0.5598         0.0796     0.7303        0.5968              NaN                NaN
+ banking77_holdout            x_proto_refine   M4        -       0  0.7564     0.8507         0.3029     0.7449        0.6542              NaN                NaN
+ banking77_holdout            x_proto_refine   M5      gen     100  0.7564     0.7480         0.1243     0.7454        0.6179              NaN                NaN
+  clinc150_holdout                  centring   M0        -       0  0.8614     0.8221         0.3479     0.8399        0.7379              NaN                NaN
+  clinc150_holdout                  centring   M1        -       0  0.8611     0.7744         0.2894     0.8375        0.7239           0.0212             0.0000
+  clinc150_holdout                  centring   M2      gen     100  0.8611     0.7795         0.2977     0.8362        0.7245           0.0103             0.0000
+  clinc150_holdout                  centring   M3      gen     100  0.8614     0.4830         0.0617     0.8326        0.6728              NaN                NaN
+  clinc150_holdout                  centring   M4        -       0  0.8614     0.8421         0.4122     0.8414        0.7524              NaN                NaN
+  clinc150_holdout                  centring   M5      gen     100  0.8614     0.6910         0.1260     0.8373        0.6899              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M0        -       0  0.8740     0.8421         0.4122     0.8491        0.7585              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M1        -       0  0.8735     0.7890         0.3113     0.8458        0.7349           0.0360             0.0008
+  clinc150_holdout centring_inverted_softmax   M2      gen     100  0.8735     0.7941         0.3235     0.8473        0.7387           0.0219             0.0007
+  clinc150_holdout centring_inverted_softmax   M3      gen     100  0.8740     0.4830         0.0617     0.8432        0.6812              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M4        -       0  0.8740     0.8421         0.4122     0.8491        0.7585              NaN                NaN
+  clinc150_holdout centring_inverted_softmax   M5      gen     100  0.8740     0.6910         0.1260     0.8471        0.6976              NaN                NaN
+  clinc150_holdout                       raw   M0        -       0  0.8422     0.7722         0.2238     0.8205        0.6968              NaN                NaN
+  clinc150_holdout                       raw   M1        -       0  0.8421     0.7562         0.2547     0.8168        0.7003           0.0334             0.0005
+  clinc150_holdout                       raw   M2      gen     100  0.7159     0.7745         0.2682     0.7130        0.6208           0.4238             0.1842
+  clinc150_holdout                       raw   M3      gen     100  0.8422     0.4830         0.0617     0.8188        0.6619              NaN                NaN
+  clinc150_holdout                       raw   M4        -       0  0.8422     0.8421         0.4122     0.8262        0.7404              NaN                NaN
+  clinc150_holdout                       raw   M5      gen     100  0.8422     0.6910         0.1260     0.8232        0.6787              NaN                NaN
+  clinc150_holdout                  sinkhorn   M0        -       0  0.8811     0.8529         0.4367     0.8545        0.7679              NaN                NaN
+  clinc150_holdout                  sinkhorn   M1        -       0  0.8807     0.7818         0.2791     0.8555        0.7360           0.0476             0.0019
+  clinc150_holdout                  sinkhorn   M2      gen     100  0.8806     0.8018         0.3235     0.8542        0.7441           0.0283             0.0007
+  clinc150_holdout                  sinkhorn   M3      gen     100  0.8811     0.4830         0.0617     0.8503        0.6868              NaN                NaN
+  clinc150_holdout                  sinkhorn   M4        -       0  0.8811     0.8421         0.4122     0.8552        0.7633              NaN                NaN
+  clinc150_holdout                  sinkhorn   M5      gen     100  0.8811     0.6910         0.1260     0.8532        0.7024              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M0        -       0  0.8929     0.8761         0.4875     0.8659        0.7875              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M1        -       0  0.8925     0.8257         0.3678     0.8634        0.7607           0.0302             0.0000
+  clinc150_holdout              x_knn_smooth   M2      gen     100  0.8925     0.8305         0.3929     0.8666        0.7684           0.0186             0.0000
+  clinc150_holdout              x_knn_smooth   M3      gen     100  0.8929     0.4830         0.0617     0.8622        0.6963              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M4        -       0  0.8929     0.8421         0.4122     0.8624        0.7691              NaN                NaN
+  clinc150_holdout              x_knn_smooth   M5      gen     100  0.8929     0.6910         0.1260     0.8639        0.7109              NaN                NaN
+  clinc150_holdout            x_proto_refine   M0        -       0  0.9006     0.8182         0.3730     0.8656        0.7635              NaN                NaN
+  clinc150_holdout            x_proto_refine   M1        -       0  0.9001     0.7308         0.2637     0.8629        0.7387           0.0225             0.0005
+  clinc150_holdout            x_proto_refine   M2      gen     100  0.8999     0.7284         0.2778     0.8622        0.7411           0.0154             0.0007
+  clinc150_holdout            x_proto_refine   M3      gen     100  0.9006     0.4830         0.0617     0.8693        0.7019              NaN                NaN
+  clinc150_holdout            x_proto_refine   M4        -       0  0.9006     0.8421         0.4122     0.8690        0.7743              NaN                NaN
+  clinc150_holdout            x_proto_refine   M5      gen     100  0.9006     0.6910         0.1260     0.8706        0.7163              NaN                NaN
+        clinc_real                  centring   M0        -       0  0.8412     0.9488         0.7660     0.8195        0.8161              NaN                NaN
+        clinc_real                  centring   M1        -       0  0.8411     0.9182         0.6040     0.8129        0.7999           0.0140             0.0004
+        clinc_real                  centring   M2      gen     100  0.8412     0.9184         0.6260     0.8132        0.8015           0.0040             0.0003
+        clinc_real                  centring   M2     real     100  0.8412     0.9270         0.6660     0.8129        0.8038           0.0120             0.0004
+        clinc_real                  centring   M3      gen     100  0.8412     0.9748         0.8840     0.8108        0.8154              NaN                NaN
+        clinc_real                  centring   M3     real     100  0.8412     0.9831         0.9080     0.8101        0.8162              NaN                NaN
+        clinc_real                  centring   M4        -       0  0.8412     0.9526         0.7800     0.8201        0.8176              NaN                NaN
+        clinc_real                  centring   M5      gen     100  0.8412     0.9768         0.9000     0.8167        0.8219              NaN                NaN
+        clinc_real                  centring   M5     real     100  0.8412     0.9804         0.9120     0.8183        0.8241              NaN                NaN
+        clinc_real centring_inverted_softmax   M0        -       0  0.8551     0.9526         0.7800     0.8284        0.8254              NaN                NaN
+        clinc_real centring_inverted_softmax   M1        -       0  0.8544     0.9185         0.6020     0.8244        0.8105           0.0260             0.0011
+        clinc_real centring_inverted_softmax   M2      gen     100  0.8545     0.9192         0.6140     0.8261        0.8129           0.0140             0.0007
+        clinc_real centring_inverted_softmax   M2     real     100  0.8544     0.9280         0.6780     0.8244        0.8152           0.0300             0.0015
+        clinc_real centring_inverted_softmax   M3      gen     100  0.8551     0.9748         0.8840     0.8217        0.8256              NaN                NaN
+        clinc_real centring_inverted_softmax   M3     real     100  0.8551     0.9831         0.9080     0.8209        0.8264              NaN                NaN
+        clinc_real centring_inverted_softmax   M4        -       0  0.8551     0.9526         0.7800     0.8284        0.8254              NaN                NaN
+        clinc_real centring_inverted_softmax   M5      gen     100  0.8551     0.9768         0.9000     0.8268        0.8314              NaN                NaN
+        clinc_real centring_inverted_softmax   M5     real     100  0.8551     0.9804         0.9120     0.8280        0.8332              NaN                NaN
+        clinc_real                       raw   M0        -       0  0.8192     0.9436         0.7460     0.7968        0.7936              NaN                NaN
+        clinc_real                       raw   M1        -       0  0.8192     0.8925         0.4940     0.7921        0.7735           0.0160             0.0012
+        clinc_real                       raw   M2      gen     100  0.6971     0.9026         0.5260     0.6951        0.6845           0.6360             0.1848
+        clinc_real                       raw   M2     real     100  0.7065     0.9152         0.5960     0.7007        0.6941           0.6620             0.1711
+        clinc_real                       raw   M3      gen     100  0.8192     0.9748         0.8840     0.7941        0.7998              NaN                NaN
+        clinc_real                       raw   M3     real     100  0.8192     0.9831         0.9080     0.7948        0.8019              NaN                NaN
+        clinc_real                       raw   M4        -       0  0.8192     0.9526         0.7800     0.8033        0.8019              NaN                NaN
+        clinc_real                       raw   M5      gen     100  0.8192     0.9768         0.9000     0.8003        0.8065              NaN                NaN
+        clinc_real                       raw   M5     real     100  0.8192     0.9804         0.9120     0.8011        0.8080              NaN                NaN
+        clinc_real                  sinkhorn   M0        -       0  0.8615     0.9324         0.6940     0.8353        0.8265              NaN                NaN
+        clinc_real                  sinkhorn   M1        -       0  0.8603     0.8924         0.5040     0.8283        0.8080           0.0380             0.0027
+        clinc_real                  sinkhorn   M2      gen     100  0.8611     0.9038         0.5840     0.8303        0.8149           0.0200             0.0012
+        clinc_real                  sinkhorn   M2     real     100  0.8608     0.9156         0.6280     0.8301        0.8175           0.0440             0.0017
+        clinc_real                  sinkhorn   M3      gen     100  0.8615     0.9748         0.8840     0.8283        0.8318              NaN                NaN
+        clinc_real                  sinkhorn   M3     real     100  0.8615     0.9831         0.9080     0.8276        0.8326              NaN                NaN
+        clinc_real                  sinkhorn   M4        -       0  0.8615     0.9526         0.7800     0.8329        0.8296              NaN                NaN
+        clinc_real                  sinkhorn   M5      gen     100  0.8615     0.9768         0.9000     0.8323        0.8365              NaN                NaN
+        clinc_real                  sinkhorn   M5     real     100  0.8615     0.9804         0.9120     0.8340        0.8389              NaN                NaN
+        clinc_real              x_knn_smooth   M0        -       0  0.8680     0.8811         0.4700     0.8433        0.8200              NaN                NaN
+        clinc_real              x_knn_smooth   M1        -       0  0.8681     0.8596         0.4080     0.8349        0.8082           0.0040             0.0001
+        clinc_real              x_knn_smooth   M2      gen     100  0.8683     0.8614         0.4240     0.8361        0.8104           0.0040             0.0000
+        clinc_real              x_knn_smooth   M2     real     100  0.8683     0.8759         0.4780     0.8337        0.8115           0.0040             0.0000
+        clinc_real              x_knn_smooth   M3      gen     100  0.8680     0.9748         0.8840     0.8388        0.8416              NaN                NaN
+        clinc_real              x_knn_smooth   M3     real     100  0.8680     0.9831         0.9080     0.8368        0.8412              NaN                NaN
+        clinc_real              x_knn_smooth   M4        -       0  0.8680     0.9526         0.7800     0.8385        0.8349              NaN                NaN
+        clinc_real              x_knn_smooth   M5      gen     100  0.8680     0.9768         0.9000     0.8412        0.8449              NaN                NaN
+        clinc_real              x_knn_smooth   M5     real     100  0.8680     0.9804         0.9120     0.8417        0.8461              NaN                NaN
+        clinc_real            x_proto_refine   M0        -       0  0.8781     0.9678         0.8640     0.8472        0.8482              NaN                NaN
+        clinc_real            x_proto_refine   M1        -       0  0.8781     0.9135         0.5820     0.8421        0.8259           0.0280             0.0007
+        clinc_real            x_proto_refine   M2      gen     100  0.8780     0.9086         0.5680     0.8395        0.8225           0.0140             0.0007
+        clinc_real            x_proto_refine   M2     real     100  0.8777     0.9246         0.6800     0.8381        0.8282           0.0320             0.0013
+        clinc_real            x_proto_refine   M3      gen     100  0.8781     0.9748         0.8840     0.8448        0.8472              NaN                NaN
+        clinc_real            x_proto_refine   M3     real     100  0.8781     0.9831         0.9080     0.8444        0.8484              NaN                NaN
+        clinc_real            x_proto_refine   M4        -       0  0.8781     0.9526         0.7800     0.8464        0.8422              NaN                NaN
+        clinc_real            x_proto_refine   M5      gen     100  0.8781     0.9768         0.9000     0.8479        0.8511              NaN                NaN
+        clinc_real            x_proto_refine   M5     real     100  0.8781     0.9804         0.9120     0.8499        0.8538              NaN                NaN
+     hwu64_holdout                  centring   M0        -       0  0.7372     0.6965         0.0831     0.7282        0.6185              NaN                NaN
+     hwu64_holdout                  centring   M1        -       0  0.7335     0.6497         0.0597     0.7117        0.6009           0.0104             0.0096
+     hwu64_holdout                  centring   M2      gen     100  0.7356     0.6681         0.0753     0.7160        0.6071           0.0026             0.0032
+     hwu64_holdout                  centring   M3      gen     100  0.7372     0.4535         0.0078     0.7250        0.6031              NaN                NaN
+     hwu64_holdout                  centring   M4        -       0  0.7372     0.7184         0.1117     0.7266        0.6221              NaN                NaN
+     hwu64_holdout                  centring   M5      gen     100  0.7372     0.6159         0.0078     0.7309        0.6079              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M0        -       0  0.7441     0.7184         0.1117     0.7356        0.6296              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M1        -       0  0.7362     0.6601         0.0831     0.7202        0.6119           0.0156             0.0138
+     hwu64_holdout centring_inverted_softmax   M2      gen     100  0.7394     0.6799         0.0883     0.7239        0.6159           0.0078             0.0106
+     hwu64_holdout centring_inverted_softmax   M3      gen     100  0.7441     0.4535         0.0078     0.7330        0.6097              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M4        -       0  0.7441     0.7184         0.1117     0.7356        0.6296              NaN                NaN
+     hwu64_holdout centring_inverted_softmax   M5      gen     100  0.7441     0.6159         0.0078     0.7383        0.6141              NaN                NaN
+     hwu64_holdout                       raw   M0        -       0  0.6995     0.6211         0.0468     0.6941        0.5841              NaN                NaN
+     hwu64_holdout                       raw   M1        -       0  0.6904     0.6323         0.0675     0.6761        0.5726           0.0182             0.0176
+     hwu64_holdout                       raw   M2      gen     100  0.4904     0.6644         0.1039     0.4904        0.4247           0.5662             0.4000
+     hwu64_holdout                       raw   M3      gen     100  0.6995     0.4535         0.0078     0.6915        0.5753              NaN                NaN
+     hwu64_holdout                       raw   M4        -       0  0.6995     0.7184         0.1117     0.6915        0.5929              NaN                NaN
+     hwu64_holdout                       raw   M5      gen     100  0.6995     0.6159         0.0078     0.6968        0.5797              NaN                NaN
+     hwu64_holdout                  sinkhorn   M0        -       0  0.7372     0.7523         0.1506     0.7277        0.6296              NaN                NaN
+     hwu64_holdout                  sinkhorn   M1        -       0  0.7303     0.6519         0.0805     0.7090        0.6022           0.0156             0.0170
+     hwu64_holdout                  sinkhorn   M2      gen     100  0.7330     0.6874         0.1143     0.7197        0.6168           0.0052             0.0096
+     hwu64_holdout                  sinkhorn   M3      gen     100  0.7372     0.4535         0.0078     0.7255        0.6035              NaN                NaN
+     hwu64_holdout                  sinkhorn   M4        -       0  0.7372     0.7184         0.1117     0.7266        0.6221              NaN                NaN
+     hwu64_holdout                  sinkhorn   M5      gen     100  0.7372     0.6159         0.0078     0.7303        0.6075              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M0        -       0  0.7846     0.7599         0.1325     0.7771        0.6675              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M1        -       0  0.7824     0.6897         0.0909     0.7569        0.6437           0.0078             0.0069
+     hwu64_holdout              x_knn_smooth   M2      gen     100  0.7835     0.7101         0.1065     0.7644        0.6525           0.0052             0.0037
+     hwu64_holdout              x_knn_smooth   M3      gen     100  0.7846     0.4535         0.0078     0.7718        0.6419              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M4        -       0  0.7846     0.7184         0.1117     0.7686        0.6570              NaN                NaN
+     hwu64_holdout              x_knn_smooth   M5      gen     100  0.7846     0.6159         0.0078     0.7766        0.6459              NaN                NaN
+     hwu64_holdout            x_proto_refine   M0        -       0  0.7867     0.6851         0.0390     0.7793        0.6534              NaN                NaN
+     hwu64_holdout            x_proto_refine   M1        -       0  0.7851     0.6090         0.0494     0.7601        0.6393           0.0052             0.0069
+     hwu64_holdout            x_proto_refine   M2      gen     100  0.7840     0.6230         0.0571     0.7633        0.6433           0.0078             0.0043
+     hwu64_holdout            x_proto_refine   M3      gen     100  0.7867     0.4535         0.0078     0.7729        0.6428              NaN                NaN
+     hwu64_holdout            x_proto_refine   M4        -       0  0.7867     0.7184         0.1117     0.7739        0.6614              NaN                NaN
+     hwu64_holdout            x_proto_refine   M5      gen     100  0.7867     0.6159         0.0078     0.7777        0.6468              NaN                NaN
+massive_en_holdout                  centring   M0        -       0  0.7012     0.6913         0.0513     0.6917        0.5664              NaN                NaN
+massive_en_holdout                  centring   M1        -       0  0.7005     0.6859         0.0543     0.6907        0.5662           0.0060             0.0039
+massive_en_holdout                  centring   M2      gen     100  0.7010     0.6896         0.0653     0.6929        0.5701           0.0060             0.0022
+massive_en_holdout                  centring   M3      gen     100  0.7012     0.4710         0.0121     0.6917        0.5587              NaN                NaN
+massive_en_holdout                  centring   M4        -       0  0.7012     0.6988         0.0744     0.6929        0.5719              NaN                NaN
+massive_en_holdout                  centring   M5      gen     100  0.7012     0.6014         0.0201     0.6929        0.5613              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M0        -       0  0.6694     0.6988         0.0744     0.6601        0.5455              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M1        -       0  0.6677     0.6905         0.0673     0.6609        0.5447           0.0221             0.0108
+massive_en_holdout centring_inverted_softmax   M2      gen     100  0.6682     0.6947         0.0834     0.6609        0.5479           0.0251             0.0066
+massive_en_holdout centring_inverted_softmax   M3      gen     100  0.6694     0.4710         0.0121     0.6577        0.5314              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M4        -       0  0.6694     0.6988         0.0744     0.6601        0.5455              NaN                NaN
+massive_en_holdout centring_inverted_softmax   M5      gen     100  0.6694     0.6014         0.0201     0.6584        0.5335              NaN                NaN
+massive_en_holdout                       raw   M0        -       0  0.6782     0.6222         0.0442     0.6702        0.5477              NaN                NaN
+massive_en_holdout                       raw   M1        -       0  0.6714     0.6820         0.0643     0.6623        0.5453           0.0271             0.0235
+massive_en_holdout                       raw   M2      gen     100  0.4839     0.6921         0.0663     0.4839        0.4022           0.5990             0.4027
+massive_en_holdout                       raw   M3      gen     100  0.6782     0.4710         0.0121     0.6716        0.5426              NaN                NaN
+massive_en_holdout                       raw   M4        -       0  0.6782     0.6988         0.0744     0.6702        0.5536              NaN                NaN
+massive_en_holdout                       raw   M5      gen     100  0.6782     0.6014         0.0201     0.6704        0.5432              NaN                NaN
+massive_en_holdout                  sinkhorn   M0        -       0  0.6565     0.6960         0.0995     0.6484        0.5410              NaN                NaN
+massive_en_holdout                  sinkhorn   M1        -       0  0.6523     0.6767         0.0714     0.6465        0.5339           0.0322             0.0166
+massive_en_holdout                  sinkhorn   M2      gen     100  0.6577     0.6877         0.0794     0.6501        0.5384           0.0171             0.0083
+massive_en_holdout                  sinkhorn   M3      gen     100  0.6565     0.4710         0.0121     0.6452        0.5213              NaN                NaN
+massive_en_holdout                  sinkhorn   M4        -       0  0.6565     0.6988         0.0744     0.6501        0.5375              NaN                NaN
+massive_en_holdout                  sinkhorn   M5      gen     100  0.6565     0.6014         0.0201     0.6462        0.5237              NaN                NaN
+massive_en_holdout              x_knn_smooth   M0        -       0  0.7232     0.7195         0.0744     0.7112        0.5866              NaN                NaN
+massive_en_holdout              x_knn_smooth   M1        -       0  0.7230     0.7118         0.0673     0.7093        0.5837           0.0111             0.0049
+massive_en_holdout              x_knn_smooth   M2      gen     100  0.7215     0.7163         0.0704     0.7110        0.5856           0.0090             0.0044
+massive_en_holdout              x_knn_smooth   M3      gen     100  0.7232     0.4710         0.0121     0.7115        0.5746              NaN                NaN
+massive_en_holdout              x_knn_smooth   M4        -       0  0.7232     0.6988         0.0744     0.7066        0.5829              NaN                NaN
+massive_en_holdout              x_knn_smooth   M5      gen     100  0.7232     0.6014         0.0201     0.7100        0.5750              NaN                NaN
+massive_en_holdout            x_proto_refine   M0        -       0  0.6753     0.6588         0.0754     0.6633        0.5483              NaN                NaN
+massive_en_holdout            x_proto_refine   M1        -       0  0.6714     0.6702         0.0794     0.6587        0.5453           0.0271             0.0110
+massive_en_holdout            x_proto_refine   M2      gen     100  0.6741     0.6731         0.1085     0.6589        0.5512           0.0332             0.0081
+massive_en_holdout            x_proto_refine   M3      gen     100  0.6753     0.4710         0.0121     0.6626        0.5353              NaN                NaN
+massive_en_holdout            x_proto_refine   M4        -       0  0.6753     0.6988         0.0744     0.6565        0.5426              NaN                NaN
+massive_en_holdout            x_proto_refine   M5      gen     100  0.6753     0.6014         0.0201     0.6616        0.5361              NaN                NaN
+D5_VAL_DONE

@@ -1,0 +1,146 @@
+{
+ "E3a": "supported",
+ "E3b": "supported",
+ "E3c": "not supported",
+ "E3d": "not supported",
+ "E3e": "supported",
+ "E3f": "not supported",
+ "est_recovery_share_s1": {
+  "clinc150:sinkhorn": 0.948,
+  "clinc150:inverted_softmax": 1.097,
+  "clinc150:centring_inverted_softmax": 1.004,
+  "banking77:sinkhorn": 0.856,
+  "banking77:inverted_softmax": 0.861,
+  "banking77:centring_inverted_softmax": 0.929
+ },
+ "mean_gain_pts": {
+  "clinc150|s=0.0": {
+   "centring": 1.79,
+   "centring_inverted_softmax": 3.12,
+   "centring_inverted_softmax+est": -2.98,
+   "centring_inverted_softmax+oracle": 3.12,
+   "inverted_softmax": 1.98,
+   "inverted_softmax+est": -4.33,
+   "inverted_softmax+oracle": 1.98,
+   "sinkhorn": 4.18,
+   "sinkhorn+est": -0.77,
+   "sinkhorn+oracle": 4.18,
+   "x_knn_smooth": 2.45
+  },
+  "clinc150|s=0.5": {
+   "centring": 1.76,
+   "centring_inverted_softmax": 2.09,
+   "centring_inverted_softmax+est": -2.75,
+   "centring_inverted_softmax+oracle": 1.68,
+   "inverted_softmax": 0.9,
+   "inverted_softmax+est": -4.16,
+   "inverted_softmax+oracle": -0.78,
+   "sinkhorn": 0.95,
+   "sinkhorn+est": -0.26,
+   "sinkhorn+oracle": 5.3,
+   "x_knn_smooth": 3.03
+  },
+  "clinc150|s=1.0": {
+   "centring": -0.28,
+   "centring_inverted_softmax": -14.17,
+   "centring_inverted_softmax+est": 0.38,
+   "centring_inverted_softmax+oracle": 0.33,
+   "inverted_softmax": -12.85,
+   "inverted_softmax+est": -2.49,
+   "inverted_softmax+oracle": -3.4,
+   "sinkhorn": -19.43,
+   "sinkhorn+est": 3.4,
+   "sinkhorn+oracle": 4.65,
+   "x_knn_smooth": -5.8
+  },
+  "clinc150|s=1.5": {
+   "centring": -4.87,
+   "centring_inverted_softmax": -43.92,
+   "centring_inverted_softmax+est": 1.41,
+   "centring_inverted_softmax+oracle": 2.32,
+   "inverted_softmax": -32.58,
+   "inverted_softmax+est": -1.24,
+   "inverted_softmax+oracle": -1.16,
+   "sinkhorn": -49.85,
+   "sinkhorn+est": 2.34,
+   "sinkhorn+oracle": 4.22,
+   "x_knn_smooth": -35.72
+  },
+  "banking77|s=0.0": {
+   "centring": 1.4,
+   "centring_inverted_softmax": 2.77,
+   "centring_inverted_softmax+est": -7.18,
+   "centring_inverted_softmax+oracle": 2.77,
+   "inverted_softmax": 1.99,
+   "inverted_softmax+est": -6.8,
+   "inverted_softmax+oracle": 1.99,
+   "sinkhorn": 3.58,
+   "sinkhorn+est": -2.35,
+   "sinkhorn+oracle": 3.58,
+   "x_knn_smooth": 4.62
+  },
+  "banking77|s=0.5": {
+   "centring": 1.55,
+   "centring_inverted_softmax": 1.68,
+   "centring_inverted_softmax+est": -6.1,
+   "centring_inverted_softmax+oracle": -1.42,
+   "inverted_softmax": 0.65,
+   "inverted_softmax+est": -6.1,
+   "inverted_softmax+oracle": -1.43,
+   "sinkhorn": 0.52,
+   "sinkhorn+est": -0.96,
+   "sinkhorn+oracle": 4.25,
+   "x_knn_smooth": 4.26
+  },
+  "banking77|s=1.0": {
+   "centring": -0.54,
+   "centring_inverted_softmax": -11.43,
+   "centring_inverted_softmax+est": -2.62,
+   "centring_inverted_softmax+oracle": -1.94,
+   "inverted_softmax": -12.13,
+   "inverted_softmax+est": -2.99,
+   "inverted_softmax+oracle": -1.52,
+   "sinkhorn": -18.78,
+   "sinkhorn+est": 1.79,
+   "sinkhorn+oracle": 5.26,
+   "x_knn_smooth": -6.23
+  },
+  "banking77|s=1.5": {
+   "centring": -11.92,
+   "centring_inverted_softmax": -27.77,
+   "centring_inverted_softmax+est": -1.2,
+   "centring_inverted_softmax+oracle": 12.52,
+   "inverted_softmax": -26.99,
+   "inverted_softmax+est": 0.8,
+   "inverted_softmax+oracle": 13.2,
+   "sinkhorn": -32.58,
+   "sinkhorn+est": 1.63,
+   "sinkhorn+oracle": 15.99,
+   "x_knn_smooth": -23.16
+  }
+ },
+ "sinkhorn_below_raw_encoders_s1": {
+  "clinc150": 5,
+  "banking77": 5
+ },
+ "raw_acc_mean": {
+  "clinc150|s=0.0": 80.95,
+  "clinc150|s=0.5": 79.55,
+  "clinc150|s=1.0": 81.06,
+  "clinc150|s=1.5": 87.95,
+  "banking77|s=0.0": 73.7,
+  "banking77|s=0.5": 71.97,
+  "banking77|s=1.0": 75.9,
+  "banking77|s=1.5": 70.2
+ },
+ "top_over_mean": {
+  "banking77|s=0.0": 1.0,
+  "banking77|s=0.5": 4.77,
+  "banking77|s=1.0": 15.63,
+  "banking77|s=1.5": 32.28,
+  "clinc150|s=0.0": 1.0,
+  "clinc150|s=0.5": 6.5,
+  "clinc150|s=1.0": 26.83,
+  "clinc150|s=1.5": 61.24
+ }
+}

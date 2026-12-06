@@ -1,0 +1,14 @@
+Using the latest cached version of the dataset since coastalcph/lex_glue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ledgar' at C:\Users\user\.cache\huggingface\datasets\coastalcph___lex_glue\ledgar\0.0.0\c23fdff1a6bf74e0e1a71cb86f1e781d37da888c (last modified on Sun Nov  8 10:24:47 2026).
+[iter] jev-1.14 ledgar test: 913/1000 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 923/1000 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 933/1000 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 943/1000 scored, 0.17s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 953/1000 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 963/1000 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 973/1000 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 983/1000 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 993/1000 scored, 0.18s/query, ETA 0 min
+[iter] jev-1.14 ledgar test: 1000/1000 scored, 0.17s/query, ETA 0 min
+jev-1.14 ledgar: 97 paid calls, 0 cache hits, $0.0086 spent (cap $0.02) | all-time API spend $5.2126
+{"model": "jev-1.14", "revision": "jev-1.14.0", "T": 1.0}

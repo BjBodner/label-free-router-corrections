@@ -1,0 +1,28 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+openai-small clinc150 cached in 76s
+openai-small banking77 cached in 68s
+openai-small hwu64 cached in 39s
+openai-small massive_en cached in 48s
+openai-large clinc150 cached in 128s
+openai-large banking77 cached in 90s
+openai-large hwu64 cached in 71s
+openai-large massive_en cached in 99s
+gemini clinc150 cached in 281s
+gemini banking77 cached in 233s
+gemini hwu64 cached in 145s
+gemini massive_en cached in 209s
+ARM_A_BASE_DONE
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+openai-small clinc150 cached in 64s
+openai-small banking77 cached in 29s
+openai-small hwu64 cached in 29s
+openai-small massive_en cached in 40s
+openai-large clinc150 cached in 84s
+openai-large banking77 cached in 33s
+openai-large hwu64 cached in 32s
+openai-large massive_en cached in 76s
+gemini clinc150 cached in 247s
+gemini banking77 cached in 75s
+gemini hwu64 cached in 59s
+gemini massive_en cached in 175s
+ARM_A_POOL_DONE

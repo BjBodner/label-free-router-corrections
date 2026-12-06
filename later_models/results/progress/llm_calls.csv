@@ -1,0 +1,8 @@
+date,setting,model,purpose,context_tokens,output_tokens,cost_usd,source
+2026-12-01,plain claude -p (tools off; custom system prompt),sonnet,one-line JSON probe,161440,9,0.645846,claude -p JSON modelUsage
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),haiku,one-line JSON probe,1082,9,0.0002211,claude -p JSON modelUsage
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),sonnet,one-line JSON probe,943,9,0.003858,hubopt.llm.claude_call
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),sonnet,definitions clinc150 (150 intents),,,0.1438,definitions/provenance.json
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),sonnet,definitions banking77 (77 intents),,,0.0829,definitions/provenance.json
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),sonnet,definitions hwu64 (64 intents),,,0.0738,definitions/provenance.json
+2026-12-01,isolated (strict MCP; no skills; no settings; empty cwd),sonnet,definitions massive_en (60 intents),,,0.0685,definitions/provenance.json

@@ -1,0 +1,9 @@
+# Arm B freeze, 2026-12-02T03:51:57Z, before any decision-model API call. sha256 of working-tree bytes.
+dab287dd6cccedabeb749229dc96bb13940b450ba794bc4cdd83658da5b27bba *research_notes/arm_b/DESIGN.md
+998a08ef2add548ad8e9255a1101ca2589574d59a58c6edf8f2840654b92f0ca *armb/__init__.py
+15532ba00062a84d3ae0c727364ae9469cad7a9d439205c41999e027f82c1d6f *armb/client.py
+c4f49bc56a49252e2340076abfccfb7649c81c7bdca030b19b588dfaa93a7851 *armb/cells.py
+e89f4350b72328a4f5dbfb367e138b8372b3e56e0fe4e8c6d863fa811de5d0c2 *armb/run.py
+4ff2228b3c8bb4bf1556da9502e6322fb21326e3ec6073d1ef4cf94bbe7ace61 *armb/analyse.py
+378d42943ab6ef76b0a85537b5d3999ef8a81e2227bd7751a0cfff5d5e32896b *armb/tests/test_armb.py
+cefd79f1704f89c7035b0c8780f58f128483069f82a5e777d5559bb36a858e86 *armb/README.md

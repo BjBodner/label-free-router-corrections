@@ -1,0 +1,296 @@
+
+=== 18:23:16 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders bge-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 bge-small] 19s
+[online banking77 bge-small] 16s
+[online hwu64 bge-small] 14s
+[online massive_en bge-small] 14s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:24:41 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders bge-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 bge-large] 31s
+[online banking77 bge-large] 19s
+[online hwu64 bge-large] 23s
+[online massive_en bge-large] 20s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:26:33 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders e5-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 e5-large] 29s
+[online banking77 e5-large] 20s
+[online hwu64 e5-large] 20s
+[online massive_en e5-large] 22s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:28:26 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders gte-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 gte-large] 28s
+[online banking77 gte-large] 23s
+[online hwu64 gte-large] 21s
+[online massive_en gte-large] 23s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:30:21 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders modernbert
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 modernbert] 25s
+[online banking77 modernbert] 23s
+[online hwu64 modernbert] 18s
+[online massive_en modernbert] 19s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:32:07 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders openai-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 openai-large] 118s
+[online banking77 openai-large] 35s
+[online hwu64 openai-large] 32s
+[online massive_en openai-large] 37s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:36:10 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders openai-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 openai-small] 32s
+[online banking77 openai-small] 26s
+[online hwu64 openai-small] 23s
+[online massive_en openai-small] 22s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:38:16 attempt 1: scripts/phase3.py configs/phase3.yaml online --encoders gemini
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[online clinc150 gemini] 119s
+[online banking77 gemini] 33s
+[online hwu64 gemini] 31s
+[online massive_en gemini] 30s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null
+}
+
+=== 18:42:10 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders bge-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 bge-small] 34s
+[coldstart banking77 bge-small] 16s
+[coldstart hwu64 bge-small] 9s
+[coldstart massive_en bge-small] 13s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:43:42 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders bge-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 bge-large] 36s
+[coldstart banking77 bge-large] 21s
+[coldstart hwu64 bge-large] 15s
+[coldstart massive_en bge-large] 17s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:45:33 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders e5-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 e5-large] 42s
+[coldstart banking77 e5-large] 21s
+[coldstart hwu64 e5-large] 15s
+[coldstart massive_en e5-large] 17s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:47:28 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders gte-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 gte-large] 35s
+[coldstart banking77 gte-large] 21s
+[coldstart hwu64 gte-large] 15s
+[coldstart massive_en gte-large] 18s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:49:17 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders modernbert
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 modernbert] 36s
+[coldstart banking77 modernbert] 20s
+[coldstart hwu64 modernbert] 12s
+[coldstart massive_en modernbert] 14s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:51:00 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders openai-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 openai-large] 103s
+[coldstart banking77 openai-large] 94s
+[coldstart hwu64 openai-large] 77s
+[coldstart massive_en openai-large] 86s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:57:23 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders openai-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 openai-small] 44s
+[coldstart banking77 openai-small] 29s
+[coldstart hwu64 openai-small] 22s
+[coldstart massive_en openai-small] 25s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 18:59:45 attempt 1: scripts/phase3.py configs/phase3.yaml coldstart --encoders gemini
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[coldstart clinc150 gemini] 105s
+[coldstart banking77 gemini] 111s
+[coldstart hwu64 gemini] 89s
+[coldstart massive_en gemini] 95s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive"
+}
+
+=== 20:48:58 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders bge-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 bge-small] 69s
+[pool banking77 bge-small] 16s
+[pool hwu64 bge-small] 9s
+[pool massive_en bge-small] 21s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 20:51:17 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders bge-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 bge-large] 82s
+[pool banking77 bge-large] 38s
+[pool hwu64 bge-large] 28s
+[pool massive_en bge-large] 50s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 20:54:54 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders e5-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 e5-large] 82s
+[pool banking77 e5-large] 35s
+[pool hwu64 e5-large] 28s
+[pool massive_en e5-large] 44s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 20:58:22 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders gte-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 gte-large] 79s
+[pool banking77 gte-large] 36s
+[pool hwu64 gte-large] 27s
+[pool massive_en gte-large] 43s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 21:01:44 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders modernbert
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 modernbert] 66s
+[pool banking77 modernbert] 34s
+[pool hwu64 modernbert] 30s
+[pool massive_en modernbert] 57s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 21:05:09 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders openai-large
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 openai-large] 561s
+[pool banking77 openai-large] 387s
+[pool hwu64 openai-large] 259s
+[pool massive_en openai-large] 332s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 21:31:16 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders openai-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 openai-small] 131s
+[pool banking77 openai-small] 64s
+[pool hwu64 openai-small] 55s
+[pool massive_en openai-small] 88s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}
+
+=== 21:37:24 attempt 1: scripts/phase3.py configs/phase3.yaml pool --encoders gemini
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pool clinc150 gemini] 384s
+[pool banking77 gemini] 384s
+[pool hwu64 gemini] 374s
+[pool massive_en gemini] 449s
+{
+ "H7b_ema_drift": null,
+ "H7b_ema_drift_excluding_bge-large_clinc150": null,
+ "coldstart_summary": "descriptive",
+ "H7a_pool": null,
+ "H7a_pool_excluding_bge-large_clinc150": null
+}

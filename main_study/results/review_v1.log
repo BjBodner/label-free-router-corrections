@@ -1,0 +1,201 @@
+=== held 23:15
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[held clinc150 bge-small] done
+[held clinc150 bge-large] done
+[held clinc150 e5-large] done
+[held clinc150 gte-large] done
+[held clinc150 modernbert] done
+[held clinc150 openai-large] done
+[held clinc150 openai-small] done
+[held clinc150 gemini] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[held banking77 bge-small] done
+[held banking77 bge-large] done
+[held banking77 e5-large] done
+[held banking77 gte-large] done
+[held banking77 modernbert] done
+[held banking77 openai-large] done
+[held banking77 openai-small] done
+[held banking77 gemini] done
+Using the latest cached version of the dataset since DeepPavlov/hwu64 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\DeepPavlov___hwu64\default\0.0.0\0dd289ccdeb185ec065d1ebcf5de1c443cd1620f (last modified on Mon Nov 30 22:56:27 2026).
+[held hwu64 bge-small] done
+[held hwu64 bge-large] done
+[held hwu64 e5-large] done
+[held hwu64 gte-large] done
+[held hwu64 modernbert] done
+[held hwu64 openai-large] done
+[held hwu64 openai-small] done
+[held hwu64 gemini] done
+Using the latest cached version of the dataset since SetFit/amazon_massive_intent_en-US couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\SetFit___amazon_massive_intent_en-us\default\0.0.0\f7672a018e8ceb37fc0184dcfbb7e665155ffea6 (last modified on Mon Nov 30 22:56:29 2026).
+[held massive_en bge-small] done
+[held massive_en bge-large] done
+[held massive_en e5-large] done
+[held massive_en gte-large] done
+[held massive_en modernbert] done
+[held massive_en openai-large] done
+[held massive_en openai-small] done
+[held massive_en gemini] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\held\val_kmax.csv
+=== h5 23:17
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[h5 bge-small] done
+[h5 bge-large] done
+[h5 e5-large] done
+[h5 gte-large] done
+[h5 modernbert] done
+[h5 openai-large] done
+[h5 openai-small] done
+[h5 gemini] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\h5\h5.csv
+=== an3 23:17
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[an3 clinc150 bge-small] done
+[an3 clinc150 bge-large] done
+[an3 clinc150 e5-large] done
+[an3 clinc150 gte-large] done
+[an3 clinc150 modernbert] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[an3 banking77 bge-small] done
+[an3 banking77 bge-large] done
+[an3 banking77 e5-large] done
+[an3 banking77 gte-large] done
+[an3 banking77 modernbert] done
+Using the latest cached version of the dataset since DeepPavlov/hwu64 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\DeepPavlov___hwu64\default\0.0.0\0dd289ccdeb185ec065d1ebcf5de1c443cd1620f (last modified on Mon Nov 30 22:56:27 2026).
+[an3 hwu64 bge-small] done
+[an3 hwu64 bge-large] done
+[an3 hwu64 e5-large] done
+[an3 hwu64 gte-large] done
+[an3 hwu64 modernbert] done
+Using the latest cached version of the dataset since SetFit/amazon_massive_intent_en-US couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\SetFit___amazon_massive_intent_en-us\default\0.0.0\f7672a018e8ceb37fc0184dcfbb7e665155ffea6 (last modified on Mon Nov 30 22:56:29 2026).
+[an3 massive_en bge-small] done
+[an3 massive_en bge-large] done
+[an3 massive_en e5-large] done
+[an3 massive_en gte-large] done
+[an3 massive_en modernbert] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\an3\an3.csv
+=== null 23:17
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[null clinc150 bge-small] done
+[null clinc150 bge-large] done
+[null clinc150 e5-large] done
+[null clinc150 gte-large] done
+[null clinc150 modernbert] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[null banking77 bge-small] done
+[null banking77 bge-large] done
+[null banking77 e5-large] done
+[null banking77 gte-large] done
+[null banking77 modernbert] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\null\null_rows.csv
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\null\nk_null.csv
+=== hubs 23:18
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[hubs clinc150 bge-small] done
+[hubs clinc150 bge-large] done
+[hubs clinc150 e5-large] done
+[hubs clinc150 gte-large] done
+[hubs clinc150 modernbert] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[hubs banking77 bge-small] done
+[hubs banking77 bge-large] done
+[hubs banking77 e5-large] done
+[hubs banking77 gte-large] done
+[hubs banking77 modernbert] done
+Using the latest cached version of the dataset since DeepPavlov/hwu64 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\DeepPavlov___hwu64\default\0.0.0\0dd289ccdeb185ec065d1ebcf5de1c443cd1620f (last modified on Mon Nov 30 22:56:27 2026).
+[hubs hwu64 bge-small] done
+[hubs hwu64 bge-large] done
+[hubs hwu64 e5-large] done
+[hubs hwu64 gte-large] done
+[hubs hwu64 modernbert] done
+Using the latest cached version of the dataset since SetFit/amazon_massive_intent_en-US couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\SetFit___amazon_massive_intent_en-us\default\0.0.0\f7672a018e8ceb37fc0184dcfbb7e665155ffea6 (last modified on Mon Nov 30 22:56:29 2026).
+[hubs massive_en bge-small] done
+[hubs massive_en bge-large] done
+[hubs massive_en e5-large] done
+[hubs massive_en gte-large] done
+[hubs massive_en modernbert] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\hubs\balanced.csv
+=== batch 23:19
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[batch clinc150 bge-small] done
+[batch clinc150 bge-large] done
+[batch clinc150 e5-large] done
+[batch clinc150 gte-large] done
+[batch clinc150 modernbert] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[batch banking77 bge-small] done
+[batch banking77 bge-large] done
+[batch banking77 e5-large] done
+[batch banking77 gte-large] done
+[batch banking77 modernbert] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\batch\batch.csv
+=== skew 00:27
+Using the latest cached version of the dataset since clinc/clinc_oos couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plus' at C:\Users\user\.cache\huggingface\datasets\clinc___clinc_oos\plus\0.0.0\155b9c710419136e17307b80d0a13e68cd46b4ec (last modified on Sat Nov  7 23:24:37 2026).
+[skew clinc150 bge-small s=0.0] done
+[skew clinc150 bge-small s=0.5] done
+[skew clinc150 bge-small s=1.0] done
+[skew clinc150 bge-small s=1.5] done
+[skew clinc150 bge-large s=0.0] done
+[skew clinc150 bge-large s=0.5] done
+[skew clinc150 bge-large s=1.0] done
+[skew clinc150 bge-large s=1.5] done
+[skew clinc150 e5-large s=0.0] done
+[skew clinc150 e5-large s=0.5] done
+[skew clinc150 e5-large s=1.0] done
+[skew clinc150 e5-large s=1.5] done
+[skew clinc150 gte-large s=0.0] done
+[skew clinc150 gte-large s=0.5] done
+[skew clinc150 gte-large s=1.0] done
+[skew clinc150 gte-large s=1.5] done
+[skew clinc150 modernbert s=0.0] done
+[skew clinc150 modernbert s=0.5] done
+[skew clinc150 modernbert s=1.0] done
+[skew clinc150 modernbert s=1.5] done
+Using the latest cached version of the dataset since PolyAI/banking77 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at C:\Users\user\.cache\huggingface\datasets\PolyAI___banking77\default\0.0.0\1846984189f2bc0ac51c6fc3a600fa9e1714e0c6 (last modified on Sat Nov  7 23:23:37 2026).
+[skew banking77 bge-small s=0.0] done
+[skew banking77 bge-small s=0.5] done
+[skew banking77 bge-small s=1.0] done
+[skew banking77 bge-small s=1.5] done
+[skew banking77 bge-large s=0.0] done
+[skew banking77 bge-large s=0.5] done
+[skew banking77 bge-large s=1.0] done
+[skew banking77 bge-large s=1.5] done
+[skew banking77 e5-large s=0.0] done
+[skew banking77 e5-large s=0.5] done
+[skew banking77 e5-large s=1.0] done
+[skew banking77 e5-large s=1.5] done
+[skew banking77 gte-large s=0.0] done
+[skew banking77 gte-large s=0.5] done
+[skew banking77 gte-large s=1.0] done
+[skew banking77 gte-large s=1.5] done
+[skew banking77 modernbert s=0.0] done
+[skew banking77 modernbert s=0.5] done
+[skew banking77 modernbert s=1.0] done
+[skew banking77 modernbert s=1.5] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\skew\skew.csv
+=== jobbert 00:46
+[jobbert bge-small] done
+[jobbert bge-large] done
+[jobbert e5-large] done
+[jobbert gte-large] done
+[jobbert modernbert] done
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v1\prior\jobbert.csv
+ALL_DONE 01:04

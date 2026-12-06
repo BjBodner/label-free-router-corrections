@@ -1,0 +1,145 @@
+# Phase 0 pilot reproduction: progress log
+
+Run `results/pilot/729b5a937e44` (config sha256 prefix 729b5a937e44): CLINC150, bare intent names, bank of 5,000 unlabelled training utterances, 30 subsets per K.
+
+- Iteration 1, rebuild (spaced intent names, no query prefix)
+  - BGE-large, raw → inverted softmax: K=8 95.5 → 96.4 (+0.9); K=32 85.9 → 90.0 (+4.2); K=75 79.2 → 83.7 (+4.5); K=150 70.9 → 76.4 (+5.4)
+  - BGE-small: K=150 69.5 → 72.6 (+3.2)
+  - K=150, BGE-large: raw 70.9 | centring 73.9 | option prior 72.7 | CSLS 75.8 | inverted softmax 76.4; busiest option picked 93 times by raw and 63 by inverted softmax
+  - Gate (±0.5 of proposal): FAIL on raw (−1.0), option prior (−0.7) and CSLS (+1.2); pass on centring and inverted softmax
+  - Best so far: inverted softmax, BGE-large, K=150, 76.4%
+- Iteration 2, option names with underscores
+  - raw 69.6 | centring 72.2 | option prior 72.3 | CSLS 74.0 | inverted softmax 75.8: further from the targets, rejected
+  - Best so far: unchanged (iteration 1)
+- Iteration 3, BGE retrieval instruction on queries and bank ("Represent this sentence for searching relevant passages: ")
+  - BGE-large, K=150: raw 71.9 | centring 74.2 | option prior 73.5 | CSLS 74.8 | inverted softmax 75.7
+  - Gate: PASS. All five numbers are within 0.3 points of the proposal (71.9 / 74.1 / 73.4 / 74.6 / 76.0)
+  - Best so far: iteration 3 is the faithful reproduction. Iteration 1's 76.4% is higher, but it uses a different query format
+- Iteration 4, full pilot grid with the instruction as default (run results/pilot/562698291783)
+  - BGE-large: same as iteration 3. The grid and ledger agree to 0.0 on all 40 cells
+  - BGE-small, raw → inverted softmax: K=8 93.3 → 94.1 (+0.8); K=32 +2.2; K=75 +2.4; K=150 69.4 → 72.3 (+2.9); busiest option picked 81 times (proposal 81, gain +3.3)
+  - Best so far: inverted softmax, BGE-large, K=150, 75.7% (faithful setting). Phase 0 gate: PASS
+- 07:34:09 bge-large | clinc150 | name (917s): K=8: raw 96.4% -> centring 96.8% (+0.4); K=32: raw 86.6% -> inverted_softmax 89.8% (+3.2); K=75: raw 80.1% -> inverted_softmax 83.3% (+3.2); K=150: raw 71.9% -> inverted_softmax 75.7% (+3.8) || best so far at max K: inverted_softmax 75.7% (bge-large, clinc150, name)
+- 07:53:39 bge-small | clinc150 | name (2088s): K=8: raw 93.3% -> centring 94.3% (+1.0); K=32: raw 84.3% -> inverted_softmax 86.5% (+2.2); K=75: raw 77.6% -> inverted_softmax 79.9% (+2.4); K=150: raw 69.4% -> inverted_softmax 72.3% (+2.9) || best so far at max K: inverted_softmax 75.7% (bge-large, clinc150, name)
+- Iteration 5, Phase 0 close-out (no new hubness numbers)
+  - Sources: BANKING77 `PolyAI/banking77`, HWU64 `FastFit/hwu_64`, MASSIVE `SetFit/amazon_massive_intent_en-US`. All four datasets load and their splits are hashed
+  - Encoders: revisions pinned, documented asymmetric query formats, ModernBERT-embed added, GTE pinned to float32
+  - Definitions: 351 intents drafted with Sonnet from names only, for $0.37. The 10% check sample is in `definitions/check_sample.md`
+  - Token-efficiency fix: plain `claude -p` sent 161,440 context tokens ($0.65) for a one-line answer, versus about 1k tokens when isolated. All LLM calls now go through `hubopt/llm.py`
+  - Pre-registration: draft with hashes. Waiting for Benjy: the definition check, the hyper-parameter policy and the commit
+  - Best so far: unchanged (inverted softmax, BGE-large, K=150, 75.7%)
+- Iteration 6, 2026 open embedders on the CLINC150 **dev** split (exploratory; test untouched). Run `results/pilot2026_dev/8a3cfff907fc`, K = 8/32/75/150, 30 subsets, n = 3,000 dev queries
+  - K=150, raw → best: BGE-large 73.4 → Sinkhorn 80.7 | F2LLM-v2 0.6B 68.1 → Sinkhorn 78.7 | Qwen3-Emb 0.6B 66.0 → Sinkhorn 76.3 | F2LLM-v2 0.6B@256 66.0 → Sinkhorn 76.1 | harrier 0.6B 56.1 → NNN 73.6 | F2LLM-v2 330M@256 63.7 → Sinkhorn 72.1 | Granite r2 311M 67.0 → Sinkhorn 70.1 | F2LLM-v2 160M@256 62.4 → Sinkhorn 68.0 | F2LLM-v2 80M@256 61.6 → Sinkhorn 66.3
+  - Sinkhorn and centring improve all 9 encoders (95% CI above zero); Sinkhorn is the best correction on 8 of 9. Inverted softmax at β = 20 hurts F2LLM-v2 80M, so a fixed β does not transfer across encoders (bears on the open hyper-parameter decision)
+  - Raw hub concentration (top-10 picks ÷ true) rises with K for 9 of 9 encoders; the Sinkhorn gain rises at every K step for 8 of 9. Across encoders, hub concentration at K=150 tracks the Sinkhorn gain only weakly (Spearman ρ = 0.23)
+  - Figures: `scripts/dev2026_plots.py` → 7_dev2026_encoders … 11_dev2026_hub_vs_gain
+  - Arm B preview, OpenJev-1.7B (600 dev queries, 300 bank, all 150 options shuffled): raw 72.3 | CSLS 75.0 | Sinkhorn 66.8 | EM prior 55.8 (`results/decision/arm_b_dev.csv`; no CIs yet)
+  - Decision (Benjy, 2026-12-01): Sinkhorn stays in the confirmatory correction set. It was already there (added from the Nov 2026 literature review, τ = 0.05, 50 iterations), so the pre-registration and config hashes are unchanged
+  - Best so far on dev: Sinkhorn, BGE-large, K=150, 80.7% (dev split, not comparable with the 75.7% test-split pilot)
+  - Decision (Benjy, 2026-12-01): correction hyper-parameters stay fixed at the config values (option (a)); written into `docs/preregistration.md`, left uncommitted for Benjy's sign-off
+- Iteration 7, Arm B on the CLINC150 **dev** split (exploratory; test untouched). 600 dev, 100 out-of-scope and 300 bank queries, all 150 options in a seeded shuffle per query, fixed correction settings. `results/decision/arm_b_dev.csv`, written by `scripts/analyze_decision.py`
+  - Raw accuracy, busiest option's picks ÷ its true count: Kev-0.8B 65.7%, 9.5× | OpenJev-1.7B 72.3%, 4.7× | OpenAI Decisions (gpt-6-luna) 91.3%, 2.0× | gemini-decision-1 94.0%, 2.0×
+  - Gains over raw, percentage points [95% bootstrap CI], Holm-adjusted McNemar:
+    - Kev-0.8B: inverted softmax +8.5 [+5.7, +11.5], Sinkhorn +7.5, CSLS +7.3, option prior +4.8 (all p_holm < 0.01)
+    - OpenJev-1.7B: CSLS +2.7 [+0.7, +4.5] (p_holm = 0.04); Sinkhorn −5.5 [−9.2, −2.3]
+    - OpenAI Decisions: no correction helps (option prior and CSLS +0.5, not significant); Sinkhorn −12.7 [−15.7, −9.7]
+    - gemini-decision-1: every correction hurts or is flat; inverted softmax −3.2 [−5.0, −1.3], Sinkhorn −7.5 [−10.0, −4.8]
+  - Reading: the corrections help when the model shows hubs (Kev) and hurt calibrated, accurate closed models with no strong hubs. This bears on H9 as pre-registered and is a dev result only
+  - EM prior (Saerens 2002, 100 iterations) collapses on every model, from −16.5 to −64.5 points. This is not a numerical bug: with 300 bank queries over 150 options, EM drives the prior of 147 of Kev's 150 options (42 of OpenJev's) below 1e-6 within about 10 iterations. Settings stay fixed; report as a failure mode
+  - Refusals: OpenAI Decisions declined 2 of 600 dev queries (e.g. the bare utterance "approved") and 10 of 100 out-of-scope queries; Gemini declined none. Refusals are saved as NaN rows, left out of the bank, and scored wrong in `acc_all` (OpenAI raw 91.0%); paired gains use the answered queries
+  - Cost: Gemini 999 calls, $0.159; OpenAI 841 paid calls, about $0.13 over two runs. All-time API spend $0.287
+- Iteration 8, Arm B extended to 13 decision models (same dev slice and fixed settings as iteration 7). Keys for TypeSafe, Perplexity and OpenRouter added by Benjy on 2026-12-02; each model passed a one-query live check first. OpenRouter served every pinned dated version
+  - Raw accuracy (busiest option's picks ÷ true count): Kev-0.8B 65.7 (9.5×) | OpenJev-1.7B 72.3 (4.7×) | Kev-4B 82.3 (7.5×) | OpenAI 91.3 (2.0×) | Jev 1.14 92.0 (3.0×; 4.0× via OpenRouter) | Gemini 94.0 (2.0×) | DREX v2 94.5 (2.5×) | d1-ultra 95.3 (2.0×) | Microsoft-Decision-1 97.5 (2.0×) | Perplexity Decider 97.5 (2.0×) | Decider Flash 97.5 (1.5×) | Clef-flash 99.2 (1.3×)
+  - Holm-significant gains appear only for the three models below 85% raw accuracy: Kev-0.8B (inverted softmax +8.5), Kev-4B (CSLS +4.0 [+1.8, +6.0]), OpenJev-1.7B (CSLS +2.7). On the other ten, no correction gains more than 1.0 point (Microsoft-Decision-1 CSLS +1.0 [+0.3, +1.8], p_holm = 0.06), and Sinkhorn significantly hurts 9 of 10 (down to −15.7 on DREX v2). Jev 1.14 is also hurt by CSLS (−8.8 direct, −9.7 via OpenRouter)
+  - Across the 13 models, the Sinkhorn gain does not track raw hub concentration (Spearman ρ = 0.02 with top-10 picks ÷ true) or raw accuracy (ρ = −0.05)
+  - Host check: Jev 1.14 direct vs via OpenRouter agree on 99.3% of top-1 picks (58.5% of probability vectors identical)
+  - Clef-flash at 99.2% may reflect exposure to CLINC150 (public since 2019); not checked
+  - Solar Decide (OpenRouter) refuses more than 26 options per question (HTTP 422), so it cannot run at K = 150 without chunking, which is not pre-registered; recorded as `max_options` in the registry
+  - Plumbing: parallel runs interleaved writes to the shared spend log (16 broken lines, at most about $0.002 uncounted). Each process now writes its own file under `cache/api/spend/`
+  - Cost of the 9 new models: about $0.55. All-time API spend $0.84
+  - Figure: `scripts/arm_b_plot.py` → 12_arm_b_dev_gains
+- Iteration 9, Arm B on BANKING77 (K = 77), HWU64 (K = 64) and MASSIVE-en (K = 60) **dev** splits (exploratory; test untouched). 10 API decision models, the same 600 dev / 300 bank slice and fixed settings as on CLINC150; Solar Decide and the duplicate Jev route left out. `results/decision/arm_b_dev_<dataset>.csv`; `scripts/analyze_decision.py --dataset` now takes any dataset (CLINC150 output checked identical after the change)
+  - Raw accuracy ranges: BANKING77 75.7–95.8 | HWU64 76.2–97.8 | MASSIVE 73.8–93.8, so these datasets are harder than CLINC150 for the closed models
+  - Holm-significant gains in all 30 new pairs: three, all on HWU64 and all +2.7 points (Jev 1.14 option prior and inverted softmax; Kev-4B CSLS). Nothing helps on BANKING77 or MASSIVE, although several models there are below 80% raw accuracy
+  - Over all 42 model–dataset pairs (CLINC150 included, each Jev counted once), by 95% bootstrap CI: Sinkhorn hurts 36 and helps 1; inverted softmax helps 3, hurts 18; CSLS helps 6, hurts 8. Raw accuracy does not predict the gain (Spearman ρ = −0.09 CSLS, −0.38 inverted softmax, −0.07 Sinkhorn). The iteration 8 reading ("weak models gain") does not hold across datasets: the clear gains are the two open models and Kev-4B on CLINC150
+  - MASSIVE is hurt most (mean Sinkhorn change −13.2 points, down to −20.5). Hypothesis, not tested: MASSIVE is the only imbalanced dev set (largest intent 3.7× the mean count, 2 of 60 intents absent; the others are within 1.6–2.2×), and Sinkhorn and the priors push picks towards equal use of every option. Its high busiest-option ratios (6–11×) partly reflect rare intents with few true queries
+  - EM prior: −0.3 to −74.5 points on the new datasets
+  - Refusals (OpenAI only): HWU64 1 dev; MASSIVE 2 dev, 3 bank; BANKING77 1 bank
+  - Clef-flash is not the top model outside CLINC150 (BANKING77 95.8, HWU64 90.5, MASSIVE 89.8), which weakens the CLINC150 contamination worry
+  - Kev-4B's option prior drops 15.3 points on BANKING77; not yet investigated
+  - Cost of the 30 runs: $1.15 (all-time API spend $1.99). Runs survived two session restarts; cached responses meant nothing was paid twice
+  - Figure: `scripts/arm_b_cross_plot.py` → 13_arm_b_cross_dataset
+- Iteration 10, imbalance diagnostic for MASSIVE (dev, cached Arm B scores, no API calls). `scripts/arm_b_imbalance.py` → `results/decision/arm_b_imbalance.csv`
+  - Prior-aware Sinkhorn and inverted softmax: each option's expected bank share is its TRAIN-split frequency instead of 1/K (BANKING77's dev rows, carved from train, are left out of the count; no dev or test label enters)
+  - MASSIVE, mean over 10 models: raw 85.3 | Sinkhorn 72.1 → prior-aware 83.2 | inverted softmax 81.9 → prior-aware 85.9. The prior-aware version beats its uniform partner (95% CI) on 9 of 10 models (Sinkhorn) and 10 of 10 (inverted softmax)
+  - Balanced datasets (train max ÷ uniform 1.0–1.5): changes of 0.7 points or less. The hypothesis from iteration 9 holds: the damage on MASSIVE comes from the corrections' equal-traffic assumption. This replicates, on dev and on API models, the main study's observation that normalising corrections reverse on skewed traffic (OneDrive `research_notes/arm_b/DESIGN.md`)
+- Iteration 11, every correction on every API decision model, uniform and prior-aware (dev, 42 model–dataset pairs, cached scores, no API calls). `hubopt/corrections_ext.py`, `scripts/arm_b_all_methods.py` → `results/decision/arm_b_all_methods.csv`
+  - Methods: the 5 original corrections; probability-only versions of the extension corrections (OneDrive `hubharness/corrections_ext.py`) at the values the extension selected once on CLINC150 validation with BGE (not re-tuned): CSLS k=100, NICDM k=100, mutual proximity (empirical and Gaussian), dual softmax c=1, DIS t=1, softmax prior c=1.5, unbalanced OT λ=10, kNN smoothing α=0.5 (Hellinger neighbours; IS base, plus a raw-base version), the IS + Sinkhorn mix. Not applicable without vectors: ABTT, prototype refinement
+  - Prior-aware versions of every balance-assuming method: log(πK) added back to bias-subtracting corrections; π as the column mass for Sinkhorn and unbalanced OT; DIS over-use measured against π; kNN smoothing and the mix built on prior-aware posteriors; EM with a Dirichlet pull towards π (pseudo-counts n_bank·π, fixed). Control: raw + prior (no bank). Tests: each prior version decides exactly like its uniform partner when π is uniform (EM excepted); no method depends on option order
+  - Mean change vs raw over 42 pairs (pairs helped / hurt by 95% CI): dual softmax + prior +0.6 (8/4) | kNN smoothing + prior +0.4 (6/6) | dual softmax +0.2 (6/6) | CSLS + prior +0.2 (6/4) | NICDM +0.1 (3/1) | … | Sinkhorn −6.7 (1/36) | EM prior −14.0 (0/40). No method gains more than 1.1 points on average on any dataset
+  - kNN smoothing, the extension's best on embeddings (CLINC150 validation 80.7 vs raw 72.5 with BGE), is flat here (−0.1 uniform, +0.4 prior-aware)
+  - Prior-aware vs uniform partner on MASSIVE: +1.6 (dual softmax) to +11.0 (Sinkhorn); on the balanced datasets at most 0.7 points. The control raw + prior is −0.2 on MASSIVE, so the gain comes from removing the equal-traffic assumption, not from the prior itself
+  - EM with the Dirichlet pull no longer collapses (−14.0 → −5.4; hurts 13 pairs instead of 40) but still never helps
+  - Figures: `scripts/arm_b_methods_plot.py` → 14_arm_b_methods_heatmap, 15_arm_b_prior_dumbbell
+- Iteration 12, why Kev-4B's option prior loses 15.3 points on BANKING77 (dev, cached scores, no API calls)
+  - The option prior subtracts each option's MEAN LOG-probability over the bank; inverted softmax subtracts the LOG of its MEAN probability (up to a constant). They differ by a Jensen gap, which is large when a model puts almost no mass on an option for most queries
+  - Kev-4B gives "change pin" mean log p −14.6 on the bank but log mean p −5.0 (gap 9.6; median gap over options 2.8). The option prior therefore lifts "change pin" by about 10 nats more than its actual bank share warrants: it takes 146 of 600 dev picks against 9 true queries, and accuracy falls 81.8 → 66.5. Inverted softmax on the same scores: 83.2
+  - Same mechanism, smaller, for Drex v2 (78.7 → 73.7). Models whose probabilities hit the 1e-12 floor on almost every option (Jev 1.14: 96% of bank entries) have a near-constant mean log p, so the option prior is harmless there
+  - Reading: for probability-only APIs, use the log-of-mean form (inverted softmax); the mean-log form measures how small an option's tail probabilities are, not how often it is chosen
+- Iteration 13, unsaturated-dataset pilot, part 1: LEDGAR (K = 100 contract-provision labels; dev only, test untouched). Plan and keep rule written before any call (`scripts/run_unsat_pilot.py`, `scripts/unsat_pilot_screen.py`): 200 dev queries per API; keep a dataset if at least two APIs land in 40–85% raw accuracy with median busiest-option picks ÷ true count ≥ 2; then 300 bank and dev extended to 600. Jev 1.14, OpenAI Decisions, gemini-decision-1. Pilot cap $3
+  - Screen (200 dev): 74.5 / 71.5 / 72.0, kept. Matches JEVal's published Jev 1.13 figure (74%)
+  - 600 dev, 300 bank: raw 76.0 (Jev) / 71.0 (OpenAI) / 74.0 (Gemini); no refusals. Train label frequencies span 132× (most ÷ least common)
+  - No correction helps any of the three by 95% CI. Best means: raw + prior +1.1, option prior + prior +1.0, kNN smoothing + prior +0.9 (OpenAI +1.7, CI −0.2 to +3.5)
+  - The uniform corrections fail badly on this skewed dataset: Sinkhorn −18.3 to −27.7, inverted softmax −5.0 to −9.5, CSLS −2.2 to −14.5. Their prior-aware versions recover to about zero (inverted softmax + prior −0.5 to 0.0; Sinkhorn + prior −1.8 to −12.8), the same pattern as MASSIVE in iterations 10–11
+  - Jev's CSLS loses 14.5 points (12.5 even with the prior); its probabilities sit at the 1e-12 floor for most options, so the k-nearest-neighbour means are flat. Not investigated further
+  - Reading: LEDGAR answers "is there a harder dataset?" (yes) but not "do the corrections then help?" (no). Being unsaturated is not enough; the errors have to come from over-picked options
+  - Cost $0.28 (screen $0.06, bank and extension $0.22); all-time API spend $2.27
+- Iteration 14, unsaturated-dataset pilot, part 2: MASSIVE Swahili and Amharic (K = 60), MTOP English (113), Web of Science (142 areas), EmpatheticDialogues (32 emotions). Downloads approved by Benjy 2026-12-03 (about 89 MB, all plain data files). Same protocol as iteration 13; every dataset passed the 200-query screen and got 300 bank + 600 dev. Exploratory: ~25 corrections × 3 APIs per dataset, CIs not adjusted. `results/unsat_pilot/{screen,verdict,corrections}.csv`, `screen_report.txt`
+  - Raw accuracy (600 dev; Jev / OpenAI / Gemini): MASSIVE-sw 63.8 / 65.8 / 81.7 | MASSIVE-am 70.3 / 68.8 / 81.2 | MTOP-en 84.2 / 70.4 / 85.0 | WoS 59.7 / 58.0 / 64.7 | EmpatheticDialogues 58.0 / 51.9 / 60.7. Refusals: OpenAI only, 1–6 per dataset
+  - Busiest option's picks ÷ its true count: up to 22–25× for Jev and OpenAI on MASSIVE-sw (Gemini 5×), 7–10× on WoS, under 2.2× on EmpatheticDialogues (balanced; it would have failed the final keep rule at 1.71, but its bank was bought on the 200-query screen value of 2.0)
+  - Web of Science is the first dataset where the bank helps every API: kNN smoothing + prior beats the no-bank control raw + prior by +2.5 / +1.8 / +2.3 (all CIs above 0); CSLS beats raw by +2.5 / +1.5 / +3.2 (2 of 3 CIs above 0); the prior alone does nothing (+0.0 to +0.7)
+  - MTOP: prior-aware corrections gain +3.5 to +6.9 on all three APIs, but raw + prior alone gives +4.5 / +5.2 / +5.8: the APIs under-pick the frequent intents (train frequencies span 808×), and the bank adds nothing on top (−0.8 to +1.7, no CI above 0). Uniform corrections are disastrous (Sinkhorn −35 to −47)
+  - MASSIVE-sw: kNN smoothing + prior beats raw + prior for the two weaker APIs (Jev +4.7, OpenAI +2.2, CIs above 0) but not Gemini (+0.2). Amharic: smaller (Jev +2.7, others under 1)
+  - EmpatheticDialogues and LEDGAR: nothing helps
+  - These patterns were chosen after looking, so they were frozen as R1–R5 in `docs/unsat_replication_prereg.md` (commit 9008422) and tested on dev queries 600–1199, which no API had scored (iteration 15)
+  - Cost of this iteration: $1.16; pilot total $1.44 before the replication
+- Iteration 15, pre-registered replication R1–R5 (`docs/unsat_replication_prereg.md`, committed 9008422 before any call) on dev queries 600–1199, which no API had scored. `scripts/unsat_replication.py` → `results/unsat_pilot/replication.csv`. Pooled over the three APIs (~1,800 query–API pairs), paired bootstrap 95% CI, Holm over R1–R4 (McNemar); R5 is an equivalence check judged by its CI. Refusals: OpenAI only (2 WoS / MASSIVE-sw, 8 MTOP)
+  - R1 WoS, kNN smoothing + prior vs raw + prior: +2.78 [+1.45, +4.06], p_Holm 9e-5 → supported. Per API: Jev +4.3, OpenAI +0.3 (CI includes 0), Gemini +3.7
+  - R2 WoS, CSLS vs raw: +2.50 [+0.83, +4.01], p_Holm 0.004 → supported (Jev +2.8, OpenAI +1.2, Gemini +3.5)
+  - R3 MASSIVE-sw, kNN smoothing + prior vs raw + prior: +0.61 [−0.33, +1.56], p_Holm 0.24 → NOT supported. The exploratory +2.3 shrank to a quarter; the secondary ordering (Jev > OpenAI > Gemini: +1.2 / +0.7 / 0.0) held but is within noise
+  - R4 MTOP, raw + prior vs raw: +4.24 [+2.68, +5.69], p_Holm 4e-7 → supported (Jev +5.0, OpenAI +4.6, Gemini +3.2)
+  - R5 MTOP, kNN smoothing + prior vs raw + prior: +0.39 [−0.61, +1.34], inside ±2 → supported (bank adds nothing beyond the prior; per API −2.2 / +2.2 / +1.2 disagree in sign)
+  - Deviation from the pre-registration text: it said "Holm across the 5 predictions"; R5 is an equivalence claim with no one-sided p, so Holm ran over R1–R4 and R5 was judged by its CI as its row states
+  - Reading: Web of Science is the first dataset where a bank-based correction helps closed decision APIs on unseen queries, by about 2.5–2.8 points pooled (OpenAI's share is small). On MTOP the useful step is the label prior, not the bank. MASSIVE-sw was regression to the mean
+  - Cost $0.59; pilot total $2.03 of the $3 cap; all-time API spend $4.02
+  - Figure: `scripts/unsat_pilot_plot.py` → 16_unsat_pilot
+- Iteration 16, CONFIRMATORY test of R1 and R2 on the Web of Science TEST split (`docs/wos_test_prereg.md`, signed off by Benjy in chat and committed 5249170 before any test call; frozen analysis `scripts/wos_test_confirm.py`, committed 24b36e2 and rehearsed on dev). 1,000 test queries per API (first 1,000 of the seeded permutation), same 300-query bank, prior and settings. `results/wos_test/confirm_test.csv`, `run_*.log`. API revisions unchanged (jev-1.14.0, gpt-6-luna, gemini-decision-1). Refusals: OpenAI 4, others 0 (2,996 query–API pairs)
+  - Raw accuracy on test: Jev 58.8, OpenAI 56.7, Gemini 63.4 (dev replication: 58.8 / 57.5 / 64.2)
+  - C1 (= R1), kNN smoothing + prior vs raw + prior: +2.20 [+1.20, +3.14], McNemar 136 vs 70 discordant, p_Holm 1e-5 → SUPPORTED. Per API: Jev +3.1 [+1.0, +5.0], OpenAI +0.4 [−0.6, +1.3], Gemini +3.1 [+1.5, +4.7]
+  - C2 (= R2), CSLS (k = 10) vs raw: +2.30 [+1.10, +3.47], 216 vs 147, p_Holm 3.5e-4 → SUPPORTED. Per API: Jev +1.8 [−1.2, +4.7], OpenAI +1.2 [+0.2, +2.3], Gemini +3.9 [+2.2, +5.8]
+  - Deviations from the pre-registration: none
+  - Reading: both Web of Science results hold on held-out test queries at about four-fifths of their dev-replication size (C1 +2.2 vs +2.8, C2 +2.3 vs +2.5). As on dev, OpenAI Decisions gains little from kNN smoothing; the gain comes from Jev and Gemini
+  - Cost $0.471 (Jev $0.128, OpenAI $0.159, Gemini $0.184) of the $0.60 cap; all-time API spend $4.49
+- Iteration 17, do the WoS gains generalise to more decision models? (`docs/wos_more_models_prereg.md`, committed 1cd4ef1 before any call; dev only). Four OpenRouter models, pinned, no fallback: Microsoft-Decision-1, Liquid D1-Ultra, Nace Drex v2, Cloudflare Clef-flash. 300 bank + dev queries 0–1199 each (all fresh for these models). `scripts/wos_more_models.py` → `results/wos_more_models/{pooled,per_model}.csv`; figure 17 (`scripts/wos_more_models_plot.py`). No refusals
+  - Raw accuracy: Microsoft 60.1, D1-Ultra 64.4, Drex 62.7, Clef-flash 55.8 (Clef-flash was the most accurate model on CLINC150, 99.2, and BANKING77, 95.8)
+  - G1, pooled over the 4 new models, kNN smoothing + prior vs raw + prior: +3.52 [+2.79, +4.23], 4,800 pairs, p_Holm 1e-21 → SUPPORTED. Per model: Microsoft +3.8, D1-Ultra +3.1, Drex +4.6, Clef-flash +2.7, all CIs above 0
+  - G2, pooled, CSLS vs raw: +3.25 [+2.58, +3.98], p_Holm 2e-18 → SUPPORTED. Per model: Microsoft +4.0, D1-Ultra +1.2 [+0.1, +2.5], Drex +4.3, Clef-flash +3.4, all CIs above 0
+  - Original three on the same dev queries 0–1199 (descriptive; includes the queries the contrasts were picked on): C1 Jev +3.4, OpenAI +1.1 [0.0, +2.1], Gemini +3.0; C2 Jev +2.7 [−0.2, +5.2], OpenAI +1.3, Gemini +3.3. So both gains are positive for all 7 models; 12 of the 14 model × contrast CIs exclude 0; the exceptions are OpenAI C1 (lower bound exactly 0) and Jev C2
+  - Secondary prediction NOT borne out: Clef-flash was expected to gain least (least skewed on the earlier datasets), but on WoS it is the most skewed (busiest area picked 15× its true count) and gains mid-range. Across the 7 models, hub skew does not predict the gain (Spearman −0.43 for C1, −0.16 for C2, n = 7)
+  - Reading: the WoS gain is not a quirk of the three APIs it was found on. OpenAI Decisions is the weakest responder to kNN smoothing among the seven
+  - Cost $0.41 (Microsoft $0.100, D1-Ultra $0.062, Drex $0.150, Clef-flash $0.101) of the $0.85 cap; all-time API spend $4.90
+- Iteration 18 (POST HOC sensitivity, requested by paper review round 3, written after the results were seen): query-clustered bootstrap for the WoS contrasts. Each resample draws distinct queries and carries all of that query's API rows together; point estimates unchanged. `scripts/wos_clustered_bootstrap.py` → `results/wos_test/clustered_bootstrap.csv`
+  - C1 (test, 1,000 queries / 2,996 pairs): +2.20, pre-registered [+1.20, +3.14], clustered [+1.07, +3.27]
+  - C2: +2.30, [+1.10, +3.47] → clustered [+0.87, +3.74]
+  - G1 (dev, 4 new models, 1,200 queries / 4,800 pairs): +3.52, [+2.79, +4.23] → clustered [+2.60, +4.42]
+  - G2: +3.25, [+2.58, +3.98] → clustered [+2.40, +4.25]
+  - All four intervals still exclude 0; they widen by about 10–35%. The pre-registered intervals stay the confirmatory result
+  - Also checked: R5 pooled (+0.391 [−0.614, +1.339], MTOP, 1,792 pairs) and C1's OpenAI share (+0.402 [−0.602, +1.305], WoS test, 996 queries) agree to one decimal by coincidence; they are different data
+- Iteration 19, CONFIRMATORY boundary test on the LEDGAR TEST split (`docs/ledgar_test_prereg.md`, signed off by Benjy and committed d556e74 before any test call; frozen analysis `scripts/ledgar_test_confirm.py`, rehearsed on dev). 1,000 test queries per API (Jev 1.14, OpenAI Decisions, gemini-decision-1), bank 300
+  - Raw accuracy on test: Jev 76.4, OpenAI 70.1, Gemini 75.2 (WoS test: 58.8 / 56.7 / 63.4)
+  - C1, kNN smoothing + prior vs raw + prior: +0.17 [−0.70, +1.00], 3,000 pairs, McNemar 88 vs 83, p = 0.76; CI inside ±2.0 → SUPPORTED (no gain, as predicted). Per API: Jev +0.5, OpenAI +0.5, Gemini −0.5
+  - C2, CSLS (k = 10) vs raw: −5.87 [−7.10, −4.77], 69 vs 245, p = 2.9e-24 → SUPPORTED (a loss). Per API: Jev −14.1 [−16.7, −11.7], OpenAI +0.2 [−1.1, +1.7], Gemini −3.7 [−5.4, −2.0]
+  - M1, share of raw errors on the 10 most-picked options, LEDGAR vs WoS: Jev 0.229 vs 0.398, OpenAI 0.301 vs 0.376, Gemini 0.238 vs 0.339 → SUPPORTED (lower on LEDGAR for all three). Busiest option picked 1.04–1.07× its true count on LEDGAR, 5.2–6.0× on WoS
+  - Deviation: Jev's $0.08 cap stopped it at 903/1,000; rerun with a $0.02 cap reused the cached 903 and paid for 97 (listed in the pre-registration)
+  - Reading: the WoS bank gain has a boundary. On LEDGAR the decision APIs' errors are not concentrated on a few options, so there is no hub for kNN smoothing to undo, and CSLS costs accuracy, mostly through Jev (whose 1e-12 probability floor breaks neighbourhood methods)
+  - Cost $0.311 of the $0.42 caps; all-time API spend $5.21

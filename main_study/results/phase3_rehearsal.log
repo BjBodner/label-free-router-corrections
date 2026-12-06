@@ -1,0 +1,15 @@
+[online clinc150 bge-small] 41s
+[online banking77 bge-small] 27s
+[online hwu64 bge-small] 30s
+[online massive_en bge-small] 28s
+{
+ "H7b_ema_drift": true
+}
+[coldstart clinc150 bge-small] 272s
+[coldstart banking77 bge-small] 134s
+[coldstart hwu64 bge-small] 102s
+[coldstart massive_en bge-small] 113s
+{
+ "H7b_ema_drift": true,
+ "coldstart_summary": "descriptive"
+}
