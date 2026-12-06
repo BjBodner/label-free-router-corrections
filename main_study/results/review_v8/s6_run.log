@@ -1,0 +1,49 @@
+2026-12-05T03:30:34Z
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[s6 clinc150 bge-small s=0.0] done (98s)
+[s6 clinc150 bge-small s=0.5] done (188s)
+[s6 clinc150 bge-small s=1.0] done (309s)
+[s6 clinc150 bge-small s=1.5] done (428s)
+[s6 clinc150 bge-large s=0.0] done (549s)
+[s6 clinc150 bge-large s=0.5] done (642s)
+[s6 clinc150 bge-large s=1.0] done (722s)
+[s6 clinc150 bge-large s=1.5] done (797s)
+[s6 clinc150 e5-large s=0.0] done (872s)
+[s6 clinc150 e5-large s=0.5] done (944s)
+[s6 clinc150 e5-large s=1.0] done (1014s)
+[s6 clinc150 e5-large s=1.5] done (1083s)
+[s6 clinc150 gte-large s=0.0] done (1161s)
+[s6 clinc150 gte-large s=0.5] done (1233s)
+[s6 clinc150 gte-large s=1.0] done (1302s)
+[s6 clinc150 gte-large s=1.5] done (1372s)
+[s6 clinc150 modernbert s=0.0] done (1445s)
+[s6 clinc150 modernbert s=0.5] done (1510s)
+[s6 clinc150 modernbert s=1.0] done (1580s)
+[s6 clinc150 modernbert s=1.5] done (1650s)
+[s6 banking77 bge-small s=0.0] done (1681s)
+[s6 banking77 bge-small s=0.5] done (1712s)
+[s6 banking77 bge-small s=1.0] done (1744s)
+[s6 banking77 bge-small s=1.5] done (1776s)
+[s6 banking77 bge-large s=0.0] done (1807s)
+[s6 banking77 bge-large s=0.5] done (1838s)
+[s6 banking77 bge-large s=1.0] done (1870s)
+[s6 banking77 bge-large s=1.5] done (1897s)
+[s6 banking77 e5-large s=0.0] done (1926s)
+[s6 banking77 e5-large s=0.5] done (1954s)
+[s6 banking77 e5-large s=1.0] done (1980s)
+[s6 banking77 e5-large s=1.5] done (2007s)
+[s6 banking77 gte-large s=0.0] done (2037s)
+[s6 banking77 gte-large s=0.5] done (2065s)
+[s6 banking77 gte-large s=1.0] done (2093s)
+[s6 banking77 gte-large s=1.5] done (2120s)
+[s6 banking77 modernbert s=0.0] done (2149s)
+[s6 banking77 modernbert s=0.5] done (2179s)
+[s6 banking77 modernbert s=1.0] done (2207s)
+[s6 banking77 modernbert s=1.5] done (2236s)
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v8\s6\runs.csv
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v8\s6\priors.csv
+
+real	37m23.910s
+user	0m0.000s
+sys	0m0.031s
+2026-12-05T04:07:58Z

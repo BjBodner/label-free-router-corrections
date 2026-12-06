@@ -1,0 +1,29 @@
+2026-12-05T03:30:34Z
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[d9 clinc150 bge-small] done (35s)
+[d9 clinc150 bge-large] done (72s)
+[d9 clinc150 e5-large] done (109s)
+[d9 clinc150 gte-large] done (144s)
+[d9 clinc150 modernbert] done (179s)
+[d9 banking77 bge-small] done (213s)
+[d9 banking77 bge-large] done (255s)
+[d9 banking77 e5-large] done (295s)
+[d9 banking77 gte-large] done (336s)
+[d9 banking77 modernbert] done (374s)
+[d9 hwu64 bge-small] done (388s)
+[d9 hwu64 bge-large] done (405s)
+[d9 hwu64 e5-large] done (421s)
+[d9 hwu64 gte-large] done (438s)
+[d9 hwu64 modernbert] done (453s)
+[d9 massive_en bge-small] done (468s)
+[d9 massive_en bge-large] done (488s)
+[d9 massive_en e5-large] done (508s)
+[d9 massive_en gte-large] done (528s)
+[d9 massive_en modernbert] done (547s)
+-> C:\Users\user\OneDrive\Papers\hubness\results\review_v8\d9\units.csv
+[d9] max |recomputed - rows.csv| = 0.0
+
+real	9m15.626s
+user	0m0.031s
+sys	0m0.000s
+2026-12-05T03:39:50Z

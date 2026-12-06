@@ -10,6 +10,7 @@ there names the result file it came from.
 | Folder | What it holds |
 |---|---|
 | `main_study/` | The pre-registered study: 4 intent datasets (CLINC150, BANKING77, HWU64, MASSIVE-en), 5 open encoders, 3 embedding APIs, 7 pre-registered corrections plus the exploratory ones, the decision-API study (Arm B), the follow-up and every credibility analysis. |
+| `paper/` | The paper: arXiv build (`label_free_corrections_arxiv.pdf`), supplementary material (Tables S1 and S2) and the anonymised TMLR submission build. |
 | `later_models/` | The separate harness for the later models (open encoders released in 2026, open-weight and hosted decision models), run post hoc on development splits, plus the pre-registered WoS and LEDGAR test runs. |
 
 ### `main_study/`
@@ -22,7 +23,8 @@ there names the result file it came from.
 | `scripts/` | Runners and analyses (`ext_*.py` follow-up, `x5_*.py` neighbourhood baselines, `reject_*.py` out-of-scope study, `arm_b*` decision APIs). |
 | `definitions/` | The option definitions used as option text (`name_def`). |
 | `research_notes/<study>/` | Design, hashed predictions, code and results notes of each exploratory study (`extension`, `credibility`, `review_v1`, `review_v2`, `review_v8`, `x5_baselines`, `transfer`, `global_correction`, `hierarchical`, `reject_option`, `consolidated`, ...). |
-| `paper/scripts/` | `make_paper_numbers.py` (results -> `numbers.tex`) and the appendix-table generator. |
+| `paper/scripts/` | `make_paper_numbers.py` (results -> `numbers.tex`), the appendix-table generator and `mainfigs/` (the main-text figures: `python paper/scripts/mainfigs/fig2_headroom.py final`, likewise `fig3_skew.py`, `fig5_decision.py`). |
+| `research_notes/figures_plan/scripts/` | Figure 1 (`fig1_alt_bars.py final`), the advice matrix (`fig1_advice.py final`) and the concept figure. |
 
 ### Fine-grained results (`main_study/results/`)
 
@@ -77,7 +79,7 @@ prediction hashed before running, or post hoc. The hash lists in `main_study/pre
 
 ## Provenance
 
-This repository is a snapshot of the study's two working repositories, assembled on 2026-12-05: `main_study/` from
+This repository is a snapshot of the study's two working repositories, assembled on 2026-12-05 and updated on 2026-12-06: `main_study/` from
 the study repository and `later_models/` from the later-model harness. Commits named in the paper (for example
 `prereg-v1` = `97d11dd`) are commits of those working repositories. The SHA-256 hash lists in `main_study/prereg/`
 and `main_study/research_notes/*/` let you check that the frozen files here are the ones that were hashed.
