@@ -1,5 +1,5 @@
 {
-  "_alt_text": "Four line charts of accuracy gain over raw against traffic skew (Zipf exponent 0, even traffic, to 1.5). Top row, test queries resampled, five 2025 open embedders, CLINC150 and BANKING77: six classic hub reductions, kNN smoothing and plain Sinkhorn gain 1 to 7 points on even traffic and fall to losses of up to 50 points at s = 1.5; Sinkhorn given the true traffic prior stays above zero and rises; with an estimated prior it and two other corrections start 1 to 7 points below zero on even traffic and end a few points above zero. Bottom row, dev split, exploratory, pooled over CLINC150 and BANKING77: for eleven 2026 open embedders up to 4B and four open decision models up to 4B the same pattern holds; Figure 1's prior-aware pick rises to about 10 to 19 points at strong skew when the prior is known, but with an estimated prior it stays near zero on even traffic and reaches only 2 to 3 points, while the balancing corrections without a prior lose up to about 50 points.",
+  "_alt_text": "Four line charts of accuracy gain over raw against traffic skew (Zipf exponent 0, even traffic, to 1.5). Top row, test queries resampled, five 2025 open embedders, CLINC150 and BANKING77: six classic hub reductions, kNN smoothing, template adjustment (T3A) and plain Sinkhorn gain 1 to 7 points on even traffic and fall to losses of up to 50 points at s = 1.5, T3A gaining most at first and losing most at the end; Sinkhorn given the true traffic prior stays above zero and rises; with an estimated prior it and two other corrections start 1 to 7 points below zero on even traffic and end a few points above zero. Bottom row, dev split, exploratory, pooled over CLINC150 and BANKING77: for eleven 2026 open embedders up to 4B and four open decision models up to 4B the same pattern holds; Figure 1's prior-aware pick rises to about 10 to 19 points at strong skew when the prior is known, but with an estimated prior it stays near zero on even traffic and reaches only 2 to 3 points, while the balancing corrections without a prior lose up to about 50 points.",
   "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
   "_excluded": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
   "_n_rows_excluded_dev": 204,
@@ -88,6 +88,12 @@
       "1.0": 4.649,
       "1.5": 4.222
     },
+    "x5_t3a": {
+      "0.0": 6.159,
+      "0.5": 5.119,
+      "1.0": -11.594,
+      "1.5": -45.476
+    },
     "x_dis": {
       "0.0": 1.788,
       "0.5": 0.415,
@@ -128,6 +134,7 @@
       "sinkhorn": -49.85,
       "sinkhorn+est": -0.77,
       "sinkhorn+oracle": 4.18,
+      "x5_t3a": -45.48,
       "x_dis": -32.82,
       "x_knn_smooth": -35.72,
       "x_mutual_proximity": -43.21,
@@ -223,6 +230,12 @@
       "1.0": 5.26,
       "1.5": 15.989
     },
+    "x5_t3a": {
+      "0.0": 6.022,
+      "0.5": 4.104,
+      "1.0": -10.693,
+      "1.5": -28.457
+    },
     "x_dis": {
       "0.0": 2.071,
       "0.5": 0.652,
@@ -263,6 +276,7 @@
       "sinkhorn": -32.58,
       "sinkhorn+est": -2.35,
       "sinkhorn+oracle": 3.58,
+      "x5_t3a": -28.46,
       "x_dis": -26.7,
       "x_knn_smooth": -23.16,
       "x_mutual_proximity": -25.89,

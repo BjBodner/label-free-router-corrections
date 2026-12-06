@@ -30,7 +30,7 @@ import fig1_advice as F
 from common import (AXIS, CAT, FONT_MIN, INK, INK2, load_long_merged, load_prob_2026, save, style, version_arg)
 
 INTENT4 = ["clinc150", "banking77", "hwu64", "massive_en"]
-SHORT = {"knn_smooth": "kNN", "sinkhorn+prior": "Sinkhorn + prior", "knn_smooth+prior": "kNN + prior",
+SHORT = {"knn_smooth": "kNN", "t3a": "T3A", "t3a+prior": "T3A + prior", "sinkhorn+prior": "Sinkhorn + prior", "knn_smooth+prior": "kNN + prior",
          "inverted_softmax+prior": "IS + prior", "raw+prior": "raw + prior", "option_prior": "option prior",
          "sinkhorn": "Sinkhorn", "inverted_softmax": "IS", "csls": "CSLS", "centring": "centring",
          "whitening": "whitening", "centring_inverted_softmax": "centring + IS", "proto_refine": "prototype",
@@ -42,7 +42,9 @@ ALPHA = 0.38
 
 # Each group's recommended correction (Fig. 15 verdict, main_fig1_advice_values.json "best"); for API decision models
 # no correction reaches the 1-point bar, and their best mean, kNN smoothing + prior, is shown.
-PICK = {"emb_open_test": "knn_smooth", "emb_open_dev": "sinkhorn+prior", "emb_api": "knn_smooth",
+# Embedders 2025 and API: T3A since X5 (2026-12-05; Fig. A verdict). API decision models keep kNN smoothing + prior:
+# T3A + prior was run on their 4 intent datasets only (Fig. A pools 10), and both are within half a point of raw.
+PICK = {"emb_open_test": "t3a", "emb_open_dev": "sinkhorn+prior", "emb_api": "t3a",
         "dec_open": "inverted_softmax+prior", "dec_api": "knn_smooth+prior"}
 
 

@@ -39,6 +39,7 @@ ROWS = [  # (group, technique, label, exploratory?)
     ("ON ANY MODEL'S SCORES", "inverted_softmax", "Inverted softmax", False),
     ("ON ANY MODEL'S SCORES", "sinkhorn", "Sinkhorn", False),
     ("ON ANY MODEL'S SCORES", "knn_smooth", "kNN smoothing", True),
+    ("ON ANY MODEL'S SCORES", "t3a", "Template adj. (T3A)", True),   # X5 (2026-12-05); not run on 2026 encoders
     ("ON ANY MODEL'S SCORES", "em_prior", "EM prior estimate", True),
     ("EMBEDDINGS ONLY", "centring", "Centring", False),
     ("EMBEDDINGS ONLY", "whitening", "Whitening", False),
@@ -48,6 +49,7 @@ ROWS = [  # (group, technique, label, exploratory?)
     ("WITH THE LABEL PRIOR", "inverted_softmax+prior", "Inverted softmax + prior", True),
     ("WITH THE LABEL PRIOR", "sinkhorn+prior", "Sinkhorn + prior", True),
     ("WITH THE LABEL PRIOR", "knn_smooth+prior", "kNN smoothing + prior", True),
+    ("WITH THE LABEL PRIOR", "t3a+prior", "T3A + prior", True),   # decision models only
 ]
 EMB_ONLY = {"centring", "whitening", "centring_inverted_softmax", "proto_refine"}
 COLS = [  # key, category, chip text, split line
@@ -202,7 +204,8 @@ def build(version: str):
                 lab_best = [r[2] for r in ROWS if r[1] == best][0]
                 verdict = {"kNN smoothing": "kNN\nsmoothing", "Sinkhorn + prior": "Sinkhorn\n+ prior",
                            "kNN smoothing + prior": "kNN smoothing\n+ prior",
-                           "Inverted softmax + prior": "Inv. softmax\n+ prior"}.get(lab_best, lab_best)
+                           "Inverted softmax + prior": "Inv. softmax\n+ prior",
+                           "Template adj. (T3A)": "Template\nadj. (T3A)"}.get(lab_best, lab_best)
             eff = fmt_pts(stats[best]["mean"]) + " points"
             note = (f"{eff}\nif traffic\nmatches the\ntrain prior" if best.endswith("+prior")
                     else f"{eff}\nif traffic\nis even")
@@ -275,9 +278,9 @@ def build(version: str):
 
     alt = ("Bubble matrix with the advice on top: five columns (open embedders 2025, test split; open embedders "
            "2026, dev split; API embedders, test split; open decision models up to 4B, dev split; API decision "
-           "models, dev split) and fourteen corrections in three groups. Bubble area is the mean accuracy gain over "
+           "models, dev split) and sixteen corrections in three groups. Bubble area is the mean accuracy gain over "
            "raw; coloured bubbles are gains, grey outlines are losses; solid bubbles are test-split results and "
-           "light ones dev-split results. The top row gives the verdict with its mean gain: kNN smoothing for 2025 "
+           "light ones dev-split results. The top row gives the verdict with its mean gain: template adjustment (T3A) for 2025 "
            "open and API embedders if traffic is even, Sinkhorn with the train label prior for 2026 open embedders "
            "and any prior-aware correction for open decision models if traffic matches the train prior, and no "
            "gain of at least 1 point for API decision models on the dev split. EM prior estimation loses heavily "

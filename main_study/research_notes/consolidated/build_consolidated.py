@@ -89,6 +89,7 @@ TECH = {  # canonical name: display
     "centring_inverted_softmax": "Centring + IS", "sinkhorn": "Sinkhorn", "option_prior": "Option prior",
     "knn_smooth": "kNN smoothing", "proto_refine": "Prototype refine", "nnn": "NNN", "em_prior": "EM prior",
     "raw+prior": "Raw + prior", "sinkhorn+prior": "Sinkhorn + prior", "knn_smooth+prior": "kNN smoothing + prior",
+    "t3a": "T3A", "t3a_raw": "T3A (raw base)", "t3a+prior": "T3A + prior",
 }
 CORE = ["centring", "whitening", "csls", "inverted_softmax", "centring_inverted_softmax", "sinkhorn", "option_prior",
         "knn_smooth", "em_prior", "raw+prior", "sinkhorn+prior", "knn_smooth+prior"]
@@ -161,6 +162,25 @@ def rows():
     for r in w[w.group == "new"].itertuples():   # the 3 original APIs are in unsat_corrections with every method
         add(r.model, "wos", 142, "dev", r.n, "raw", r.acc_raw, "api_dev/wos_more_models_per_model.csv", True)
         add(r.model, "wos", 142, "dev", r.n, "csls", r.acc_raw + r.C2_diff, "api_dev/wos_more_models_per_model.csv", True)
+    # T3A (X5, X5-ext, decision models; exploratory, hashed). Full option set only.
+    x = pd.read_csv(R / "x5/rows.csv")
+    x = x[(x.variant == "full") & (x.correction.isin(["x5_t3a", "x5_t3a_rawbase"]))]
+    for r in x.itertuples():
+        add(r.encoder, r.dataset, r.K, "test", r.n_in, {"x5_t3a": "t3a", "x5_t3a_rawbase": "t3a_raw"}[r.correction],
+            r.accuracy, "x5/rows.csv", True)
+    xa = pd.read_csv(R / "x5/api_rows.csv")
+    for r in xa[xa.correction.isin(["x5_t3a", "x5_t3a_rawbase"])].itertuples():
+        add(r.encoder, r.dataset, FULLK[r.dataset], "test", None,
+            {"x5_t3a": "t3a", "x5_t3a_rawbase": "t3a_raw"}[r.correction], r.accuracy, "x5/api_rows.csv", True)
+    dt = pd.read_csv(R / "x5/decision_t3a.csv")
+    dt = dt[dt.method.isin(["t3a", "t3a_raw", "t3a+prior"])]
+    for r in dt[dt["sample"] == "open"].itertuples():
+        add(r.model, r.dataset, int(fd[fd.dataset == r.dataset].K.iloc[0]), "dev (full)", r.n_dev,
+            r.method, r.acc, "x5/decision_t3a.csv (open)", True)
+    for r in dt[dt["sample"] == "hosted"].itertuples():
+        if (r.model, r.dataset) in full_pairs:
+            continue   # as above: the full-dev run supersedes the 600-query sample for the open models
+        add(r.model, r.dataset, FULLK[r.dataset], "dev", r.n_dev, r.method, r.acc, "x5/decision_t3a.csv (hosted)", True)
     L = pd.DataFrame(out)
     # Suspected train-set contamination: EmbeddingGemma 2 scores 99.0% raw on BANKING77 dev (other encoders 60-82%),
     # and this BANKING77 dev set is carved from the train split. Kept in the long table, left out of every summary.
@@ -168,6 +188,16 @@ def rows():
     raw = L[L.technique == "raw"].set_index(["model", "dataset", "K", "split", "source"]).acc
     key = list(zip(L.model, L.dataset, L.K, L.split, L.source))
     L["gain_pts"] = 100 * (L.acc - raw.reindex(key).to_numpy())
+    REF = {"x5/rows.csv": "ext_test/rows_merged.csv", "x5/api_rows.csv": "ext_test/rows_merged.csv",
+           "x5/decision_t3a.csv (open)": "hub-options full_dev_all_methods.csv",
+           "x5/decision_t3a.csv (hosted)": "api_dev/arm_b_all_methods.csv"}
+    for src, ref in REF.items():
+        m = L.source == src
+        rr = L[(L.technique == "raw") & (L.source == ref) & L.full_K].drop_duplicates(["model", "dataset", "split"])
+        rr = rr.set_index(["model", "dataset", "split"]).acc
+        k = list(zip(L.loc[m, "model"], L.loc[m, "dataset"], L.loc[m, "split"]))
+        L.loc[m, "gain_pts"] = 100 * (L.loc[m, "acc"].to_numpy() - rr.reindex(k).to_numpy())
+        assert L.loc[m, "gain_pts"].notna().all(), src
     L["type"] = L.model.map(lambda m: MODELS[m][1])
     L["model_desc"] = L.model.map(lambda m: MODELS[m][2])
     L["model_name"] = L.model.map(lambda m: MODELS[m][0])

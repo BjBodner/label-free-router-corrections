@@ -9548,3 +9548,259 @@ or-drex-v2,wos,142,dev,1200.0,raw,0.6275,api_dev/wos_more_models_per_model.csv,T
 or-drex-v2,wos,142,dev,1200.0,csls,0.6708333333333333,api_dev/wos_more_models_per_model.csv,True,,4.333333333333334,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,Web of Science
 or-clef-flash,wos,142,dev,1200.0,raw,0.5575,api_dev/wos_more_models_per_model.csv,True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,Web of Science
 or-clef-flash,wos,142,dev,1200.0,csls,0.5916666666666667,api_dev/wos_more_models_per_model.csv,True,,3.416666666666668,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,Web of Science
+bge-small,clinc150,150,test,4500.0,t3a,0.8744444444444445,x5/rows.csv,True,,10.066666666666668,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,CLINC150
+bge-small,clinc150,150,test,4500.0,t3a_raw,0.8557777777777777,x5/rows.csv,True,,8.199999999999996,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,CLINC150
+bge-large,clinc150,150,test,4500.0,t3a,0.9037777777777778,x5/rows.csv,True,,4.822222222222228,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,CLINC150
+bge-large,clinc150,150,test,4500.0,t3a_raw,0.8937777777777778,x5/rows.csv,True,,3.822222222222227,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,CLINC150
+e5-large,clinc150,150,test,4500.0,t3a,0.8873333333333333,x5/rows.csv,True,,10.133333333333328,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,CLINC150
+e5-large,clinc150,150,test,4500.0,t3a_raw,0.872,x5/rows.csv,True,,8.599999999999996,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,CLINC150
+gte-large,clinc150,150,test,4500.0,t3a,0.8971111111111111,x5/rows.csv,True,,7.177777777777772,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,CLINC150
+gte-large,clinc150,150,test,4500.0,t3a_raw,0.8837777777777778,x5/rows.csv,True,,5.8444444444444414,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,CLINC150
+modernbert,clinc150,150,test,4500.0,t3a,0.8731111111111111,x5/rows.csv,True,,6.8444444444444414,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,CLINC150
+modernbert,clinc150,150,test,4500.0,t3a_raw,0.8691111111111111,x5/rows.csv,True,,6.444444444444441,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,CLINC150
+bge-small,banking77,77,test,3080.0,t3a,0.810064935064935,x5/rows.csv,True,,6.948051948051948,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,BANKING77
+bge-small,banking77,77,test,3080.0,t3a_raw,0.7909090909090909,x5/rows.csv,True,,5.032467532467533,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,BANKING77
+bge-large,banking77,77,test,3080.0,t3a,0.8428571428571429,x5/rows.csv,True,,5.61688311688312,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,BANKING77
+bge-large,banking77,77,test,3080.0,t3a_raw,0.8220779220779221,x5/rows.csv,True,,3.5389610389610415,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,BANKING77
+e5-large,banking77,77,test,3080.0,t3a,0.7691558441558441,x5/rows.csv,True,,8.831168831168835,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,BANKING77
+e5-large,banking77,77,test,3080.0,t3a_raw,0.7363636363636363,x5/rows.csv,True,,5.551948051948052,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,BANKING77
+gte-large,banking77,77,test,3080.0,t3a,0.8025974025974026,x5/rows.csv,True,,5.2272727272727355,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,BANKING77
+gte-large,banking77,77,test,3080.0,t3a_raw,0.7792207792207793,x5/rows.csv,True,,2.8896103896103975,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,BANKING77
+modernbert,banking77,77,test,3080.0,t3a,0.7707792207792208,x5/rows.csv,True,,3.3766233766233777,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,BANKING77
+modernbert,banking77,77,test,3080.0,t3a_raw,0.7581168831168831,x5/rows.csv,True,,2.110389610389607,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,BANKING77
+bge-small,hwu64,64,test,1076.0,t3a,0.8029739776951673,x5/rows.csv,True,,9.85130111524164,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,HWU64
+bge-small,hwu64,64,test,1076.0,t3a_raw,0.766728624535316,x5/rows.csv,True,,6.226765799256507,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,HWU64
+bge-large,hwu64,64,test,1076.0,t3a,0.8466542750929368,x5/rows.csv,True,,8.085501858736055,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,HWU64
+bge-large,hwu64,64,test,1076.0,t3a_raw,0.8159851301115242,x5/rows.csv,True,,5.018587360594795,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,HWU64
+e5-large,hwu64,64,test,1076.0,t3a,0.8122676579925651,x5/rows.csv,True,,17.565055762081784,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,HWU64
+e5-large,hwu64,64,test,1076.0,t3a_raw,0.79182156133829,x5/rows.csv,True,,15.520446096654272,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,HWU64
+gte-large,hwu64,64,test,1076.0,t3a,0.8215613382899628,x5/rows.csv,True,,9.851301115241629,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,HWU64
+gte-large,hwu64,64,test,1076.0,t3a_raw,0.79182156133829,x5/rows.csv,True,,6.877323420074344,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,HWU64
+modernbert,hwu64,64,test,1076.0,t3a,0.79182156133829,x5/rows.csv,True,,14.684014869888474,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,HWU64
+modernbert,hwu64,64,test,1076.0,t3a_raw,0.7648698884758365,x5/rows.csv,True,,11.988847583643125,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,HWU64
+bge-small,massive_en,60,test,2974.0,t3a,0.6869535978480161,x5/rows.csv,True,,4.808338937457968,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,MASSIVE en
+bge-small,massive_en,60,test,2974.0,t3a_raw,0.6506388702084734,x5/rows.csv,True,,1.176866173503699,Embedding (open),"bi-encoder, BERT-small 33M",BGE-small v1.5,MASSIVE en
+bge-large,massive_en,60,test,2974.0,t3a,0.7249495628782784,x5/rows.csv,True,,3.261600537995968,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,MASSIVE en
+bge-large,massive_en,60,test,2974.0,t3a_raw,0.6963685272360457,x5/rows.csv,True,,0.403496973772699,Embedding (open),"bi-encoder, BERT-large 335M",BGE-large v1.5,MASSIVE en
+e5-large,massive_en,60,test,2974.0,t3a,0.6785474108944183,x5/rows.csv,True,,8.204438466711494,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,MASSIVE en
+e5-large,massive_en,60,test,2974.0,t3a_raw,0.6506388702084734,x5/rows.csv,True,,5.413584398117011,Embedding (open),"bi-encoder, BERT-large 335M",E5-large v2,MASSIVE en
+gte-large,massive_en,60,test,2974.0,t3a,0.6906523201075991,x5/rows.csv,True,,4.673839946200397,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,MASSIVE en
+gte-large,massive_en,60,test,2974.0,t3a_raw,0.6462676529926026,x5/rows.csv,True,,0.235373234700742,Embedding (open),"bi-encoder, BERT-large 335M",GTE-large,MASSIVE en
+modernbert,massive_en,60,test,2974.0,t3a,0.6691324815063887,x5/rows.csv,True,,7.49831876260928,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,MASSIVE en
+modernbert,massive_en,60,test,2974.0,t3a_raw,0.6375252185608608,x5/rows.csv,True,,4.337592468056483,Embedding (open),"bi-encoder, ModernBERT-base 149M",ModernBERT-embed,MASSIVE en
+openai-large,clinc150,150,test,,t3a,0.9188888888888889,x5/api_rows.csv,True,,4.799999999999994,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,CLINC150
+openai-large,clinc150,150,test,,t3a_raw,0.916,x5/api_rows.csv,True,,4.51111111111111,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,CLINC150
+openai-small,clinc150,150,test,,t3a,0.9071111111111111,x5/api_rows.csv,True,,5.355555555555558,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,CLINC150
+openai-small,clinc150,150,test,,t3a_raw,0.9002222222222223,x5/api_rows.csv,True,,4.666666666666675,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,CLINC150
+gemini,clinc150,150,test,,t3a,0.9555555555555556,x5/api_rows.csv,True,,3.0444444444444496,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,CLINC150
+gemini,clinc150,150,test,,t3a_raw,0.9506666666666667,x5/api_rows.csv,True,,2.5555555555555554,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,CLINC150
+openai-large,banking77,77,test,,t3a,0.825,x5/api_rows.csv,True,,5.032467532467533,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,BANKING77
+openai-large,banking77,77,test,,t3a_raw,0.8116883116883117,x5/api_rows.csv,True,,3.7012987012987053,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,BANKING77
+openai-small,banking77,77,test,,t3a,0.8042207792207792,x5/api_rows.csv,True,,6.915584415584409,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,BANKING77
+openai-small,banking77,77,test,,t3a_raw,0.7824675324675324,x5/api_rows.csv,True,,4.7402597402597335,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,BANKING77
+gemini,banking77,77,test,,t3a,0.9314935064935065,x5/api_rows.csv,True,,1.850649350649347,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,BANKING77
+gemini,banking77,77,test,,t3a_raw,0.9243506493506494,x5/api_rows.csv,True,,1.1363636363636354,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,BANKING77
+openai-large,hwu64,64,test,,t3a,0.8429368029739777,x5/api_rows.csv,True,,5.483271375464682,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,HWU64
+openai-large,hwu64,64,test,,t3a_raw,0.8317843866171004,x5/api_rows.csv,True,,4.368029739776958,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,HWU64
+openai-small,hwu64,64,test,,t3a,0.8345724907063197,x5/api_rows.csv,True,,8.457249070631967,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,HWU64
+openai-small,hwu64,64,test,,t3a_raw,0.8131970260223048,x5/api_rows.csv,True,,6.319702602230482,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,HWU64
+gemini,hwu64,64,test,,t3a,0.9052044609665427,x5/api_rows.csv,True,,2.788104089219323,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,HWU64
+gemini,hwu64,64,test,,t3a_raw,0.8931226765799256,x5/api_rows.csv,True,,1.579925650557612,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,HWU64
+openai-large,massive_en,60,test,,t3a,0.7333557498318762,x5/api_rows.csv,True,,7.363819771351709,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,MASSIVE en
+openai-large,massive_en,60,test,,t3a_raw,0.7004034969737727,x5/api_rows.csv,True,,4.068594485541355,Embedding (API),"closed, text-embedding-3-large",OpenAI 3-large,MASSIVE en
+openai-small,massive_en,60,test,,t3a,0.722595830531271,x5/api_rows.csv,True,,6.691324815063881,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,MASSIVE en
+openai-small,massive_en,60,test,,t3a_raw,0.6751849361129791,x5/api_rows.csv,True,,1.9502353732346989,Embedding (API),"closed, text-embedding-3-small",OpenAI 3-small,MASSIVE en
+gemini,massive_en,60,test,,t3a,0.8301950235373234,x5/api_rows.csv,True,,-1.412239408204441,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,MASSIVE en
+gemini,massive_en,60,test,,t3a_raw,0.8291862811028917,x5/api_rows.csv,True,,-1.513113651647613,Embedding (API),"closed, Google gemini-embedding",Gemini embedding,MASSIVE en
+kev-0.8b,clinc150,150,dev (full),3000.0,t3a,0.7416666666666667,x5/decision_t3a.csv (open),True,,6.600000000000006,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,CLINC150
+kev-0.8b,clinc150,150,dev (full),3000.0,t3a_raw,0.6663333333333333,x5/decision_t3a.csv (open),True,,-0.9333333333333305,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,CLINC150
+kev-0.8b,clinc150,150,dev (full),3000.0,t3a+prior,0.7416666666666667,x5/decision_t3a.csv (open),True,,6.600000000000006,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,CLINC150
+openjev-1.7b,clinc150,150,dev (full),3000.0,t3a,0.773,x5/decision_t3a.csv (open),True,,1.6666666666666718,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,CLINC150
+openjev-1.7b,clinc150,150,dev (full),3000.0,t3a_raw,0.7633333333333333,x5/decision_t3a.csv (open),True,,0.7000000000000006,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,CLINC150
+openjev-1.7b,clinc150,150,dev (full),3000.0,t3a+prior,0.773,x5/decision_t3a.csv (open),True,,1.6666666666666718,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,CLINC150
+kev-4b,clinc150,150,dev (full),3000.0,t3a,0.8623333333333333,x5/decision_t3a.csv (open),True,,5.633333333333324,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,CLINC150
+kev-4b,clinc150,150,dev (full),3000.0,t3a_raw,0.8086666666666666,x5/decision_t3a.csv (open),True,,0.2666666666666595,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,CLINC150
+kev-4b,clinc150,150,dev (full),3000.0,t3a+prior,0.8623333333333333,x5/decision_t3a.csv (open),True,,5.633333333333324,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,CLINC150
+jeva-4b,clinc150,150,dev (full),3000.0,t3a,0.9556666666666667,x5/decision_t3a.csv (open),True,,1.0333333333333306,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,CLINC150
+jeva-4b,clinc150,150,dev (full),3000.0,t3a_raw,0.9546666666666667,x5/decision_t3a.csv (open),True,,0.9333333333333305,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,CLINC150
+jeva-4b,clinc150,150,dev (full),3000.0,t3a+prior,0.9556666666666667,x5/decision_t3a.csv (open),True,,1.0333333333333306,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,CLINC150
+kev-0.8b,banking77,77,dev (full),1000.0,t3a,0.829,x5/decision_t3a.csv (open),True,,0.7000000000000006,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,BANKING77
+kev-0.8b,banking77,77,dev (full),1000.0,t3a_raw,0.82,x5/decision_t3a.csv (open),True,,-0.20000000000000018,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,BANKING77
+kev-0.8b,banking77,77,dev (full),1000.0,t3a+prior,0.828,x5/decision_t3a.csv (open),True,,0.6000000000000005,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,BANKING77
+openjev-1.7b,banking77,77,dev (full),1000.0,t3a,0.755,x5/decision_t3a.csv (open),True,,1.4000000000000012,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,BANKING77
+openjev-1.7b,banking77,77,dev (full),1000.0,t3a_raw,0.751,x5/decision_t3a.csv (open),True,,1.0000000000000009,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,BANKING77
+openjev-1.7b,banking77,77,dev (full),1000.0,t3a+prior,0.756,x5/decision_t3a.csv (open),True,,1.5000000000000013,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,BANKING77
+kev-4b,banking77,77,dev (full),1000.0,t3a,0.846,x5/decision_t3a.csv (open),True,,0.8000000000000007,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,BANKING77
+kev-4b,banking77,77,dev (full),1000.0,t3a_raw,0.845,x5/decision_t3a.csv (open),True,,0.7000000000000006,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,BANKING77
+kev-4b,banking77,77,dev (full),1000.0,t3a+prior,0.845,x5/decision_t3a.csv (open),True,,0.7000000000000006,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,BANKING77
+jeva-4b,banking77,77,dev (full),1000.0,t3a,0.939,x5/decision_t3a.csv (open),True,,0.0,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,BANKING77
+jeva-4b,banking77,77,dev (full),1000.0,t3a_raw,0.938,x5/decision_t3a.csv (open),True,,-0.10000000000000009,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,BANKING77
+jeva-4b,banking77,77,dev (full),1000.0,t3a+prior,0.939,x5/decision_t3a.csv (open),True,,0.0,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,BANKING77
+kev-0.8b,hwu64,64,dev (full),1076.0,t3a,0.6561338289962825,x5/decision_t3a.csv (open),True,,2.2304832713754608,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,HWU64
+kev-0.8b,hwu64,64,dev (full),1076.0,t3a_raw,0.6328996282527881,x5/decision_t3a.csv (open),True,,-0.09293680297397522,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,HWU64
+kev-0.8b,hwu64,64,dev (full),1076.0,t3a+prior,0.6598513011152416,x5/decision_t3a.csv (open),True,,2.6022304832713727,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,HWU64
+openjev-1.7b,hwu64,64,dev (full),1076.0,t3a,0.6895910780669146,x5/decision_t3a.csv (open),True,,1.6728624535316095,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,HWU64
+openjev-1.7b,hwu64,64,dev (full),1076.0,t3a_raw,0.6886617100371747,x5/decision_t3a.csv (open),True,,1.5799256505576231,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,HWU64
+openjev-1.7b,hwu64,64,dev (full),1076.0,t3a+prior,0.6933085501858736,x5/decision_t3a.csv (open),True,,2.0446096654275103,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,HWU64
+kev-4b,hwu64,64,dev (full),1076.0,t3a,0.7946096654275093,x5/decision_t3a.csv (open),True,,4.368029739776958,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,HWU64
+kev-4b,hwu64,64,dev (full),1076.0,t3a_raw,0.7760223048327137,x5/decision_t3a.csv (open),True,,2.5092936802973975,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,HWU64
+kev-4b,hwu64,64,dev (full),1076.0,t3a+prior,0.7973977695167286,x5/decision_t3a.csv (open),True,,4.6468401486988835,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,HWU64
+jeva-4b,hwu64,64,dev (full),1076.0,t3a,0.8763940520446096,x5/decision_t3a.csv (open),True,,1.8587360594795488,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,HWU64
+jeva-4b,hwu64,64,dev (full),1076.0,t3a_raw,0.8698884758364313,x5/decision_t3a.csv (open),True,,1.2081784386617112,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,HWU64
+jeva-4b,hwu64,64,dev (full),1076.0,t3a+prior,0.8754646840148699,x5/decision_t3a.csv (open),True,,1.7657992565055736,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,HWU64
+kev-0.8b,massive_en,60,dev (full),2033.0,t3a,0.6350221347761928,x5/decision_t3a.csv (open),True,,0.0983767830792015,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,MASSIVE en
+kev-0.8b,massive_en,60,dev (full),2033.0,t3a_raw,0.6409247417609444,x5/decision_t3a.csv (open),True,,0.688637481554355,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,MASSIVE en
+kev-0.8b,massive_en,60,dev (full),2033.0,t3a+prior,0.675848499754058,x5/decision_t3a.csv (open),True,,4.18101328086572,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,MASSIVE en
+openjev-1.7b,massive_en,60,dev (full),2033.0,t3a,0.6428922774225283,x5/decision_t3a.csv (open),True,,-0.1967535661583808,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,MASSIVE en
+openjev-1.7b,massive_en,60,dev (full),2033.0,t3a_raw,0.6487948844072798,x5/decision_t3a.csv (open),True,,0.3935071323167727,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,MASSIVE en
+openjev-1.7b,massive_en,60,dev (full),2033.0,t3a+prior,0.661091982292179,x5/decision_t3a.csv (open),True,,1.6232169208066916,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,MASSIVE en
+kev-4b,massive_en,60,dev (full),2033.0,t3a,0.7122479094933596,x5/decision_t3a.csv (open),True,,-2.0167240531234643,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,MASSIVE en
+kev-4b,massive_en,60,dev (full),2033.0,t3a_raw,0.7279881947860305,x5/decision_t3a.csv (open),True,,-0.44269552385637345,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,MASSIVE en
+kev-4b,massive_en,60,dev (full),2033.0,t3a+prior,0.764879488440728,x5/decision_t3a.csv (open),True,,3.246433841613372,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,MASSIVE en
+jeva-4b,massive_en,60,dev (full),2033.0,t3a,0.867683226758485,x5/decision_t3a.csv (open),True,,-0.4918839153959742,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,MASSIVE en
+jeva-4b,massive_en,60,dev (full),2033.0,t3a_raw,0.8765371372356124,x5/decision_t3a.csv (open),True,,0.3935071323167727,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,MASSIVE en
+jeva-4b,massive_en,60,dev (full),2033.0,t3a+prior,0.8770290211510083,x5/decision_t3a.csv (open),True,,0.44269552385636235,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,MASSIVE en
+kev-0.8b,wos,142,dev (full),7047.0,t3a,0.4611891585071662,x5/decision_t3a.csv (open),True,,3.760465446289202,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,Web of Science
+kev-0.8b,wos,142,dev (full),7047.0,t3a_raw,0.410387398893146,x5/decision_t3a.csv (open),True,,-1.3197105151128152,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,Web of Science
+kev-0.8b,wos,142,dev (full),7047.0,t3a+prior,0.46828437633035336,x5/decision_t3a.csv (open),True,,4.469987228607919,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,Web of Science
+openjev-1.7b,wos,142,dev (full),7047.0,t3a,0.5311480062437917,x5/decision_t3a.csv (open),True,,1.262948772527317,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,Web of Science
+openjev-1.7b,wos,142,dev (full),7047.0,t3a_raw,0.5197956577266922,x5/decision_t3a.csv (open),True,,0.12771392081737387,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,Web of Science
+openjev-1.7b,wos,142,dev (full),7047.0,t3a+prior,0.5412232155527175,x5/decision_t3a.csv (open),True,,2.2704697034198973,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,Web of Science
+kev-4b,wos,142,dev (full),7047.0,t3a,0.45806726266496384,x5/decision_t3a.csv (open),True,,7.620263942103023,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,Web of Science
+kev-4b,wos,142,dev (full),7047.0,t3a_raw,0.3705122747268341,x5/decision_t3a.csv (open),True,,-1.1352348517099486,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,Web of Science
+kev-4b,wos,142,dev (full),7047.0,t3a+prior,0.46984532425145453,x5/decision_t3a.csv (open),True,,8.798070100752092,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,Web of Science
+jeva-4b,wos,142,dev (full),7047.0,t3a,0.2893429828295729,x5/decision_t3a.csv (open),True,,7.024265644955302,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,Web of Science
+jeva-4b,wos,142,dev (full),7047.0,t3a_raw,0.19625372498935717,x5/decision_t3a.csv (open),True,,-2.2846601390662693,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,Web of Science
+jeva-4b,wos,142,dev (full),7047.0,t3a+prior,0.2883496523343267,x5/decision_t3a.csv (open),True,,6.924932595430683,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,Web of Science
+kev-0.8b,ledgar,100,dev (full),10000.0,t3a,0.6088,x5/decision_t3a.csv (open),True,,5.44,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,LEDGAR
+kev-0.8b,ledgar,100,dev (full),10000.0,t3a_raw,0.5664,x5/decision_t3a.csv (open),True,,1.200000000000001,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,LEDGAR
+kev-0.8b,ledgar,100,dev (full),10000.0,t3a+prior,0.6395,x5/decision_t3a.csv (open),True,,8.509999999999994,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-0.8B-Base, run locally",Kev-0.8B v1.0,LEDGAR
+openjev-1.7b,ledgar,100,dev (full),10000.0,t3a,0.631,x5/decision_t3a.csv (open),True,,-1.2199999999999989,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,LEDGAR
+openjev-1.7b,ledgar,100,dev (full),10000.0,t3a_raw,0.6474,x5/decision_t3a.csv (open),True,,0.41999999999999815,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,LEDGAR
+openjev-1.7b,ledgar,100,dev (full),10000.0,t3a+prior,0.6561,x5/decision_t3a.csv (open),True,,1.2900000000000023,Decision model (open weights),"open Jev-style pointer LM, 1.7B, run locally",OpenJev-1.7B,LEDGAR
+kev-4b,ledgar,100,dev (full),10000.0,t3a,0.6493,x5/decision_t3a.csv (open),True,,3.279999999999994,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,LEDGAR
+kev-4b,ledgar,100,dev (full),10000.0,t3a_raw,0.6217,x5/decision_t3a.csv (open),True,,0.5199999999999982,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,LEDGAR
+kev-4b,ledgar,100,dev (full),10000.0,t3a+prior,0.6796,x5/decision_t3a.csv (open),True,,6.309999999999993,Decision model (open weights),"pointer LM, LoRA on Qwen3.5-4B, run on Modal H100",Kev-4B v1.0,LEDGAR
+jeva-4b,ledgar,100,dev (full),10000.0,t3a,0.436,x5/decision_t3a.csv (open),True,,13.209999999999999,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,LEDGAR
+jeva-4b,ledgar,100,dev (full),10000.0,t3a_raw,0.3073,x5/decision_t3a.csv (open),True,,0.3400000000000014,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,LEDGAR
+jeva-4b,ledgar,100,dev (full),10000.0,t3a+prior,0.4446,x5/decision_t3a.csv (open),True,,14.069999999999999,Decision model (open weights),"4B decision model, options encoded once and cached, run on Modal H100",Jeva-4B,LEDGAR
+gemini-decision-1,clinc150,150,dev,600.0,t3a,0.9416666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, Google",Gemini Decision 1,CLINC150
+gemini-decision-1,clinc150,150,dev,600.0,t3a_raw,0.9433333333333334,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),"closed, Google",Gemini Decision 1,CLINC150
+gemini-decision-1,clinc150,150,dev,600.0,t3a+prior,0.9416666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, Google",Gemini Decision 1,CLINC150
+jev-1.14,clinc150,150,dev,600.0,t3a,0.92,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, Typesafe System One",Jev 1.14,CLINC150
+jev-1.14,clinc150,150,dev,600.0,t3a_raw,0.92,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, Typesafe System One",Jev 1.14,CLINC150
+jev-1.14,clinc150,150,dev,600.0,t3a+prior,0.92,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, Typesafe System One",Jev 1.14,CLINC150
+openai-decisions,clinc150,150,dev,598.0,t3a,0.9214046822742475,x5/decision_t3a.csv (hosted),True,,0.8361204013378032,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,CLINC150
+openai-decisions,clinc150,150,dev,598.0,t3a_raw,0.9113712374581939,x5/decision_t3a.csv (hosted),True,,-0.16722408026755842,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,CLINC150
+openai-decisions,clinc150,150,dev,598.0,t3a+prior,0.9214046822742475,x5/decision_t3a.csv (hosted),True,,0.8361204013378032,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,CLINC150
+or-clef-flash,clinc150,150,dev,600.0,t3a,0.9916666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,CLINC150
+or-clef-flash,clinc150,150,dev,600.0,t3a_raw,0.9916666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,CLINC150
+or-clef-flash,clinc150,150,dev,600.0,t3a+prior,0.9916666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,CLINC150
+or-d1-ultra,clinc150,150,dev,600.0,t3a,0.9566666666666667,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,CLINC150
+or-d1-ultra,clinc150,150,dev,600.0,t3a_raw,0.9533333333333334,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,CLINC150
+or-d1-ultra,clinc150,150,dev,600.0,t3a+prior,0.9566666666666667,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,CLINC150
+or-drex-v2,clinc150,150,dev,600.0,t3a,0.9466666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,CLINC150
+or-drex-v2,clinc150,150,dev,600.0,t3a_raw,0.9483333333333334,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,CLINC150
+or-drex-v2,clinc150,150,dev,600.0,t3a+prior,0.9466666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,CLINC150
+or-kev-4b,clinc150,150,dev,600.0,t3a,0.8183333333333334,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),CLINC150
+or-kev-4b,clinc150,150,dev,600.0,t3a_raw,0.7633333333333333,x5/decision_t3a.csv (hosted),True,,-6.000000000000005,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),CLINC150
+or-kev-4b,clinc150,150,dev,600.0,t3a+prior,0.8183333333333334,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),CLINC150
+or-ms-decision-1,clinc150,150,dev,600.0,t3a,0.9816666666666667,x5/decision_t3a.csv (hosted),True,,0.666666666666671,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,CLINC150
+or-ms-decision-1,clinc150,150,dev,600.0,t3a_raw,0.985,x5/decision_t3a.csv (hosted),True,,1.0000000000000009,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,CLINC150
+or-ms-decision-1,clinc150,150,dev,600.0,t3a+prior,0.9816666666666667,x5/decision_t3a.csv (hosted),True,,0.666666666666671,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,CLINC150
+pplx-decider,clinc150,150,dev,600.0,t3a,0.9766666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,CLINC150
+pplx-decider,clinc150,150,dev,600.0,t3a_raw,0.9766666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,CLINC150
+pplx-decider,clinc150,150,dev,600.0,t3a+prior,0.9766666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,CLINC150
+pplx-decider-flash,clinc150,150,dev,600.0,t3a,0.9783333333333334,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,CLINC150
+pplx-decider-flash,clinc150,150,dev,600.0,t3a_raw,0.9766666666666667,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,CLINC150
+pplx-decider-flash,clinc150,150,dev,600.0,t3a+prior,0.9783333333333334,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,CLINC150
+gemini-decision-1,banking77,77,dev,600.0,t3a,0.805,x5/decision_t3a.csv (hosted),True,,1.1666666666666714,Decision model (API),"closed, Google",Gemini Decision 1,BANKING77
+gemini-decision-1,banking77,77,dev,600.0,t3a_raw,0.795,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, Google",Gemini Decision 1,BANKING77
+gemini-decision-1,banking77,77,dev,600.0,t3a+prior,0.81,x5/decision_t3a.csv (hosted),True,,1.6666666666666718,Decision model (API),"closed, Google",Gemini Decision 1,BANKING77
+jev-1.14,banking77,77,dev,600.0,t3a,0.7766666666666666,x5/decision_t3a.csv (hosted),True,,-0.33333333333334103,Decision model (API),"closed, Typesafe System One",Jev 1.14,BANKING77
+jev-1.14,banking77,77,dev,600.0,t3a_raw,0.7766666666666666,x5/decision_t3a.csv (hosted),True,,-0.33333333333334103,Decision model (API),"closed, Typesafe System One",Jev 1.14,BANKING77
+jev-1.14,banking77,77,dev,600.0,t3a+prior,0.7783333333333333,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),"closed, Typesafe System One",Jev 1.14,BANKING77
+openai-decisions,banking77,77,dev,600.0,t3a,0.755,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,BANKING77
+openai-decisions,banking77,77,dev,600.0,t3a_raw,0.7566666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,BANKING77
+openai-decisions,banking77,77,dev,600.0,t3a+prior,0.7566666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,BANKING77
+or-clef-flash,banking77,77,dev,600.0,t3a,0.9583333333333334,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,BANKING77
+or-clef-flash,banking77,77,dev,600.0,t3a_raw,0.9583333333333334,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,BANKING77
+or-clef-flash,banking77,77,dev,600.0,t3a+prior,0.9583333333333334,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,BANKING77
+or-d1-ultra,banking77,77,dev,600.0,t3a,0.8366666666666667,x5/decision_t3a.csv (hosted),True,,-1.0000000000000009,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,BANKING77
+or-d1-ultra,banking77,77,dev,600.0,t3a_raw,0.8383333333333334,x5/decision_t3a.csv (hosted),True,,-0.8333333333333304,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,BANKING77
+or-d1-ultra,banking77,77,dev,600.0,t3a+prior,0.84,x5/decision_t3a.csv (hosted),True,,-0.666666666666671,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,BANKING77
+or-drex-v2,banking77,77,dev,600.0,t3a,0.7883333333333333,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,BANKING77
+or-drex-v2,banking77,77,dev,600.0,t3a_raw,0.7883333333333333,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,BANKING77
+or-drex-v2,banking77,77,dev,600.0,t3a+prior,0.79,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,BANKING77
+or-kev-4b,banking77,77,dev,600.0,t3a,0.8316666666666667,x5/decision_t3a.csv (hosted),True,,1.3333333333333308,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),BANKING77
+or-kev-4b,banking77,77,dev,600.0,t3a_raw,0.8116666666666666,x5/decision_t3a.csv (hosted),True,,-0.666666666666671,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),BANKING77
+or-kev-4b,banking77,77,dev,600.0,t3a+prior,0.8266666666666667,x5/decision_t3a.csv (hosted),True,,0.8333333333333304,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),BANKING77
+or-ms-decision-1,banking77,77,dev,600.0,t3a,0.88,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,BANKING77
+or-ms-decision-1,banking77,77,dev,600.0,t3a_raw,0.88,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,BANKING77
+or-ms-decision-1,banking77,77,dev,600.0,t3a+prior,0.88,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,BANKING77
+pplx-decider,banking77,77,dev,600.0,t3a,0.9066666666666666,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,BANKING77
+pplx-decider,banking77,77,dev,600.0,t3a_raw,0.9066666666666666,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,BANKING77
+pplx-decider,banking77,77,dev,600.0,t3a+prior,0.9083333333333333,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,BANKING77
+pplx-decider-flash,banking77,77,dev,600.0,t3a,0.8766666666666667,x5/decision_t3a.csv (hosted),True,,-0.6666666666666599,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,BANKING77
+pplx-decider-flash,banking77,77,dev,600.0,t3a_raw,0.875,x5/decision_t3a.csv (hosted),True,,-0.8333333333333304,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,BANKING77
+pplx-decider-flash,banking77,77,dev,600.0,t3a+prior,0.8783333333333333,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,BANKING77
+gemini-decision-1,hwu64,64,dev,600.0,t3a,0.9066666666666666,x5/decision_t3a.csv (hosted),True,,1.1666666666666603,Decision model (API),"closed, Google",Gemini Decision 1,HWU64
+gemini-decision-1,hwu64,64,dev,600.0,t3a_raw,0.8966666666666666,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),"closed, Google",Gemini Decision 1,HWU64
+gemini-decision-1,hwu64,64,dev,600.0,t3a+prior,0.9066666666666666,x5/decision_t3a.csv (hosted),True,,1.1666666666666603,Decision model (API),"closed, Google",Gemini Decision 1,HWU64
+jev-1.14,hwu64,64,dev,600.0,t3a,0.8383333333333334,x5/decision_t3a.csv (hosted),True,,1.6666666666666718,Decision model (API),"closed, Typesafe System One",Jev 1.14,HWU64
+jev-1.14,hwu64,64,dev,600.0,t3a_raw,0.825,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"closed, Typesafe System One",Jev 1.14,HWU64
+jev-1.14,hwu64,64,dev,600.0,t3a+prior,0.8366666666666667,x5/decision_t3a.csv (hosted),True,,1.5000000000000013,Decision model (API),"closed, Typesafe System One",Jev 1.14,HWU64
+openai-decisions,hwu64,64,dev,599.0,t3a,0.8113522537562604,x5/decision_t3a.csv (hosted),True,,1.001669449081799,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,HWU64
+openai-decisions,hwu64,64,dev,599.0,t3a_raw,0.8063439065108514,x5/decision_t3a.csv (hosted),True,,0.5008347245408995,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,HWU64
+openai-decisions,hwu64,64,dev,599.0,t3a+prior,0.8146911519198664,x5/decision_t3a.csv (hosted),True,,1.3355592654423987,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,HWU64
+or-clef-flash,hwu64,64,dev,600.0,t3a,0.91,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,HWU64
+or-clef-flash,hwu64,64,dev,600.0,t3a_raw,0.91,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,HWU64
+or-clef-flash,hwu64,64,dev,600.0,t3a+prior,0.91,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,HWU64
+or-d1-ultra,hwu64,64,dev,600.0,t3a,0.8566666666666667,x5/decision_t3a.csv (hosted),True,,-1.3333333333333308,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,HWU64
+or-d1-ultra,hwu64,64,dev,600.0,t3a_raw,0.8616666666666667,x5/decision_t3a.csv (hosted),True,,-0.8333333333333304,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,HWU64
+or-d1-ultra,hwu64,64,dev,600.0,t3a+prior,0.8583333333333333,x5/decision_t3a.csv (hosted),True,,-1.1666666666666714,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,HWU64
+or-drex-v2,hwu64,64,dev,600.0,t3a,0.835,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,HWU64
+or-drex-v2,hwu64,64,dev,600.0,t3a_raw,0.8333333333333334,x5/decision_t3a.csv (hosted),True,,-0.6666666666666599,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,HWU64
+or-drex-v2,hwu64,64,dev,600.0,t3a+prior,0.835,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,HWU64
+or-kev-4b,hwu64,64,dev,600.0,t3a,0.7816666666666666,x5/decision_t3a.csv (hosted),True,,1.9999999999999907,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),HWU64
+or-kev-4b,hwu64,64,dev,600.0,t3a_raw,0.7116666666666667,x5/decision_t3a.csv (hosted),True,,-5.000000000000004,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),HWU64
+or-kev-4b,hwu64,64,dev,600.0,t3a+prior,0.7783333333333333,x5/decision_t3a.csv (hosted),True,,1.6666666666666607,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),HWU64
+or-ms-decision-1,hwu64,64,dev,600.0,t3a,0.94,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,HWU64
+or-ms-decision-1,hwu64,64,dev,600.0,t3a_raw,0.9416666666666667,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,HWU64
+or-ms-decision-1,hwu64,64,dev,600.0,t3a+prior,0.94,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,HWU64
+pplx-decider,hwu64,64,dev,600.0,t3a,0.98,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,HWU64
+pplx-decider,hwu64,64,dev,600.0,t3a_raw,0.98,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,HWU64
+pplx-decider,hwu64,64,dev,600.0,t3a+prior,0.98,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,HWU64
+pplx-decider-flash,hwu64,64,dev,600.0,t3a,0.945,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,HWU64
+pplx-decider-flash,hwu64,64,dev,600.0,t3a_raw,0.9466666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,HWU64
+pplx-decider-flash,hwu64,64,dev,600.0,t3a+prior,0.945,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,HWU64
+gemini-decision-1,massive_en,60,dev,600.0,t3a,0.8566666666666667,x5/decision_t3a.csv (hosted),True,,-0.5000000000000004,Decision model (API),"closed, Google",Gemini Decision 1,MASSIVE en
+gemini-decision-1,massive_en,60,dev,600.0,t3a_raw,0.8633333333333333,x5/decision_t3a.csv (hosted),True,,0.1666666666666594,Decision model (API),"closed, Google",Gemini Decision 1,MASSIVE en
+gemini-decision-1,massive_en,60,dev,600.0,t3a+prior,0.8616666666666667,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, Google",Gemini Decision 1,MASSIVE en
+jev-1.14,massive_en,60,dev,600.0,t3a,0.8216666666666667,x5/decision_t3a.csv (hosted),True,,-0.8333333333333304,Decision model (API),"closed, Typesafe System One",Jev 1.14,MASSIVE en
+jev-1.14,massive_en,60,dev,600.0,t3a_raw,0.8283333333333334,x5/decision_t3a.csv (hosted),True,,-0.1666666666666594,Decision model (API),"closed, Typesafe System One",Jev 1.14,MASSIVE en
+jev-1.14,massive_en,60,dev,600.0,t3a+prior,0.84,x5/decision_t3a.csv (hosted),True,,1.0000000000000009,Decision model (API),"closed, Typesafe System One",Jev 1.14,MASSIVE en
+openai-decisions,massive_en,60,dev,598.0,t3a,0.794314381270903,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,MASSIVE en
+openai-decisions,massive_en,60,dev,598.0,t3a_raw,0.7976588628762542,x5/decision_t3a.csv (hosted),True,,0.33444816053511683,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,MASSIVE en
+openai-decisions,massive_en,60,dev,598.0,t3a+prior,0.8076923076923077,x5/decision_t3a.csv (hosted),True,,1.3377926421404673,Decision model (API),"closed, gpt-6-luna",OpenAI Decisions,MASSIVE en
+or-clef-flash,massive_en,60,dev,600.0,t3a,0.8983333333333333,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,MASSIVE en
+or-clef-flash,massive_en,60,dev,600.0,t3a_raw,0.9033333333333333,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,MASSIVE en
+or-clef-flash,massive_en,60,dev,600.0,t3a+prior,0.9016666666666666,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Cloudflare Clef-flash,MASSIVE en
+or-d1-ultra,massive_en,60,dev,600.0,t3a,0.8366666666666667,x5/decision_t3a.csv (hosted),True,,-2.3333333333333317,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,MASSIVE en
+or-d1-ultra,massive_en,60,dev,600.0,t3a_raw,0.8633333333333333,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,MASSIVE en
+or-d1-ultra,massive_en,60,dev,600.0,t3a+prior,0.8666666666666667,x5/decision_t3a.csv (hosted),True,,0.666666666666671,Decision model (API),"closed, Liquid AI, via OpenRouter",Liquid d1-ultra,MASSIVE en
+or-drex-v2,massive_en,60,dev,600.0,t3a,0.8066666666666666,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,MASSIVE en
+or-drex-v2,massive_en,60,dev,600.0,t3a_raw,0.8133333333333334,x5/decision_t3a.csv (hosted),True,,0.5000000000000004,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,MASSIVE en
+or-drex-v2,massive_en,60,dev,600.0,t3a+prior,0.83,x5/decision_t3a.csv (hosted),True,,2.166666666666661,Decision model (API),"closed, via OpenRouter",nace.ai DREX v2.0,MASSIVE en
+or-kev-4b,massive_en,60,dev,600.0,t3a,0.7416666666666667,x5/decision_t3a.csv (hosted),True,,0.33333333333334103,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),MASSIVE en
+or-kev-4b,massive_en,60,dev,600.0,t3a_raw,0.7366666666666667,x5/decision_t3a.csv (hosted),True,,-0.1666666666666594,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),MASSIVE en
+or-kev-4b,massive_en,60,dev,600.0,t3a+prior,0.76,x5/decision_t3a.csv (hosted),True,,2.1666666666666723,Decision model (API),"open weights served by API, LoRA on Qwen3.5-4B",Kev-4B (OpenRouter),MASSIVE en
+or-ms-decision-1,massive_en,60,dev,600.0,t3a,0.8866666666666667,x5/decision_t3a.csv (hosted),True,,-0.33333333333332993,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,MASSIVE en
+or-ms-decision-1,massive_en,60,dev,600.0,t3a_raw,0.89,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,MASSIVE en
+or-ms-decision-1,massive_en,60,dev,600.0,t3a+prior,0.89,x5/decision_t3a.csv (hosted),True,,0.0,Decision model (API),"Qwen3.5-9B backbone, via OpenRouter",Microsoft Decision-1,MASSIVE en
+pplx-decider,massive_en,60,dev,600.0,t3a,0.9316666666666666,x5/decision_t3a.csv (hosted),True,,-0.666666666666671,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,MASSIVE en
+pplx-decider,massive_en,60,dev,600.0,t3a_raw,0.9416666666666667,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,MASSIVE en
+pplx-decider,massive_en,60,dev,600.0,t3a+prior,0.9366666666666666,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),Perplexity decider family (27B open sibling),Perplexity Decider v1.2,MASSIVE en
+pplx-decider-flash,massive_en,60,dev,600.0,t3a,0.9066666666666666,x5/decision_t3a.csv (hosted),True,,-0.16666666666667052,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,MASSIVE en
+pplx-decider-flash,massive_en,60,dev,600.0,t3a_raw,0.9116666666666666,x5/decision_t3a.csv (hosted),True,,0.33333333333332993,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,MASSIVE en
+pplx-decider-flash,massive_en,60,dev,600.0,t3a+prior,0.91,x5/decision_t3a.csv (hosted),True,,0.16666666666667052,Decision model (API),smaller Perplexity decider,Perplexity Decider-flash v1.2,MASSIVE en

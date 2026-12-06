@@ -14,16 +14,16 @@
       "raw_acc": 67.56666666666666,
       "gain_knn": 9.466666666666669,
       "gain_knn_prior": 9.466666666666669,
-      "gain_em": -66.4,
-      "em_acc": 1.1666666666666599,
+      "gain_em": -66.39999999999999,
+      "em_acc": 1.1666666666666667,
       "em_all_on_one_option": false
     },
     "clinc150|Kev-4B v1.0": {
       "raw_acc": 80.60000000000001,
       "gain_knn": 6.933333333333323,
       "gain_knn_prior": 6.933333333333323,
-      "gain_em": -79.93333333333335,
-      "em_acc": 0.6666666666666601,
+      "gain_em": -79.93333333333334,
+      "em_acc": 0.6666666666666667,
       "em_all_on_one_option": true
     },
     "clinc150|OpenJev-1.7B": {
@@ -79,7 +79,7 @@
       "gain_knn": 4.832713754646846,
       "gain_knn_prior": 5.483271375464682,
       "gain_em": -61.61710037174721,
-      "em_acc": 1.76579925650557,
+      "em_acc": 1.7657992565055762,
       "em_all_on_one_option": true
     },
     "hwu64|Kev-4B v1.0": {
@@ -87,7 +87,7 @@
       "gain_knn": 4.089219330855016,
       "gain_knn_prior": 4.832713754646846,
       "gain_em": -73.3271375464684,
-      "em_acc": 1.76579925650557,
+      "em_acc": 1.7657992565055762,
       "em_all_on_one_option": true
     },
     "hwu64|OpenJev-1.7B": {
@@ -131,27 +131,27 @@
       "em_all_on_one_option": false
     },
     "wos|Jeva-4B": {
-      "raw_acc": 21.91003263800198,
+      "raw_acc": 21.910032638001987,
       "gain_knn": 11.224634596282108,
-      "gain_knn_prior": 10.387398893146027,
-      "gain_em": -20.70384560806017,
-      "em_acc": 1.20618702994181,
+      "gain_knn_prior": 10.38739889314602,
+      "gain_em": -20.703845608060167,
+      "em_acc": 1.2061870299418191,
       "em_all_on_one_option": false
     },
     "wos|Kev-0.8B v1.0": {
-      "raw_acc": 42.35845040442741,
-      "gain_knn": 8.287214417482623,
-      "gain_knn_prior": 8.670356179934736,
+      "raw_acc": 42.358450404427415,
+      "gain_knn": 8.287214417482616,
+      "gain_knn_prior": 8.670356179934728,
       "gain_em": -34.32666382857954,
-      "em_acc": 8.03178657584787,
+      "em_acc": 8.031786575847878,
       "em_all_on_one_option": false
     },
     "wos|Kev-4B v1.0": {
       "raw_acc": 38.18646232439336,
       "gain_knn": 13.381580814531006,
       "gain_knn_prior": 13.353199943238252,
-      "gain_em": -35.8450404427416,
-      "em_acc": 2.34142188165176,
+      "gain_em": -35.84504044274159,
+      "em_acc": 2.3414218816517667,
       "em_all_on_one_option": false
     },
     "wos|OpenJev-1.7B": {
@@ -197,7 +197,7 @@
     "_summary": {
       "n_rows": 24,
       "mean_gain_knn": 3.902444487291641,
-      "mean_gain_knn_prior": 5.204044262717175,
+      "mean_gain_knn_prior": 5.204044262717173,
       "n_prior_adds": 15,
       "max_gain_knn_prior": 15.660000000000004,
       "n_em_below_axis": 13,

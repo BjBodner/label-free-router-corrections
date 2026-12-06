@@ -1615,7 +1615,8 @@ SMF = {n: f"paper/latex/figs/main_fig{n}_values.json (figures plan bc8c819)" for
 TSHORT = {"option_prior": "optprior", "csls": "csls", "inverted_softmax": "is", "sinkhorn": "sink", "knn_smooth": "knn",
           "centring": "cent", "whitening": "white", "centring_inverted_softmax": "cis", "proto_refine": "proto",
           "em_prior": "em", "raw+prior": "rawprior", "inverted_softmax+prior": "isprior", "sinkhorn+prior": "sinkprior",
-          "knn_smooth+prior": "knnprior", "ot_unbalanced": "otu", "ot_unbalanced+prior": "otuprior"}
+          "knn_smooth+prior": "knnprior", "ot_unbalanced": "otu", "ot_unbalanced+prior": "otuprior",
+          "t3a": "t3a", "t3a+prior": "t3aprior", "t3a_raw": "t3araw"}
 _close = lambda a, b, tol: abs(float(a) - float(b)) <= tol  # noqa: E731
 
 # Fig 1 (verdict matrix): per column and correction, mean gain over raw at the full option set, model-cluster 95% CI,
@@ -1639,7 +1640,7 @@ for _col, (_cn, _sc) in F1COL.items():
         put(f"{_k}_ngain_{_sc}", int(_s["n_gain"]), SMF["1_advice"] + f" ({_col}, {_t}, cells with gain > 0)")
         put(f"{_k}_ncells_{_sc}", int(_s["n_cells"]), SMF["1_advice"] + f" ({_col}, {_t}, cells)")
 # the verdicts the figure prints follow from these stats
-assert _f1v["emb_open_test"]["best"] == "knn_smooth" and _f1v["emb_api"]["best"] == "knn_smooth"
+assert _f1v["emb_open_test"]["best"] == "t3a" and _f1v["emb_api"]["best"] == "t3a"   # X5 (kNN smoothing before)
 assert _f1v["emb_open_dev"]["best"] == "sinkhorn+prior" and _f1v["dec_open"]["best"] == "inverted_softmax+prior"
 assert set(_f1v["dec_open"]["ties"]) == {"knn_smooth+prior", "sinkhorn+prior"} and not _f1v["dec_api"]["has_winner"]
 assert max(s["mean"] for s in _f1v["dec_api"]["stats"].values()) < 1.0  # "no gain >= 1 point"
@@ -1884,12 +1885,14 @@ for _col, (_cn, _sc) in F1COL.items():
         put(f"mfb_{_cn}_n{TSHORT.get(_t, _t)}_{_sc}", sum(m["best_technique"] == _t for m in _ms),
             SMFB + f" ({_col}, models whose best correction is {_t})")
 # Where every model of a group has the same best correction, the group mean equals Fig. A's cell mean for it (same
-# datasets, 4 per model, so model and cell weights agree): 2025 open and API embedders (kNN smoothing).
-assert {m["best_technique"] for m in _fb["per_model"] if m["group"] == "emb_open_test"} == {"knn_smooth"}
-assert {m["best_technique"] for m in _fb["per_model"] if m["group"] == "emb_api"} == {"knn_smooth"}
-assert _close(_fb["per_group"]["emb_open_test"]["mean_gain"], _f1v["emb_open_test"]["stats"]["knn_smooth"]["mean"], 0.006)
-assert _close(_fb["per_group"]["emb_api"]["mean_gain"], _f1v["emb_api"]["stats"]["knn_smooth"]["mean"], 0.006)
-assert N["mfb_open25_gain_open5"] == N["mf1_open25_knn_open5"] and N["mfb_apiemb_gain_api3"] == N["mf1_apiemb_knn_api3"]
+# datasets, 4 per model, so model and cell weights agree): 2025 open and API embedders (T3A since X5, 2026-12-05;
+# kNN smoothing before). The T3A means also equal the hashed X5 / X5-ext summaries.
+assert {m["best_technique"] for m in _fb["per_model"] if m["group"] == "emb_open_test"} == {"t3a"}
+assert {m["best_technique"] for m in _fb["per_model"] if m["group"] == "emb_api"} == {"t3a"}
+assert _close(_fb["per_group"]["emb_open_test"]["mean_gain"], _f1v["emb_open_test"]["stats"]["t3a"]["mean"], 0.006)
+assert _close(_fb["per_group"]["emb_api"]["mean_gain"], _f1v["emb_api"]["stats"]["t3a"]["mean"], 0.006)
+assert N["mfb_open25_gain_open5"] == N["mf1_open25_t3a_open5"] and N["mfb_apiemb_gain_api3"] == N["mf1_apiemb_t3a_api3"]
+assert _close(N["mfb_open25_gain_open5"], N["x5_t3a_vs_raw_open5"], 0.06) and _close(N["mfb_apiemb_gain_api3"], N["xe_t3a_vs_raw_api3"], 0.06)
 # The 2026 encoders all pick Sinkhorn + prior, as Fig. A's verdict; the bar mean differs from mf1_open26_sinkprior_data
 # because Fig. A also averages WoS and LEDGAR and weights cells, not models.
 assert {m["best_technique"] for m in _fb["per_model"] if m["group"] == "emb_open_dev"} == {_f1v["emb_open_dev"]["best"]}

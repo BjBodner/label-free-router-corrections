@@ -489,11 +489,11 @@ GLANCE = [
      r"\tierC{}\tierD{}\,\tierF{}",
      r"+\nv{h1_best_k8_mean_open5} $\to$ +\nv{h1_best_full_mean_open5} pts from $K=8$ to the full set",
      r"\cref{sec:scaling,sec:followup}"),
-    ("3", r"Within a dataset the growth tracks headroom: at matched raw error the gain is flat in $K$ \tierP{}\,\tierX{}\tierD{}, and definitions, which correct no hubs, pass the same rule \tierP{}.",
+    ("3", r"Within a dataset the growth tracks headroom: at matched raw error the gain grows little with $K$ \tierP{}\,\tierX{}\tierD{}, and definitions, which correct no hubs, pass the same rule \tierP{}.",
      r"\tierP{}\,\tierX{}\tierD{}",
      r"split-half $\log K$ slope $\le0$ in \nv{rv8_d9_split_logk_le0_open5}/\nv{rv8_d9_cells_data} cells",
      r"\cref{sec:scaling}"),
-    ("4", r"Balancing corrections lose on skewed traffic: seen on MASSIVE \tierP{}, replicated on two follow-up datasets \tierF{} and reproduced by skewing only the traffic \tierX{}. Under strong skew centring and kNN smoothing lose too.",
+    ("4", r"Balancing corrections lose on skewed traffic: seen on MASSIVE \tierP{}, replicated on two follow-up datasets \tierF{} and reproduced by skewing only the traffic \tierX{}. Under strong skew centring, kNN smoothing and template adjustment (T3A) lose too.",
      r"\tierP{}\,$\to$\,\tierF{}\,$\to$\,\tierX{}",
      r"\sink{} +\nv{crv_e3_clinc150_sink_s0_open5} $\to$ \nv{crv_e3_clinc150_sink_s15_open5} pts, even to strongest skew (CLINC150)",
      r"\cref{sec:choice,sec:followup,sec:skew}"),
@@ -501,7 +501,7 @@ GLANCE = [
      r"\tierX{}\,\tierP{}",
      r"\sink{}\,+\,prior +\nv{crv_e3_clinc150_sinkor_min_open5} to +\nv{crv_e3_clinc150_sinkor_max_open5} pts (CLINC150)",
      r"\cref{sec:prior}"),
-    ("6", r"Centring is never significantly worse than raw for an open encoder on the four main datasets, though not safe everywhere \tierF{}. A few labelled utterances per intent match a correction, likely an overstatement \tierX{}. At most 1,000 unlabelled queries suffice, and an online update tracks drift \tierC{}.",
+    ("6", r"Centring is never significantly worse than raw for an open encoder on the four main datasets, though not safe everywhere \tierF{}. Template adjustment (T3A), added after review, is the most accurate label-free correction for embedders, not for decision models \tierX{}. A few labelled utterances per intent match a correction, likely an overstatement \tierX{}. At most 1,000 unlabelled queries suffice, and an online update tracks drift \tierC{}.",
      r"\tierF{}\,\tierX{}\,\tierC{}",
      r"median \nv{rv2_mstar_kmax_cis_open5} labelled utterances per intent",
      r"\cref{sec:massive,sec:labels,sec:pool,sec:drift}"),
@@ -555,7 +555,7 @@ for i, (c, cs, cn) in enumerate(_D9C):
                                  _ci(cs, d, "same", "rawerr"), _ci(cs, d, "split", "rawerr")]) + r" \\")
 write("tab_headroom_split.tex", "results/review_v8/d9/coefs.csv via numbers.tex (rv8_d9_* keys)", r"""\begin{table*}[t]
   \centering\small\setlength{\tabcolsep}{4pt}
-  \caption[Split-half headroom regression]{\textbf{At matched raw error the gain is flat in $K$ once the shared noise is removed.} Coefficients of per-subset gain (points) on raw error (points) and $\log_2 K$, with encoder fixed effects, for each correction and dataset; 5 open encoders, every $K$ below the full set, test split. Same-half: raw error and gain on the same queries, as in the post hoc regression (\tierP{}). Split-half: raw error on one hash half of the queries and gain on the other, averaged over the two directions (cross-fitting; exploratory, prediction hashed before the run, \tierX{}\tierD{}). Half-sample raw error is noisier, so the two estimates bracket the truth (\cref{sec:scaling}). Brackets: 95\% cluster-bootstrap intervals (2,000 resamples of subsets within encoder).}
+  \caption[Split-half headroom regression]{\textbf{At matched raw error the gain grows little with $K$ once the shared noise is removed.} Coefficients of per-subset gain (points) on raw error (points) and $\log_2 K$, with encoder fixed effects, for each correction and dataset; 5 open encoders, every $K$ below the full set, test split. Same-half: raw error and gain on the same queries, as in the post hoc regression (\tierP{}). Split-half: raw error on one hash half of the queries and gain on the other, averaged over the two directions (cross-fitting; exploratory, prediction hashed before the run, \tierX{}\tierD{}). Half-sample raw error is noisier, so the two estimates bracket the truth (\cref{sec:scaling}). Brackets: 95\% cluster-bootstrap intervals (2,000 resamples of subsets within encoder).}
   \label{tab:headroomsplit}
   \begin{tabular}{@{}ll cc cc@{}}
     \toprule

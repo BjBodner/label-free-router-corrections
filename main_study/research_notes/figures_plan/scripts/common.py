@@ -242,6 +242,7 @@ def load_prob_2026() -> pd.DataFrame:
     e["full_K"] = True
     e["is_dev"] = True
     e["source"] = "hub-options embed_dev/" + e["file"]
+    e = e[e["model"] != "harrier-27b"]   # > 4B reference row added after the figures (bdc3b9c); not plotted
     return drop_suspect(e)
 
 

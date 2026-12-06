@@ -1,5 +1,5 @@
 {
-  "_alt_text": "Bar chart, one bar per model (37 models in five groups: open embedders 2025, test; open embedders 2026, dev; API embedders, test; open decision models up to 4B, dev; API decision models, dev). Each solid bar is the model's raw accuracy averaged over CLINC150, BANKING77, HWU64, MASSIVE; a translucent cap of the same colour adds the gain from its group's recommended correction. Bars are coloured by model category. Embedders gain the most from their best correction (about 4 to 7 points on average); API decision models start highest and gain about 0.2 points.",
+  "_alt_text": "Bar chart, one bar per model (37 models in five groups: open embedders 2025, test; open embedders 2026, dev; API embedders, test; open decision models up to 4B, dev; API decision models, dev). Each solid bar is the model's raw accuracy averaged over CLINC150, BANKING77, HWU64, MASSIVE; a translucent cap of the same colour adds the gain from its group's recommended correction. Bars are coloured by model category. Embedders gain the most from their best correction (about 5 to 8 points on average); API decision models start highest and gain about 0.2 points.",
   "_excluded_cells": "EmbeddingGemma-2 on BANKING77 (dev) excluded: likely train contamination (99% raw accuracy; BANKING77 dev is carved from train)",
   "variant": "rec",
   "datasets": [
@@ -15,8 +15,8 @@
       "model": "bge-large",
       "name": "BGE-large v1.5",
       "base_acc": 77.509,
-      "best_gain": 4.227,
-      "best_technique": "knn_smooth",
+      "best_gain": 5.447,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -26,8 +26,8 @@
       "model": "gte-large",
       "name": "GTE-large",
       "base_acc": 73.566,
-      "best_gain": 5.412,
-      "best_technique": "knn_smooth",
+      "best_gain": 6.733,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -37,8 +37,8 @@
       "model": "bge-small",
       "name": "BGE-small v1.5",
       "base_acc": 71.442,
-      "best_gain": 5.815,
-      "best_technique": "knn_smooth",
+      "best_gain": 7.919,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -48,8 +48,8 @@
       "model": "modernbert",
       "name": "ModernBERT-embed",
       "base_acc": 69.52,
-      "best_gain": 6.009,
-      "best_technique": "knn_smooth",
+      "best_gain": 8.101,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -59,8 +59,8 @@
       "model": "e5-large",
       "name": "E5-large v2",
       "base_acc": 67.499,
-      "best_gain": 7.973,
-      "best_technique": "knn_smooth",
+      "best_gain": 11.183,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -235,8 +235,8 @@
       "model": "gemini",
       "name": "Gemini embedding",
       "base_acc": 88.993,
-      "best_gain": 1.417,
-      "best_technique": "knn_smooth",
+      "best_gain": 1.568,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -246,8 +246,8 @@
       "model": "openai-large",
       "name": "OpenAI 3-large",
       "base_acc": 77.335,
-      "best_gain": 4.299,
-      "best_technique": "knn_smooth",
+      "best_gain": 5.67,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -257,8 +257,8 @@
       "model": "openai-small",
       "name": "OpenAI 3-small",
       "base_acc": 74.858,
-      "best_gain": 4.897,
-      "best_technique": "knn_smooth",
+      "best_gain": 6.855,
+      "best_technique": "t3a",
       "n_datasets": 4,
       "split": "test"
     },
@@ -421,7 +421,7 @@
     "emb_open_test": {
       "n_models": 5,
       "mean_base": 71.907,
-      "mean_gain": 5.887
+      "mean_gain": 7.876
     },
     "emb_open_dev": {
       "n_models": 15,
@@ -431,7 +431,7 @@
     "emb_api": {
       "n_models": 3,
       "mean_base": 80.395,
-      "mean_gain": 3.538
+      "mean_gain": 4.698
     },
     "dec_open": {
       "n_models": 4,
@@ -447,7 +447,7 @@
   "best_technique_counts": {
     "sinkhorn+prior": 15,
     "knn_smooth+prior": 10,
-    "knn_smooth": 8,
+    "t3a": 8,
     "inverted_softmax+prior": 4
   }
 }
