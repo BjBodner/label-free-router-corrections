@@ -721,6 +721,60 @@ if px5.exists():
     put("screen_ncorr_data", len(_XG), "hubharness/corrections_ext.py GRIDS (corrections screened on validation)")
     put("screen_nsettings_data", sum(len(g) for _, g in _XG.values()), "hubharness/corrections_ext.py GRIDS (settings)")
 
+# ---------------------------------------------------------------- X5-ext: T3A on API encoders and under skew (2026-12-05)
+pxe = R / "x5" / "ext_summary.json"
+if pxe.exists():
+    SXE = "results/x5/ext_summary.json (scripts/x5_skew.py; design hashed in research_notes/x5_baselines/X5_EXT.sha256, e551d58)"
+    xe = json.loads(pxe.read_text())
+    assert all(v < 1e-12 for v in xe["api"]["validity_max_abs_diff"].values())
+    for c, pre in [("x_knn_smooth", "knn"), ("x5_t3a", "t3a"), ("x5_t3a_rawbase", "t3araw")]:
+        r = xe["api"][c]
+        put(f"xe_{pre}_vs_raw_api3", r["mean_gain_vs_raw_pts"], SXE, 2)
+        put(f"xe_{pre}_below_raw_api3", r["pairs_below_raw"], SXE)
+        for e, v in r["per_encoder_gain_vs_raw_pts"].items():
+            put(f"xe_{pre}_{e.replace('-', '')}_api3", v, SXE, 2)
+        if c != "x_knn_smooth":
+            put(f"xe_{pre}_vs_knn_api3", r["mean_diff_vs_knn_pts"], SXE, 2)
+            put(f"xe_{pre}_sigbetter_knn_api3", r["vs_knn_sig_better"], SXE + " (McNemar vs kNN smoothing, Holm over 12)")
+            put(f"xe_{pre}_sigworse_knn_api3", r["vs_knn_sig_worse"], SXE + " (McNemar vs kNN smoothing, Holm over 12)")
+    _sg = xe["skew_mean_gain_vs_raw_pts"]
+    for key, row in _sg.items():
+        d, sv = key.split("|")
+        st = {"0.0": "0", "0.5": "05", "1.0": "1", "1.5": "15"}[sv]
+        for c, pre in [("x_knn_smooth", "knn"), ("x5_t3a", "t3a"), ("x5_t3a_rawbase", "t3araw")]:
+            put(f"xe_{pre}_{d}_s{st}_open5", row[c], SXE + " (mean gain over raw, 5 open encoders x 3 seeds)", 1)
+    for pre, c in [("t3a", "x5_t3a"), ("t3araw", "x5_t3a_rawbase"), ("knn", "x_knn_smooth")]:
+        for st, sv in [("0", "0.0"), ("05", "0.5"), ("1", "1.0"), ("15", "1.5")]:
+            vals = [_sg[f"{d}|{sv}"][c] for d in ("clinc150", "banking77")]
+            put(f"xe_{pre}_s{st}_min_open5", min(vals), SXE, 1)
+            put(f"xe_{pre}_s{st}_max_open5", max(vals), SXE, 1)
+    put("xe_npred_held_data", sum(bool(v) for v in xe["predictions"].values()), SXE + " (XA1, XA2, XS1-XS3)")
+    put("xe_npred_data", len(xe["predictions"]), SXE)
+
+# ---------------------------------------------------------------- T3A on decision models (2026-12-05)
+pdt = R / "x5" / "decision_t3a_summary.json"
+if pdt.exists():
+    SDT = ("results/x5/decision_t3a_summary.json (copied from hub-options aaaa182 results/decision/; "
+           "scripts/t3a_decision.py; prereg docs/t3a_decision_prereg.md, hashed in docs/t3a_decision.sha256)")
+    dt = json.loads(pdt.read_text())
+    assert all(v < 1e-12 for v in dt["validity_max_abs_diff"].values())
+    for smp in ["open", "hosted"]:
+        r = dt[smp]
+        put(f"dt_{smp}_npairs_data", r["n_pairs"], SDT)
+        put(f"dt_{smp}_nmodels_data", len(r["models"]), SDT)
+        for c, pre in [("knn_smooth", "knn"), ("knn_smooth_raw", "knnraw"), ("knn_smooth+prior", "knnprior"),
+                       ("t3a", "t3a"), ("t3a_raw", "t3araw"), ("t3a+prior", "t3aprior")]:
+            put(f"dt_{smp}_{pre}_vs_raw_data", r["mean_gain_vs_raw_pts"][c], SDT + " (mean gain over raw, dev)", 2)
+            put(f"dt_{smp}_{pre}_below_raw_data", r["pairs_below_raw"][c], SDT)
+        for t, k, pre in [("t3a", "knn_smooth", "t3a"), ("t3a_raw", "knn_smooth_raw", "t3araw"),
+                          ("t3a+prior", "knn_smooth+prior", "t3aprior")]:
+            q = r[f"{t}_vs_{k}"]
+            put(f"dt_{smp}_{pre}_vs_knn_data", q["mean_diff_pts"], SDT, 2)
+            put(f"dt_{smp}_{pre}_sigbetter_data", q["sig_better"], SDT + " (McNemar vs the kNN partner, Holm)")
+            put(f"dt_{smp}_{pre}_sigworse_data", q["sig_worse"], SDT + " (McNemar vs the kNN partner, Holm)")
+    put("dt_npred_held_data", sum(bool(v) for v in dt["predictions"].values()), SDT + " (D1-D4)")
+    put("dt_npred_data", len(dt["predictions"]), SDT)
+
 # ---------------------------------------------------------------- Pre-specified follow-up (SCORING.md; scripts/ext_score.py)
 pext = R / "ext_datasets" / "scores.json"
 if pext.exists():

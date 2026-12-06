@@ -1,0 +1,100 @@
+{
+ "api": {
+  "validity_max_abs_diff": {
+   "raw": 0.0,
+   "x_knn_smooth": 0.0
+  },
+  "x_knn_smooth": {
+   "mean_gain_vs_raw_pts": 3.54,
+   "pairs_below_raw": 1,
+   "per_encoder_gain_vs_raw_pts": {
+    "gemini": 1.42,
+    "openai-large": 4.3,
+    "openai-small": 4.9
+   }
+  },
+  "x5_t3a": {
+   "mean_gain_vs_raw_pts": 4.7,
+   "pairs_below_raw": 1,
+   "per_encoder_gain_vs_raw_pts": {
+    "gemini": 1.57,
+    "openai-large": 5.67,
+    "openai-small": 6.85
+   },
+   "vs_knn_sig_better": 7,
+   "vs_knn_sig_worse": 0,
+   "mean_diff_vs_knn_pts": 1.16
+  },
+  "x5_t3a_rawbase": {
+   "mean_gain_vs_raw_pts": 3.17,
+   "pairs_below_raw": 1,
+   "per_encoder_gain_vs_raw_pts": {
+    "gemini": 0.94,
+    "openai-large": 4.16,
+    "openai-small": 4.42
+   },
+   "vs_knn_sig_better": 2,
+   "vs_knn_sig_worse": 1,
+   "mean_diff_vs_knn_pts": -0.36
+  }
+ },
+ "skew_mean_gain_vs_raw_pts": {
+  "banking77|0.0": {
+   "x5_t3a": 6.02,
+   "x5_t3a_rawbase": 4.92,
+   "x_knn_smooth": 4.62
+  },
+  "banking77|0.5": {
+   "x5_t3a": 4.1,
+   "x5_t3a_rawbase": 3.38,
+   "x_knn_smooth": 4.26
+  },
+  "banking77|1.0": {
+   "x5_t3a": -10.69,
+   "x5_t3a_rawbase": -2.91,
+   "x_knn_smooth": -6.23
+  },
+  "banking77|1.5": {
+   "x5_t3a": -28.46,
+   "x5_t3a_rawbase": -16.65,
+   "x_knn_smooth": -23.16
+  },
+  "clinc150|0.0": {
+   "x5_t3a": 6.16,
+   "x5_t3a_rawbase": 4.85,
+   "x_knn_smooth": 2.45
+  },
+  "clinc150|0.5": {
+   "x5_t3a": 5.12,
+   "x5_t3a_rawbase": 4.07,
+   "x_knn_smooth": 3.03
+  },
+  "clinc150|1.0": {
+   "x5_t3a": -11.59,
+   "x5_t3a_rawbase": -3.89,
+   "x_knn_smooth": -5.8
+  },
+  "clinc150|1.5": {
+   "x5_t3a": -45.48,
+   "x5_t3a_rawbase": -12.05,
+   "x_knn_smooth": -35.72
+  }
+ },
+ "skew_top_over_mean": {
+  "banking77|0.0": 1.0,
+  "banking77|0.5": 4.8,
+  "banking77|1.0": 15.6,
+  "banking77|1.5": 32.3,
+  "clinc150|0.0": 1.0,
+  "clinc150|0.5": 6.5,
+  "clinc150|1.0": 26.8,
+  "clinc150|1.5": 61.2
+ },
+ "predictions": {
+  "XA1_t3a_beats_knn_api": true,
+  "XA2_t3a_never_sig_worse_api": true,
+  "XS1_t3a_gains_at_s0_more_than_knn": true,
+  "XS2_t3a_below_raw_at_s15": true,
+  "XS3_rawbase_loses_less_at_s15": true
+ }
+}

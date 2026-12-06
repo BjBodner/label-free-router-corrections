@@ -34,6 +34,7 @@ there names the result file it came from.
 | `phase2/`, `phase3/` | Hub analyses and deployment analyses (bank size, drift, cold start), with `verdicts.json` per hypothesis. |
 | `ext_test/`, `ext_rehearsal/`, `ext_datasets/` | Follow-up corrections (kNN smoothing, prototype refinement) on test and validation, dedup check, extra datasets. |
 | `x5/` | kNN smoothing against LAME, label spreading and T3A: `selection.json` (validation grid), `rows.csv`, per-query `correct/*.npy`, `summary.json`. |
+| `x5/` (extension) | T3A on the embedding APIs (`api_rows.csv`, per-query `api_correct/*.npy`) and under controlled Zipf skew (`skew.csv`, per seed), scored in `ext_summary.json`; T3A on the decision models, copied from `later_models/results/decision/` (`decision_t3a*.{csv,json}`). |
 | `credibility/`, `review_v1/`, `review_v2/`, `review_v8/` | Credibility and additional exploratory analyses (controlled skew, placebo and planted hubs, labelled baselines, other banks, calibrated prior control, headroom regressions). |
 | `reject_test/` | Out-of-scope rejection mechanisms (scores per mechanism and encoder). |
 | `arm_b/`, `api_dev/`, `arm_a/` | Hosted decision models: `arm_b/<provider>/<dataset>__K<K>__s<seed>.jsonl` holds every per-query response, `cells.csv` and `verdicts.json` the scored cells; `arm_a/` the embedding-API cost logs. |
@@ -44,7 +45,7 @@ there names the result file it came from.
 | Path | Granularity |
 |---|---|
 | `dev2026_intent/<hash>/`, `dev2026_topic/<hash>/`, `dev2026_h27/<hash>/` | 2026 encoders on dev splits: `cells.csv` (model × dataset × K × correction), `slopes.csv`, `tests__*.csv` per model and dataset, per-query correctness `correct__*.npz`, and the exact config with its hash (`manifest.json`). |
-| `decision/` | Decision models with every probability-space technique (`full_dev_all_methods.csv`, `arm_b_*.csv`). |
+| `decision/` | Decision models with every probability-space technique (`full_dev_all_methods.csv`, `arm_b_*.csv`); T3A in probability space (`t3a_decision.csv`, `t3a_decision_summary.json`; pre-registration `docs/t3a_decision_prereg.md`). |
 | `skew_dev/` | Controlled Zipf skew on dev for the prior-aware methods. |
 | `wos_test/`, `ledgar_test/`, `wos_more_models/` | Pre-registered test-split runs on Web of Science and LEDGAR (pre-registrations in `docs/`). |
 

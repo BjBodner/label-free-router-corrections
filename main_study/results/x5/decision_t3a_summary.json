@@ -1,0 +1,192 @@
+{
+ "validity_max_abs_diff": {
+  "open": 0.0,
+  "hosted": 0.0
+ },
+ "open": {
+  "n_pairs": 24,
+  "models": [
+   "jeva-4b",
+   "kev-0.8b",
+   "kev-4b",
+   "openjev-1.7b"
+  ],
+  "mean_gain_vs_raw_pts": {
+   "knn_smooth": 3.9,
+   "knn_smooth_raw": -0.34,
+   "knn_smooth+prior": 5.2,
+   "t3a": 2.74,
+   "t3a_raw": 0.27,
+   "t3a+prior": 3.79
+  },
+  "pairs_below_raw": {
+   "knn_smooth": 4,
+   "knn_smooth_raw": 10,
+   "knn_smooth+prior": 1,
+   "t3a": 4,
+   "t3a_raw": 8,
+   "t3a+prior": 0
+  },
+  "per_model_gain_vs_raw_pts": {
+   "knn_smooth": {
+    "jeva-4b": 4.87,
+    "kev-0.8b": 4.99,
+    "kev-4b": 4.82,
+    "openjev-1.7b": 0.93
+   },
+   "t3a": {
+    "jeva-4b": 3.77,
+    "kev-0.8b": 3.14,
+    "kev-4b": 3.28,
+    "openjev-1.7b": 0.76
+   },
+   "t3a_raw": {
+    "jeva-4b": 0.08,
+    "kev-0.8b": -0.11,
+    "kev-4b": 0.4,
+    "openjev-1.7b": 0.7
+   },
+   "knn_smooth+prior": {
+    "jeva-4b": 5.01,
+    "kev-0.8b": 6.49,
+    "kev-4b": 6.7,
+    "openjev-1.7b": 2.61
+   },
+   "t3a+prior": {
+    "jeva-4b": 4.04,
+    "kev-0.8b": 4.49,
+    "kev-4b": 4.89,
+    "openjev-1.7b": 1.73
+   }
+  },
+  "t3a_vs_knn_smooth": {
+   "mean_diff_pts": -1.16,
+   "sig_better": 0,
+   "sig_worse": 9
+  },
+  "t3a_raw_vs_knn_smooth_raw": {
+   "mean_diff_pts": 0.61,
+   "sig_better": 7,
+   "sig_worse": 0
+  },
+  "t3a+prior_vs_knn_smooth+prior": {
+   "mean_diff_pts": -1.42,
+   "sig_better": 0,
+   "sig_worse": 13
+  }
+ },
+ "hosted": {
+  "n_pairs": 40,
+  "models": [
+   "gemini-decision-1",
+   "jev-1.14",
+   "openai-decisions",
+   "or-clef-flash",
+   "or-d1-ultra",
+   "or-drex-v2",
+   "or-kev-4b",
+   "or-ms-decision-1",
+   "pplx-decider",
+   "pplx-decider-flash"
+  ],
+  "mean_gain_vs_raw_pts": {
+   "knn_smooth": -0.33,
+   "knn_smooth_raw": -0.61,
+   "knn_smooth+prior": 0.23,
+   "t3a": 0.08,
+   "t3a_raw": -0.21,
+   "t3a+prior": 0.42
+  },
+  "pairs_below_raw": {
+   "knn_smooth": 22,
+   "knn_smooth_raw": 28,
+   "knn_smooth+prior": 15,
+   "t3a": 15,
+   "t3a_raw": 11,
+   "t3a+prior": 8
+  },
+  "per_model_gain_vs_raw_pts": {
+   "knn_smooth": {
+    "gemini-decision-1": -0.5,
+    "jev-1.14": -0.46,
+    "openai-decisions": 0.29,
+    "or-clef-flash": -0.13,
+    "or-d1-ultra": -1.13,
+    "or-drex-v2": -0.67,
+    "or-kev-4b": 1.0,
+    "or-ms-decision-1": -0.5,
+    "pplx-decider": -0.75,
+    "pplx-decider-flash": -0.46
+   },
+   "t3a": {
+    "gemini-decision-1": 0.5,
+    "jev-1.14": 0.13,
+    "openai-decisions": 0.42,
+    "or-clef-flash": 0.13,
+    "or-d1-ultra": -1.08,
+    "or-drex-v2": -0.08,
+    "or-kev-4b": 0.79,
+    "or-ms-decision-1": 0.25,
+    "pplx-decider": -0.08,
+    "pplx-decider-flash": -0.17
+   },
+   "t3a_raw": {
+    "gemini-decision-1": 0.21,
+    "jev-1.14": -0.04,
+    "openai-decisions": 0.17,
+    "or-clef-flash": 0.25,
+    "or-d1-ultra": -0.33,
+    "or-drex-v2": 0.08,
+    "or-kev-4b": -2.96,
+    "or-ms-decision-1": 0.46,
+    "pplx-decider": 0.17,
+    "pplx-decider-flash": -0.08
+   },
+   "knn_smooth+prior": {
+    "gemini-decision-1": 0.38,
+    "jev-1.14": 0.21,
+    "openai-decisions": 0.54,
+    "or-clef-flash": 0.17,
+    "or-d1-ultra": -0.04,
+    "or-drex-v2": -0.04,
+    "or-kev-4b": 2.29,
+    "or-ms-decision-1": -0.17,
+    "pplx-decider": -0.71,
+    "pplx-decider-flash": -0.37
+   },
+   "t3a+prior": {
+    "gemini-decision-1": 0.75,
+    "jev-1.14": 0.58,
+    "openai-decisions": 0.88,
+    "or-clef-flash": 0.21,
+    "or-d1-ultra": -0.21,
+    "or-drex-v2": 0.54,
+    "or-kev-4b": 1.04,
+    "or-ms-decision-1": 0.33,
+    "pplx-decider": 0.08,
+    "pplx-decider-flash": -0.04
+   }
+  },
+  "t3a_vs_knn_smooth": {
+   "mean_diff_pts": 0.41,
+   "sig_better": 2,
+   "sig_worse": 0
+  },
+  "t3a_raw_vs_knn_smooth_raw": {
+   "mean_diff_pts": 0.4,
+   "sig_better": 0,
+   "sig_worse": 0
+  },
+  "t3a+prior_vs_knn_smooth+prior": {
+   "mean_diff_pts": 0.19,
+   "sig_better": 2,
+   "sig_worse": 0
+  }
+ },
+ "predictions": {
+  "D1_open_t3a_beats_knn": false,
+  "D2_open_t3a_prior_ge_knn_prior": false,
+  "D3_hosted_t3a_raw_within_1_of_raw": true,
+  "D4_hosted_t3a_is_below_raw": false
+ }
+}

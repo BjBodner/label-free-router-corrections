@@ -1,0 +1,2 @@
+decision_t3a_summary.json and decision_t3a.csv: copied 2026-12-05 from hub-options commit aaaa182
+(results/decision/t3a_decision_summary.json, t3a_decision.csv; scripts/t3a_decision.py; prereg docs/t3a_decision_prereg.md).
