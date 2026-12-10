@@ -5,12 +5,16 @@ for Embedding Routers and Decision Models*. Every number in the paper is generat
 `main_study/paper/scripts/make_paper_numbers.py`, which writes `main_study/paper/latex/numbers.tex`; each entry
 there names the result file it came from.
 
+**Paper:** Benjamin Jacob Bodner, *Label-Free Corrections for Embedding Routers and Decision Models*, submitted to
+arXiv (cs.LG; cs.CL, cs.IR) on 2026-12-10; the arXiv identifier will be added here once it is announced. The PDF
+and the supplement are in `paper/`.
+
 ## Layout
 
 | Folder | What it holds |
 |---|---|
 | `main_study/` | The pre-registered study: 4 intent datasets (CLINC150, BANKING77, HWU64, MASSIVE-en), 5 open encoders, 3 embedding APIs, 7 pre-registered corrections plus the exploratory ones, the decision-API study (Arm B), the follow-up and every credibility analysis. |
-| `paper/` | The paper: arXiv build (`label_free_corrections_arxiv.pdf`), supplementary material (Tables S1 and S2) and the anonymised TMLR submission build. |
+| `paper/` | The paper: arXiv build (`label_free_corrections_arxiv.pdf`, the version submitted to arXiv), supplementary material (`label_free_corrections_supplementary.pdf`: prediction ledger, every-pair table, deviations, exploratory studies, hash lists, and every correction on every model in Tables S4-S6) and the anonymised TMLR submission build. |
 | `later_models/` | The separate harness for the later models (open encoders released in 2026, open-weight and hosted decision models), run post hoc on development splits, plus the pre-registered WoS and LEDGAR test runs. |
 
 ### `main_study/`
@@ -79,7 +83,7 @@ prediction hashed before running, or post hoc. The hash lists in `main_study/pre
 
 ## Provenance
 
-This repository is a snapshot of the study's two working repositories, assembled on 2026-12-05 and updated on 2026-12-06: `main_study/` from
+This repository is a snapshot of the study's two working repositories, assembled on 2026-12-05 and updated on 2026-12-06 and 2026-12-10: `main_study/` from
 the study repository and `later_models/` from the later-model harness. Commits named in the paper (for example
 `prereg-v1` = `97d11dd`) are commits of those working repositories. The SHA-256 hash lists in `main_study/prereg/`
 and `main_study/research_notes/*/` let you check that the frozen files here are the ones that were hashed.
